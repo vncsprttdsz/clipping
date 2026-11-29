@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T12:01:12.672317+00:00",
-  "count": 479,
-  "new_this_run": 6,
+  "generated_at": "2026-11-29T09:08:55.194180+00:00",
+  "count": 498,
+  "new_this_run": 36,
   "articles": [
     {
       "title": "Fim da escala 6x1: do Magalu ao grupo Petz Cobasi, as varejistas mais expostas",
@@ -68,7 +68,7 @@
         }
       ],
       "score": 96.0,
-      "rank": 30,
+      "rank": 22,
       "story": "388a20ebae"
     },
     {
@@ -141,7 +141,7 @@
         }
       ],
       "score": 92.0,
-      "rank": 9,
+      "rank": 8,
       "story": "39f0b68d15"
     },
     {
@@ -215,7 +215,7 @@
         }
       ],
       "score": 92.0,
-      "rank": 28,
+      "rank": 20,
       "story": "b57db62527"
     },
     {
@@ -281,7 +281,7 @@
         }
       ],
       "score": 90.0,
-      "rank": 69,
+      "rank": 59,
       "story": "65909ef418"
     },
     {
@@ -338,7 +338,7 @@
         }
       ],
       "score": 88.0,
-      "rank": 19,
+      "rank": 13,
       "story": "5869812b13"
     },
     {
@@ -387,7 +387,7 @@
         }
       ],
       "score": 80.0,
-      "rank": 14,
+      "rank": 9,
       "story": "5869812b13"
     },
     {
@@ -444,7 +444,7 @@
         }
       ],
       "score": 76.0,
-      "rank": 47,
+      "rank": 37,
       "story": "1e3f290a29"
     },
     {
@@ -542,7 +542,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 18,
+      "rank": 17,
       "story": "635a3dbc30"
     },
     {
@@ -591,7 +591,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 5,
+      "rank": 3,
       "story": "88a2f6ad29"
     },
     {
@@ -640,7 +640,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 39,
+      "rank": 29,
       "story": "b696595871"
     },
     {
@@ -689,7 +689,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 64,
+      "rank": 54,
       "story": "65909ef418"
     },
     {
@@ -746,31 +746,26 @@
         }
       ],
       "score": 64.0,
-      "rank": 12,
+      "rank": 8,
       "story": "3ea12e40b5"
     },
     {
-      "title": "Anvisa avalia proibir clínicas de aplicarem canetas emagrecedoras de farmácias de manipulação",
-      "summary": "Anvisa avalia proibir clínicas de aplicarem canetas emagrecedoras de farmácias de manipulação &nbsp;&nbsp; Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/anvisa-avalia-proibir-clinicas-de-aplicarem-canetas-emagrecedoras-de-farmacias-de-manipulacao.shtml",
-      "published": "2026-11-22T07:00:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "title": "Qual a relação entre a saliva de um lagarto e as canetas emagrecedoras?",
+      "summary": "Descoberta de uma substância na saliva do monstro-de-gila deu origem a medicamentos como Ozempic e Mounjaro, que revolucionaram o tratamento da obesidade",
+      "url": "https://exame.com/saude/qual-a-relacao-entre-a-saliva-de-um-lagarto-e-as-canetas-emagrecedoras",
+      "published": "2026-11-28T16:51:54+00:00",
+      "source": "https://exame.com/feed/",
       "matched_sectors": [
-        "Farmácias"
+        "Farmácias",
+        "Global Consumer"
       ],
       "matched_aliases": [
         "canetas",
         "canetas emagrecedoras",
-        "farmácias"
+        "mounjaro",
+        "ozempic"
       ],
       "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
         {
           "sector": "Farmácias",
           "alias": "canetas emagrecedoras",
@@ -784,11 +779,32 @@
           "field": "title",
           "score": 20,
           "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "ozempic",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "mounjaro",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Global Consumer",
+          "alias": "ozempic",
+          "field": "lead",
+          "score": 8,
+          "topic": null
         }
       ],
-      "score": 60.0,
-      "rank": 7,
-      "story": "193da4a631"
+      "score": 64.0,
+      "rank": 8,
+      "story": "c8a1b80269"
     },
     {
       "title": "Central Juarez Barbosa e Policlínicas de Goiás fornecem canetas emagrecedoras de semaglutida pelo SUS",
@@ -1100,7 +1116,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 18,
+      "rank": 16,
       "story": "edb270de1e"
     },
     {
@@ -1141,7 +1157,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 38,
+      "rank": 34,
       "story": "5e6cc29e9c"
     },
     {
@@ -1182,7 +1198,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 24,
+      "rank": 17,
       "story": "42bb9a4a4e"
     },
     {
@@ -1223,7 +1239,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 12,
+      "rank": 8,
       "story": "88a2f6ad29"
     },
     {
@@ -1264,7 +1280,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 13,
+      "rank": 9,
       "story": "6e8cd988e6"
     },
     {
@@ -1305,7 +1321,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 19,
+      "rank": 13,
       "story": "7af6cadcd4"
     },
     {
@@ -1420,7 +1436,7 @@
         }
       ],
       "score": 58.0,
-      "rank": 10,
+      "rank": 7,
       "story": "fa50e1bf6a"
     },
     {
@@ -1477,7 +1493,7 @@
         }
       ],
       "score": 58.0,
-      "rank": 37,
+      "rank": 28,
       "story": "62ffd3965c"
     },
     {
@@ -1575,7 +1591,7 @@
         }
       ],
       "score": 56.0,
-      "rank": 22,
+      "rank": 15,
       "story": "14f72a82c9"
     },
     {
@@ -1624,7 +1640,7 @@
         }
       ],
       "score": 56.0,
-      "rank": 9,
+      "rank": 6,
       "story": "be5a266c34"
     },
     {
@@ -1879,7 +1895,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 10,
+      "rank": 7,
       "story": "c779aad822"
     },
     {
@@ -1920,8 +1936,90 @@
         }
       ],
       "score": 48.0,
-      "rank": 10,
+      "rank": 7,
       "story": "3ea12e40b5"
+    },
+    {
+      "title": "Mercado Livre, Amazon e iFood lideram ranking de reclamações na Black Friday 2026",
+      "summary": "Com o orçamento apertado e mais cauteloso diante das ofertas, o consumidor brasileiro concentrou suas compras na Black Friday 2026 em empresas já conhecidas. Nesse cenário, Mercado Livre, Amazon e iFood lideraram o ranking das marcas com mais reclamações na plataforma Reclame Aqui, seguidos por Magazine Luiza e McDonald&#8217;s. Entre as 12h de 25 de [&#8230;] O post Mercado Livre, Amazon e iFood lideram ranking de reclamações na Black Friday 2026 apareceu primeiro em Mercado&amp;Consumo .",
+      "url": "https://mercadoeconsumo.com.br/28/11/2026/black-friday/mercado-livre-amazon-e-ifood-lideram-ranking-de-reclamacoes-na-black-friday-2026",
+      "published": "2026-11-28T17:13:22+00:00",
+      "source": "https://mercadoeconsumo.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "ifood",
+        "magazine luiza",
+        "mercado livre"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "magazine luiza",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "ifood",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "mercado livre",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 48.0,
+      "rank": 60,
+      "story": "2e63ba1fee"
+    },
+    {
+      "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
+      "summary": "Faltando pouco mais de um mês da entrada em vigor do novo sistema tributário brasileiro, entraves técnicos, tecnológicos e operacionais têm levado empresas a defender o adiamento das mudanças que virão com a Contribuição sobre Bens e Serviços (CBS), que substitui PIS, Cofins e IPI a partir de 1º de janeiro, a despeito de a Receita Federal garantir que os preparativos estão dentro do cronograma. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/11/29/reforma-tributaria-a-um-mes-da-cbs-falta-de-regras-dificulta-preparo-das-empresas-para-novo-imposto.ghtml",
+      "published": "2026-11-29T07:00:01+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/economia",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "cbs",
+        "contribuição sobre bens e serviços",
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "cbs",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "contribuição sobre bens e serviços",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 48.0,
+      "rank": 21,
+      "story": "1af2e64035"
     },
     {
       "title": "Morre Paolo Bulgari: quem era o joalheiro que transformou empresa familiar em marca global de luxo",
@@ -2036,7 +2134,7 @@
         }
       ],
       "score": 46.0,
-      "rank": 59,
+      "rank": 48,
       "story": "83de0e8103"
     },
     {
@@ -2232,7 +2330,7 @@
         }
       ],
       "score": 44.0,
-      "rank": 13,
+      "rank": 9,
       "story": "3ea12e40b5"
     },
     {
@@ -2283,7 +2381,7 @@
         }
       ],
       "score": 44.0,
-      "rank": 18,
+      "rank": 12,
       "story": "4f9cc2470f"
     },
     {
@@ -2391,108 +2489,8 @@
         }
       ],
       "score": 42.0,
-      "rank": 16,
+      "rank": 11,
       "story": "2bcdc09706"
-    },
-    {
-      "title": "Canetas emagrecedoras mais baratas devem levar novo público às academias, avalia rede do Paraná",
-      "summary": "Canetas emagrecedoras mais baratas devem levar novo público às academias, avalia rede do Paraná &nbsp;&nbsp; Bem Paraná",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSEQzR1M0UkNUU1IxWnZVN1V0UUZSR3pzZkszV3N0R1dQSjVoOUdhR1R6X3VHQ2UyNzVvaXJQdUlPSk5tSHpSQXpiTHJVZFk4SkdZTmFxT3ZUUXNEWks1UHRUdTV5QVVWenNUNVpEa0g3cWdsUERKQi0wbVF5bUtFajJwb0FjZkE4d25EQ3Q5V1lfMmEtRDA1SVBoMl9tVlF1bVVUX2JkZXRlUF9SYmdpLWJsZHhwd3NlbWJDNU5QRmV3QmVQM2loZXlfcmtnSGsyUmlieG1WRzVvZ9IB3wFBVV95cUxOdVlBS0FTX3pTMTJONVNrTkFOQTJiTS1lSFNueXdMZmJCMVJJSHpkZ1BremRMUVc0Y25xS2ZuQkdQM2k1TkFJb1RGZ2o0WUFtcnduQnpDd2xvWWpKMWpCMk03UEpFZTAwbDFnVmMxWkxCZXZodS1iTS1JUmdyb1pEamFZd1ZMOFhFQ2Nla1k4OXZnb1hJdmM4TFZEejNwUUw5cnEyeXZZaksxM0RMWkVMQ0wwZU9HODFULTRla25OaHR4NkxwTGZITDByNXl4a3Y2eFJ5TzE0dUxQQ0E2TkM4?oc=5",
-      "published": "2026-11-21T17:47:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Academias",
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "academias",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Academias",
-          "alias": "academias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 5,
-      "story": "51255c5caa"
-    },
-    {
-      "title": "Cómo Revolut competirá contra Mercado Pago y Naranja X en Argentina",
-      "summary": "Cómo Revolut competirá contra Mercado Pago y Naranja X en Argentina &nbsp;&nbsp; iProUP",
-      "url": "https://www.iproup.com/finanzas/73176-como-revolut-competira-contra-mercado-pago-y-naranja-x-en-argentina",
-      "published": "2026-11-22T06:07:20+00:00",
-      "source": "https://news.google.com/rss/search?q=site%3Aiproup.com+when%3A2d&hl=es-419&gl=AR&ceid=AR:es-419",
-      "matched_sectors": [
-        "E-commerce"
-      ],
-      "matched_aliases": [
-        "mercado pago",
-        "revolut"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "mercado pago",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "E-commerce",
-          "alias": "revolut",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 30,
-      "story": "6181b2c5fa"
-    },
-    {
-      "title": "Observância do art. 166 do CTN na repetição do indébito da CBS/IBS",
-      "summary": "A omissão do grupo de estudos do Centro de Estudos do STF sobre o entendimento da Corte",
-      "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/observancia-do-art-166-do-ctn-na-repeticao-do-indebito-da-cbs-ibs",
-      "published": "2026-11-22T06:39:09+00:00",
-      "source": "https://www.jota.info/feed",
-      "matched_sectors": [
-        "Reforma Tributária"
-      ],
-      "matched_aliases": [
-        "cbs",
-        "ibs"
-      ],
-      "matches": [
-        {
-          "sector": "Reforma Tributária",
-          "alias": "ibs",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Reforma Tributária",
-          "alias": "cbs",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 2,
-      "story": "8ec12cedcf"
     },
     {
       "title": "Anvisa pode proibir clínicas de aplicar canetas emagrecedoras manipuladas",
@@ -2525,7 +2523,7 @@
       ],
       "score": 40.0,
       "rank": 5,
-      "story": "193da4a631"
+      "story": "d80a7d88cf"
     },
     {
       "title": "Goiás oferece canetas emagrecedoras gratuitas pelo SUS; veja quem tem direito",
@@ -2723,7 +2721,7 @@
       ],
       "score": 40.0,
       "rank": 5,
-      "story": "193da4a631"
+      "story": "d80a7d88cf"
     },
     {
       "title": "Ladrões levam canetas emagrecedoras em roubo a farmácia na Zona Sul",
@@ -3085,7 +3083,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 15,
+      "rank": 13,
       "story": "75fb69866b"
     },
     {
@@ -3118,7 +3116,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 8,
+      "rank": 5,
       "story": "a7904a5c15"
     },
     {
@@ -3151,7 +3149,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 39,
+      "rank": 30,
       "story": "21513328b3"
     },
     {
@@ -3184,7 +3182,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 20,
+      "rank": 14,
       "story": "df1cb0235a"
     },
     {
@@ -3217,7 +3215,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 4,
       "story": "c779aad822"
     },
     {
@@ -3250,7 +3248,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 9,
+      "rank": 6,
       "story": "b04e13b447"
     },
     {
@@ -3283,7 +3281,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 7,
       "story": "e7875bf434"
     },
     {
@@ -3317,7 +3315,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 7,
       "story": "a08b3571f9"
     },
     {
@@ -3350,7 +3348,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 7,
       "story": "13c5fc3a73"
     },
     {
@@ -3383,7 +3381,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 24,
+      "rank": 17,
       "story": "056cf14c77"
     },
     {
@@ -3416,7 +3414,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 4,
+      "rank": 3,
       "story": "4627a21c71"
     },
     {
@@ -3450,7 +3448,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 50,
+      "rank": 39,
       "story": "2d29eaaeb5"
     },
     {
@@ -3483,7 +3481,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 12,
+      "rank": 8,
       "story": "1b8ca01449"
     },
     {
@@ -3516,7 +3514,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 27,
+      "rank": 20,
       "story": "3e00c1ae1b"
     },
     {
@@ -3549,7 +3547,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 29,
+      "rank": 21,
       "story": "2822f32575"
     },
     {
@@ -3582,7 +3580,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 5,
+      "rank": 3,
       "story": "b06d626444"
     },
     {
@@ -3615,7 +3613,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 31,
+      "rank": 22,
       "story": "7bd4c74c39"
     },
     {
@@ -3648,7 +3646,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 4,
       "story": "b1e0b424a7"
     },
     {
@@ -3681,7 +3679,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 6,
       "story": "b06d626444"
     },
     {
@@ -3714,7 +3712,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 6,
       "story": "82abc35250"
     },
     {
@@ -3747,7 +3745,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 33,
+      "rank": 24,
       "story": "825e6af4da"
     },
     {
@@ -3780,7 +3778,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 33,
+      "rank": 24,
       "story": "d6f8668037"
     },
     {
@@ -3813,7 +3811,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 7,
+      "rank": 4,
       "story": "a4ee53d868"
     },
     {
@@ -3870,8 +3868,124 @@
         }
       ],
       "score": 40.0,
-      "rank": 8,
+      "rank": 6,
       "story": "e7877b71ac"
+    },
+    {
+      "title": "Dupla armada invade farmácia e rouba R$ 27 mil em canetas emagrecedoras em Guaratinguetá",
+      "summary": "Dupla armada invade farmácia e rouba R$ 27 mil em canetas emagrecedoras em Guaratinguetá &nbsp;&nbsp; G1",
+      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/28/dupla-armada-invade-farmacia-e-rouba-r-27-mil-em-canetas-emagrecedoras-em-guaratingueta.ghtml",
+      "published": "2026-11-28T19:02:37+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras",
+        "farmácia"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácia",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 7,
+      "story": "c2c7e1cd3c"
+    },
+    {
+      "title": "Dinavisa notifica farmácias de Ciudad del Este por anúncios de tirzepatida na Black Friday",
+      "summary": "Dinavisa notifica farmácias de Ciudad del Este por anúncios de tirzepatida na Black Friday &nbsp;&nbsp; Portal da Cidade - Foz do Iguaçu / PR",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUlGWEVEN1JXLTlSVmZJU0FfSDBoSXhibGliRWM5OTdBOXdNTkJlLUExakV6NTl0dHU0NFNPT3pfS19rQm16NVlTOUQyQkdkemJta1NoZUJqb19iVVR3TUZyTXJva2RDREJsRnBsbk05azJNb0VmeG5GUWpfdFFEWm9wblJ3SVgyWm1sZmpWM1A0ZXlsOG50ZktZY0E5eENFMjFVb3FSaFl0Vk5CVUhrazV3RUcyS05BVUZvVnBjcnNXaXJUbWg4VVJLT2Jvd3BZQ2xuLWdPQlhtaVJKdXB5bm1fX1ljSHZ2TTBfLWVxWQ?oc=5",
+      "published": "2026-11-28T21:55:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "farmácias",
+        "tirzepatida"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 17,
+      "story": "d63f9feb08"
+    },
+    {
+      "title": "Black Friday: comércio eletrônico movimenta R$ 5,45 bi na sexta-feira, alta de 3% em relação a 2025",
+      "summary": "A Black Friday movimentou R$ 5,45 bilhões no comércio eletrônico brasileiro na sexta-feira, dia oficial da data, segundo balanço da Neotrust, solução de inteligência de mercado da Confi. O valor equivale a 4,5 vezes a média diária de faturamento do setor neste ano e representa um crescimento de 3% em relação ao mesmo período de 2025. Black Friday: papel higiênico lidera entre os mais vendidos no Mercado Livre e na Amazon Black Friday 2026: veja 5 sites para comparar preços e encontrar as melhores ofertas Ao longo das 24 horas, foram 10,49 milhões de pedidos, alta de 10,5% na comparação anual. Por alto lado, o tíquete médio caiu 5,5%, passando de R$ 549,83 para R$ 519,79. Na avaliação de Pedro Chiamulera, CEO da Confi, a diferença entre o ritmo de crescimento do número de pedidos e o do faturamento indica uma mudança no comportamento de compra dos consumidores. — O consumidor aproveitou a data para fazer mais pedidos, mas gastou menos, em média, por compra. Esse movimento sugere maior atenção aos preços e às oportunidades, com decisões de consumo que não necessariamente envolvem produtos de maior valor — analisa. Entenda: O que muda no rotativo do cartão de crédito com as novas medidas do Banco Central? Na véspera da Black Friday, o comércio eletrônico faturou R$ 2,94 bilhões, alta de 16,1% em relação à quinta-feira correspondente de 2025. Somados, os dois dias movimentaram R$ 8,39 bilhões, avanço de 7,2%, com um total de 19 milhões de pedidos. Segundo Léo Bicalho, diretor de Inteligência de Mercado da Neotrust, os resultados mostram a consolidação da Black Friday como um período de vendas que ultrapassa a sexta-feira. Apesar disso, o dia mantém sua relevância na procura por produtos de maior valor. — O tíquete médio foi 49,9% superior ao registrado na véspera, o que mostra que o dia principal da promoção mantém sua relevância para o varejo, mesmo com a ampliação do calendário de ofertas. Noite concentra vendas A noite concentrou o maior movimento da sexta-feira, segundo o balanço, respondendo por 35,6% do faturamento diário, o equivalente a R$ 1,94 bilhão em vendas. O período também registrou o maior crescimento em relação à Black Friday de 2025, com alta de 7,1%. O pico de vendas ocorreu entre 19h e 19h59, quando o comércio eletrônico movimentou R$ 357,7 milhões em uma única hora, volume 12,7% superior ao registrado no mesmo intervalo do ano anterior. Em 2025, o maior movimento ocorreu entre 11h e 11h59. Beleza tem maior avanço A categoria de Eletrodomésticos liderou o faturamento entre os departamentos do comércio eletrônico na sexta-feira, com R$ 794,1 milhões em vendas, alta de 6,1% em relação a 2025. Telefonia movimentou R$ 451,8 milhões, crescimento de 4,7%, enquanto Moda e Acessórios registrou R$ 414,8 milhões, avanço de 2,4%. Entre as categorias que mais cresceram em relação a 2025 , Beleza e Perfumaria apresentou o maior avanço, de 21,2%, e alcançou R$ 293,2 milhões em faturamento. O departamento também foi o que mais contribuiu para o crescimento do mercado na sexta-feira. Além disso, Esporte e Lazer registrou alta de 11,5%, seguido por Saúde, com crescimento de 10,4%, e Ar e Ventilação, que avançou 7,2%. Ainda com dúvidas? Veja perguntas e respostas sobre a mudança no rotativo No sentido oposto, Eletrônicos recuou 18,4%, enquanto Informática registrou queda de 13,9% e Games teve retração de 1,2%. Para Mauricio Cwajgenbaum, diretor de Negócios da Neotrust e Aftersale, o desempenho das categorias revela uma Black Friday menos concentrada nos segmentos tradicionais. Segundo ele, \"o crescimento de Beleza e Perfumaria, Esporte e Lazer e Saúde e a retração em Eletrônicos e Informática mostram que o consumidor não está respondendo de maneira uniforme às promoções”.",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/11/28/black-friday-comercio-eletronico-movimenta-r-545-bi-na-sexta-feira-alta-de-3percent-em-relacao-a-2025.ghtml",
+      "published": "2026-11-28T19:13:28+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/economia",
+      "matched_sectors": [
+        "E-commerce",
+        "Cosméticos"
+      ],
+      "matched_aliases": [
+        "amazon",
+        "comércio eletrônico",
+        "mercado livre",
+        "perfumaria"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "comércio eletrônico",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "mercado livre",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "amazon",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Cosméticos",
+          "alias": "perfumaria",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        }
+      ],
+      "score": 38.0,
+      "rank": 16,
+      "story": "5570fe6e4a"
     },
     {
       "title": "Paolo Bulgari, Herdeiro e Ex-presidente da Joalheria Italiana Bulgari, Morre Aos 89 Anos",
@@ -4202,7 +4316,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 6,
+      "rank": 5,
       "story": "79bf810905"
     },
     {
@@ -4243,7 +4357,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 8,
+      "rank": 5,
       "story": "c0b20c22f3"
     },
     {
@@ -4284,7 +4398,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 9,
+      "rank": 6,
       "story": "a6e1985de9"
     },
     {
@@ -4325,7 +4439,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 10,
+      "rank": 7,
       "story": "ca4863fad9"
     },
     {
@@ -4366,7 +4480,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 7,
+      "rank": 5,
       "story": "fc86684f24"
     },
     {
@@ -4515,7 +4629,7 @@
         }
       ],
       "score": 32.0,
-      "rank": 7,
+      "rank": 5,
       "story": "0962eac0c7"
     },
     {
@@ -4566,7 +4680,7 @@
         }
       ],
       "score": 32.0,
-      "rank": 5,
+      "rank": 4,
       "story": "8773e2e375"
     },
     {
@@ -4617,7 +4731,7 @@
         }
       ],
       "score": 32.0,
-      "rank": 5,
+      "rank": 4,
       "story": "17c85cd1f5"
     },
     {
@@ -4700,7 +4814,7 @@
         }
       ],
       "score": 30.0,
-      "rank": 28,
+      "rank": 20,
       "story": "ea70a3fc0f"
     },
     {
@@ -4741,7 +4855,7 @@
         }
       ],
       "score": 30.0,
-      "rank": 30,
+      "rank": 22,
       "story": "8836590b1e"
     },
     {
@@ -5239,7 +5353,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 5,
+      "rank": 4,
       "story": "04515a2f63"
     },
     {
@@ -5305,7 +5419,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 5,
+      "rank": 4,
       "story": "b5cef08d2f"
     },
     {
@@ -5339,7 +5453,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 6,
+      "rank": 4,
       "story": "149a317086"
     },
     {
@@ -5373,7 +5487,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 17,
+      "rank": 12,
       "story": "cfdb440ce2"
     },
     {
@@ -5406,7 +5520,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 17,
+      "rank": 12,
       "story": "cf1202d9e9"
     },
     {
@@ -5439,7 +5553,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 5,
+      "rank": 3,
       "story": "8758ee6bfd"
     },
     {
@@ -5472,7 +5586,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 19,
+      "rank": 13,
       "story": "c2901baaa2"
     },
     {
@@ -5505,7 +5619,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 8,
+      "rank": 5,
       "story": "0d18b35683"
     },
     {
@@ -5538,7 +5652,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 3,
+      "rank": 2,
       "story": "438f1ab74a"
     },
     {
@@ -5571,7 +5685,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 20,
+      "rank": 14,
       "story": "965dda7492"
     },
     {
@@ -5604,7 +5718,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 23,
+      "rank": 16,
       "story": "e16e17bbfb"
     },
     {
@@ -5637,7 +5751,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 26,
+      "rank": 19,
       "story": "bff4eef66d"
     },
     {
@@ -5670,7 +5784,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 12,
+      "rank": 8,
       "story": "cca44620aa"
     },
     {
@@ -5704,7 +5818,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 12,
+      "rank": 8,
       "story": "091e41c205"
     },
     {
@@ -5737,7 +5851,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 28,
+      "rank": 20,
       "story": "d347dcd797"
     },
     {
@@ -5770,7 +5884,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 28,
+      "rank": 20,
       "story": "9db00980ff"
     },
     {
@@ -5803,7 +5917,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 13,
+      "rank": 9,
       "story": "495e995e62"
     },
     {
@@ -5837,7 +5951,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 14,
+      "rank": 9,
       "story": "76b83638fe"
     },
     {
@@ -5870,8 +5984,75 @@
         }
       ],
       "score": 28.0,
-      "rank": 14,
+      "rank": 10,
       "story": "f4dae43134"
+    },
+    {
+      "title": "Compras online na Black Friday chegam a US$ 13,1 bi nos EUA, mostra Adobe Analytics",
+      "summary": "Os consumidores americanos gastaram um total de US$ 13,1 bilhões online na Black Friday, superando os gastos do ano anterior em 11,1%, com uma forte demanda por eletrônicos e brinquedos, segundo dados da Adobe Analytics. Os números ficaram ligeiramente acima da previsão inicial da Adobe, que estimava gastos em torno de US$ 12,9 bilhões nesta data crucial para o varejo. Os lojistas ofereceram descontos em vestuário e eletrodomésticos, em um esforço para atrair consumidores americanos pressionados pela inflação e pelos altos preços dos combustíveis. Espera-se que a temporada de compras de fim de ano seja marcada por consumidores que buscam formas de fazer seu orçamento render mais, aproveitando ofertas e utilizando inteligência artificial para comparar preços com atenção. Os consumidores nos Estados Unidos também estão recorrendo à modalidade \"compre agora, pague depois\" (buy now, pay later). Segundo uma previsão inicial da Adobe Analytics para a Cyber ​​Monday, essa opção deve contribuir com US$ 1,09 bilhão em gastos online — um aumento de 5,3% em relação ao ano anterior. Na Black Friday, as categorias de jogos e eletrônicos se destacaram; no entanto, os consumidores também aproveitaram as ofertas para estocar itens essenciais, como produtos de limpeza doméstica, artigos para pets e itens de higiene pessoal, aponta o relatório da Adobe.",
+      "url": "https://valor.globo.com/empresas/noticia/2026/11/28/compras-online-na-black-friday-chegam-a-us-131-bi-nos-eua-mostra-adobe-analytics.ghtml",
+      "published": "2026-11-28T14:16:32+00:00",
+      "source": "https://pox.globo.com/rss/valor/empresas",
+      "matched_sectors": [
+        "E-commerce",
+        "Eletrônicos"
+      ],
+      "matched_aliases": [
+        "compras online",
+        "eletrodomésticos"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "compras online",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Eletrônicos",
+          "alias": "eletrodomésticos",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 28.0,
+      "rank": 12,
+      "story": "c1018c07b9"
+    },
+    {
+      "title": "Amancio Ortega Bate Recorde Imobiliário em Portugal com Compra de Edifício Que Abriga Sua Maior Zara",
+      "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. O fundador da Inditex, controladora da Zara, adquiriu o imóvel localizado na Praça do Rossio, em Lisboa O post Amancio Ortega Bate Recorde Imobiliário em Portugal com Compra de Edifício Que Abriga Sua Maior Zara apareceu primeiro em Forbes Brasil .",
+      "url": "https://forbes.com.br/forbes-money/2026/11/amancio-ortega-bate-recorde-imobiliario-em-portugal-com-compra-de-edificio-que-abriga-sua-maior-zara",
+      "published": "2026-11-29T08:00:00+00:00",
+      "source": "https://forbes.com.br/feed/",
+      "matched_sectors": [
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "inditex",
+        "zara"
+      ],
+      "matches": [
+        {
+          "sector": "Global Consumer",
+          "alias": "inditex",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Global Consumer",
+          "alias": "zara",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 28.0,
+      "rank": 17,
+      "story": "e01f00b6f7"
     },
     {
       "title": "Propósito, inquietude e coragem: como o Grupo Boticário se reinventou ao longo de quase cinco décadas",
@@ -6125,7 +6306,7 @@
         }
       ],
       "score": 24.0,
-      "rank": 6,
+      "rank": 4,
       "story": "527c144110"
     },
     {
@@ -6225,7 +6406,7 @@
         }
       ],
       "score": 22.0,
-      "rank": 15,
+      "rank": 10,
       "story": "cbdb553420"
     },
     {
@@ -6259,7 +6440,7 @@
         }
       ],
       "score": 22.0,
-      "rank": 5,
+      "rank": 3,
       "story": "fb85133809"
     },
     {
@@ -6293,233 +6474,8 @@
         }
       ],
       "score": 22.0,
-      "rank": 13,
+      "rank": 8,
       "story": "c8c94e4b62"
-    },
-    {
-      "title": "Canetas emagrecedoras: Dr. Gabriel Florentino explica por que tanta gente volta a engordar depois de parar o tratamento",
-      "summary": "Canetas emagrecedoras: Dr. Gabriel Florentino explica por que tanta gente volta a engordar depois de parar o tratamento &nbsp;&nbsp; Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUGlKV0dqSlhaMXp4NkQ0VmRmT3FfQWlhcnBiMm9Eb1Zjem5ld1FBUmhGeGtmUlVPQnJxWEowdktjc290eF9FUC1Nd3dMSDJNdjhPcjNHMFZNNkFyYmRUUUtjdVg4TlJqN1U2WExTNkQyQjNyRkxWbFBGenR3eG94YmVjRy1yc3FQa1NObTlHcDBTTFkzYWpPTEIwQ1JDaFdEemtDVzNvbWRFRTEyVExUUXV2aTltZkRPSktUY1l3SUVGSVpyU2l2X1hENDBieWlKSmk0MFo3ZHZmSW85WGFXSXFpRXJXM0xnZUFfVDU1LVd2a1Bwb0dnNm9LUV9WaWY2VlFqYVBwekl5dw?oc=5",
-      "published": "2026-11-21T13:00:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "29c50c4bfd"
-    },
-    {
-      "title": "Airbnb proíbe anfitriões de exigir que hóspedes lavem louça e tirem o lixo",
-      "summary": "Airbnb proíbe anfitriões de exigir que hóspedes lavem louça e tirem o lixo &nbsp;&nbsp; Exame",
-      "url": "https://exame.com/mercado-imobiliario/airbnb-proibe-anfitrioes-de-exigir-que-hospedes-lavem-louca-e-tirem-o-lixo",
-      "published": "2026-11-21T14:06:33+00:00",
-      "source": "https://news.google.com/rss/search?q=site:exame.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Viagens"
-      ],
-      "matched_aliases": [
-        "airbnb"
-      ],
-      "matches": [
-        {
-          "sector": "Viagens",
-          "alias": "airbnb",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "39bd58f56a"
-    },
-    {
-      "title": "Maksoud Plaza: hotel de luxo fechado em 2021 pode virar condomínio com 398 apartamentos",
-      "summary": "Fechado em 2021 após enfrentar desafios financeiros por causa da pandemia e disputas entre os sócios, o antigo hotel de luxo Maksoud Plaza pode virar um edifício de uso misto, com apartamentos residenciais e unidades de hospedagem. De acordo com a prefeitura de SP, o prédio está em análise para uma reforma que prepara o [&#8230;] O post Maksoud Plaza: hotel de luxo fechado em 2021 pode virar condomínio com 398 apartamentos apareceu primeiro em Mercado&amp;Consumo .",
-      "url": "https://mercadoeconsumo.com.br/21/11/2026/economia/maksoud-plaza-hotel-de-luxo-fechado-em-2021-pode-virar-condominio-com-398-apartamentos",
-      "published": "2026-11-21T15:14:58+00:00",
-      "source": "https://mercadoeconsumo.com.br/feed/",
-      "matched_sectors": [
-        "Viagens"
-      ],
-      "matched_aliases": [
-        "hotel"
-      ],
-      "matches": [
-        {
-          "sector": "Viagens",
-          "alias": "hotel",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "3bfb1112b9"
-    },
-    {
-      "title": "Vídeo | Projeto de aplicação de canetas emagrecedoras será executado pela Secretaria de Saúde",
-      "summary": "Vídeo | Projeto de aplicação de canetas emagrecedoras será executado pela Secretaria de Saúde &nbsp;&nbsp; LEIAGORA",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRi1zYVZxU1dEUWczSkd2Sm5MQ2R0b2tsZDNYVFhOaGlhNGxySGZIb2NlX0ctU29lRXR0SmlhelgzRWdBU3RybXpXcC04QXZKWjQwRWVYemNCYzkxNFJ3amszczRzSW1oVkRVMGJnSEVCemlmWDhkYmZ4Z3dmNFAwTVRmUU14ZFl2Q2ZwUmEteURyaGJRVlprZWZ5STFyYmNKYjk5RG5vOGU0NWsyTWRJWXl2c2JSU1k?oc=5",
-      "published": "2026-11-21T16:45:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "f06fd9a594"
-    },
-    {
-      "title": "Resultados de canetas emagrecedoras em crianças pequenas dividem médicos sobre riscos",
-      "summary": "Resultados de canetas emagrecedoras em crianças pequenas dividem médicos sobre riscos &nbsp;&nbsp; Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/resultados-de-canetas-emagrecedoras-em-criancas-pequenas-dividem-medicos-sobre-riscos.shtml",
-      "published": "2026-11-21T21:00:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "500cbb2f12"
-    },
-    {
-      "title": "Se revierte tendencia y crece el consumo masivo con fuerte impacto del ecommerce",
-      "summary": "Se revierte tendencia y crece el consumo masivo con fuerte impacto del ecommerce &nbsp;&nbsp; Ambito",
-      "url": "https://www.ambito.com/economia/se-revierte-tendencia-y-crece-el-consumo-masivo-fuerte-impacto-del-ecommerce-n6347962",
-      "published": "2026-11-21T22:30:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%28%22Mercado+Libre%22+OR+%22Mercado+Pago%22+OR+Galperin+OR+Amazon+OR+%22TikTok+Shop%22+OR+Temu+OR+Shein+OR+Shopee+OR+Nubank%29+site%3Aambito.com+when%3A2d&hl=es-419&gl=AR&ceid=AR:es-419",
-      "matched_sectors": [
-        "E-commerce"
-      ],
-      "matched_aliases": [
-        "ecommerce"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "ecommerce",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "91a2a60529"
-    },
-    {
-      "title": "Canetas emagrecedoras levam costureiras e restaurantes a adaptar serviços",
-      "summary": "Canetas emagrecedoras levam costureiras e restaurantes a adaptar serviços &nbsp;&nbsp; G1",
-      "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/canetas-emagrecedoras-levam-costureiras-e-restaurantes-a-adaptar-servicos-15270748.ghtml",
-      "published": "2026-11-21T23:29:41+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 1,
-      "story": "9fd5a0f868"
-    },
-    {
-      "title": "Mercado ilegal de canetas emagrecedoras cresce e preocupa autoridades",
-      "summary": "Mercado ilegal de canetas emagrecedoras cresce e preocupa autoridades &nbsp;&nbsp; Correio Braziliense",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa3dKX1lrZkJoZWQ3NEVvZUFIYlZSUmxoNVV0UzBhQlVibFh0X3lmN1JrNXZaR3QzYnBURlB2YXItcTBheE54dFZQQVZMdUJTd28wQXEwWVVLeWlwZF9DN3FxZWExbHE1T0Ixc0VQeHFZUjRJNW5JSjg4S0QzOUpPTUhpUkVfakJ6UXk2dE9aTmQ3VjVqV1BNUXdnVGI4UElaNUY1Vm8zamNiSnI2LTh5aW51cDRLYm5mcUFNWUd0cktKQ3JqWjJ2Q2RjRDFac2V50gHWAUFVX3lxTE5icGlQTWlOZ1Q2aGNRTmR2bmJScjMxMlFlZVpvdjUwVUtfa1ZJQUQ0RHpLa0lWR2I5VTEtNDByTWNSOExvLUE0OVVkSUphRUxCQlR4bW9mS3BLZmQ5RmNpalQwbnA4QkZ0ZzY2QlRKOFh4OFg3Szk4MnR6ZVBMcDZqZHRxZ203YllEMTV5aHh3a0dKWHpLUDVIM2h5SkNicmVnRVhZVzV0V0d3S1FER3VuVGFQRFdIdFczclFnYVBna19ZU0dyZFNMMXZvcWdmRnU1TVFMWEE?oc=5",
-      "published": "2026-11-22T08:00:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "8b0b9d96ef"
-    },
-    {
-      "title": "Ela criou uma loja de bolo aos 19 anos, hoje mira 90 lojas mesmo na era das canetas emagrecedoras",
-      "summary": "À frente da doceria ‘Amor aos Pedaços’, Silvana Abramovay aposta em novas franquias, produtos com whey protein e no que faz há 40 anos: atender o cliente com fatias sob medida",
-      "url": "https://exame.com/negocios/ela-criou-uma-loja-de-bolo-aos-19-anos-hoje-mira-90-lojas-mesmo-na-era-das-canetas-emagrecedoras",
-      "published": "2026-11-22T08:02:52+00:00",
-      "source": "https://exame.com/feed/",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "e6c53d84dd"
     },
     {
       "title": "Estilo Adriana de Quem Ama Cuida: 4 brincos com ouro que estão com desconto",
@@ -6669,7 +6625,7 @@
       ],
       "score": 20.0,
       "rank": 4,
-      "story": "193da4a631"
+      "story": "d80a7d88cf"
     },
     {
       "title": "Arquivos e-commerce alimentar",
@@ -9018,7 +8974,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "6353b3f0c6"
     },
     {
@@ -9043,7 +8999,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "39cf73c742"
     },
     {
@@ -9068,7 +9024,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "d8ff07590f"
     },
     {
@@ -9093,7 +9049,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "a192e55dad"
     },
     {
@@ -9143,7 +9099,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "cfdb440ce2"
     },
     {
@@ -9168,7 +9124,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "2a15283244"
     },
     {
@@ -9268,7 +9224,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "ae444d426a"
     },
     {
@@ -9318,7 +9274,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "db6af0a81b"
     },
     {
@@ -9343,7 +9299,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "86f5b1b0ff"
     },
     {
@@ -9393,7 +9349,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "a75432109a"
     },
     {
@@ -9418,7 +9374,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "5e1e2d40df"
     },
     {
@@ -9443,7 +9399,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "16dacb2d66"
     },
     {
@@ -9468,7 +9424,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "fc86684f24"
     },
     {
@@ -9493,7 +9449,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "095872e1d3"
     },
     {
@@ -9518,7 +9474,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "0e8ec33eec"
     },
     {
@@ -9543,7 +9499,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "acccbdcaea"
     },
     {
@@ -9568,7 +9524,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "ceb751aee1"
     },
     {
@@ -9593,7 +9549,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "10dec37efb"
     },
     {
@@ -9618,7 +9574,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "000a9213db"
     },
     {
@@ -9643,7 +9599,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "e5be542734"
     },
     {
@@ -9668,7 +9624,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 10,
       "story": "ea71519e8b"
     },
     {
@@ -9693,7 +9649,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "9c9a68bb3c"
     },
     {
@@ -9718,7 +9674,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 10,
       "story": "83de0e8103"
     },
     {
@@ -9743,7 +9699,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 2,
       "story": "f75c499624"
     },
     {
@@ -9768,7 +9724,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "7692c2b8d4"
     },
     {
@@ -9793,7 +9749,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 2,
       "story": "35764df490"
     },
     {
@@ -9818,7 +9774,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "96302cb6c7"
     },
     {
@@ -9843,7 +9799,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "7e24780111"
     },
     {
@@ -9868,7 +9824,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "69a8ace31d"
     },
     {
@@ -9893,7 +9849,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "0b98437770"
     },
     {
@@ -9918,7 +9874,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "388f090725"
     },
     {
@@ -9943,7 +9899,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 2,
       "story": "2d77144844"
     },
     {
@@ -9968,7 +9924,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "06649b8114"
     },
     {
@@ -9993,7 +9949,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "acccbdcaea"
     },
     {
@@ -10018,7 +9974,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "acccbdcaea"
     },
     {
@@ -10043,7 +9999,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 10,
       "story": "ef91e0349b"
     },
     {
@@ -10068,7 +10024,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "5542a844d7"
     },
     {
@@ -10093,7 +10049,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "8b3b82d576"
     },
     {
@@ -10118,7 +10074,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 10,
       "story": "d36b0e5f58"
     },
     {
@@ -10143,7 +10099,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "acccbdcaea"
     },
     {
@@ -10168,7 +10124,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "dcad9c50af"
     },
     {
@@ -10218,7 +10174,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "acccbdcaea"
     },
     {
@@ -10243,7 +10199,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "05aabd72c3"
     },
     {
@@ -10268,7 +10224,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "cce4d9d60f"
     },
     {
@@ -10293,7 +10249,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "87dc33f65c"
     },
     {
@@ -10318,7 +10274,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "88ef6f5b05"
     },
     {
@@ -10343,7 +10299,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "e37c1fd34a"
     },
     {
@@ -10368,7 +10324,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "e2d07a8b8c"
     },
     {
@@ -10393,7 +10349,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "fc86684f24"
     },
     {
@@ -10418,7 +10374,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "9de6814d93"
     },
     {
@@ -10443,7 +10399,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 7,
       "story": "33476bf17d"
     },
     {
@@ -10468,7 +10424,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "76bdef00dc"
     },
     {
@@ -10493,7 +10449,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "472e95bd3c"
     },
     {
@@ -10518,7 +10474,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "eaa3e869cb"
     },
     {
@@ -10543,7 +10499,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "4c8f8967b4"
     },
     {
@@ -10568,7 +10524,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "90c2be3fda"
     },
     {
@@ -10593,7 +10549,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "611489a444"
     },
     {
@@ -10618,7 +10574,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "0c8862712a"
     },
     {
@@ -10643,7 +10599,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "0523f372c5"
     },
     {
@@ -10668,7 +10624,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "8d075b9f19"
     },
     {
@@ -10693,7 +10649,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "a08b3571f9"
     },
     {
@@ -10718,7 +10674,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "1a6cf9c083"
     },
     {
@@ -10743,7 +10699,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 17,
+      "rank": 12,
       "story": "b012e19203"
     },
     {
@@ -10768,7 +10724,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "3f6c1ed255"
     },
     {
@@ -10793,7 +10749,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 18,
+      "rank": 12,
       "story": "aacc309f14"
     },
     {
@@ -10818,7 +10774,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "8139d0858b"
     },
     {
@@ -10843,7 +10799,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 5,
       "story": "fc3d8269cd"
     },
     {
@@ -10868,7 +10824,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 20,
+      "rank": 14,
       "story": "e42d013d74"
     },
     {
@@ -10893,7 +10849,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 6,
       "story": "f1d35fd43e"
     },
     {
@@ -10918,7 +10874,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "e9f3cccfe4"
     },
     {
@@ -10943,7 +10899,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 21,
+      "rank": 14,
       "story": "ddba80c0e5"
     },
     {
@@ -10968,7 +10924,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "4cacbf2e75"
     },
     {
@@ -10993,7 +10949,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "260d58b60e"
     },
     {
@@ -11018,7 +10974,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "11409ba67e"
     },
     {
@@ -11043,7 +10999,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 21,
+      "rank": 14,
       "story": "0bf257ab8d"
     },
     {
@@ -11068,7 +11024,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "1ad105a2cd"
     },
     {
@@ -11093,7 +11049,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "9d394962e0"
     },
     {
@@ -11118,7 +11074,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "064dce5e6d"
     },
     {
@@ -11143,7 +11099,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 2,
       "story": "7f8097160f"
     },
     {
@@ -11168,7 +11124,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "1eceacf88f"
     },
     {
@@ -11193,7 +11149,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "ff372071fd"
     },
     {
@@ -11218,7 +11174,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "c0959f88f3"
     },
     {
@@ -11243,7 +11199,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "7fae08ffb1"
     },
     {
@@ -11268,7 +11224,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "f3fab8d01c"
     },
     {
@@ -11293,7 +11249,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "7d49373f74"
     },
     {
@@ -11318,7 +11274,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "fad4a8e458"
     },
     {
@@ -11343,8 +11299,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "7089bdee9f"
+    },
+    {
+      "title": "Crédito fica mais caro no Brasil e inadimplência aumenta em outubro, diz BC",
+      "summary": "Crédito fica mais caro no Brasil e inadimplência aumenta em outubro, diz BC &nbsp;&nbsp; viva.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBWRGZHSExoUlZUZEVuNExDTG9NNk85NDdVSmJhY29DTmJTSjRxX3dKc2I3OTEtT3phSFd5UFR4bmdGNlFiMEswWVdOeVkyc3FXWm1GX2VnMzZkSmFPb2tjQ3hIZXQ5NWdKZnp5Q240WWZlNXQ0QkJBOUowZEoyWEE3eldQSmE2Ni1VYVgwQnZoZ1RoU2pEUjIyelBhODZMV2xlU3F2aGFiUDA2?oc=5",
+      "published": "2026-11-27T13:15:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "inadimplência"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "inadimplência",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 6,
+      "story": "e4c12485df"
     },
     {
       "title": "Como conseguir ingressos para o festival gratuito do Nubank, com Black Eyed Peas e João Gomes?",
@@ -11368,7 +11349,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 7,
       "story": "33476bf17d"
     },
     {
@@ -11393,7 +11374,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "80f133b302"
     },
     {
@@ -11418,7 +11399,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 23,
+      "rank": 16,
       "story": "d06cb2ee11"
     },
     {
@@ -11467,8 +11448,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "b5347bee17"
+    },
+    {
+      "title": "Caneta emagrecedora",
+      "summary": "Caneta emagrecedora &nbsp;&nbsp; Goias.GOV",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VMVp3czNDaXdGdkdadl9yUjhxSEpmMXJCOUxEcVRhVW9sT3JyMVJnYjZ5Qm1NOUFMTmhxeW1Xc1I2ZE11MEFNMldsNlZhc2RSQnRTMXNvY0Y?oc=5",
+      "published": "2026-11-27T15:09:33+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "caneta emagrecedora"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "caneta emagrecedora",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "119eb08293"
     },
     {
       "title": "Console e papel higiênico lideram no Mercado Livre",
@@ -11492,7 +11498,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 24,
+      "rank": 17,
       "story": "365839871e"
     },
     {
@@ -11517,7 +11523,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 7,
       "story": "b0fb113bac"
     },
     {
@@ -11542,7 +11548,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 7,
       "story": "bf88d1d79a"
     },
     {
@@ -11567,7 +11573,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 24,
+      "rank": 17,
       "story": "a7fedd3b07"
     },
     {
@@ -11592,7 +11598,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 7,
       "story": "be5a266c34"
     },
     {
@@ -11617,7 +11623,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "dbb0ec3b79"
     },
     {
@@ -11642,7 +11648,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 7,
       "story": "0559d162fa"
     },
     {
@@ -11667,7 +11673,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 7,
       "story": "227b758d7e"
     },
     {
@@ -11692,7 +11698,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 7,
       "story": "45911112af"
     },
     {
@@ -11717,8 +11723,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 25,
+      "rank": 18,
       "story": "fa3cec4b7b"
+    },
+    {
+      "title": "EXCLUSIVE: Armani heirs consider buying small slice of fashion house in stake sale, sources say",
+      "summary": "EXCLUSIVE: Armani heirs consider buying small slice of fashion house in stake sale, sources say &nbsp;&nbsp; Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/armani-heirs-consider-buying-small-slice-fashion-house-stake-sale-sources-say-2026-11-27",
+      "published": "2026-11-27T19:02:20+00:00",
+      "source": "https://news.google.com/rss/search?q=site:reuters.com+business&hl=en-US&gl=US&ceid=US:en",
+      "matched_sectors": [
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "armani"
+      ],
+      "matches": [
+        {
+          "sector": "Global Consumer",
+          "alias": "armani",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "f326f5ab8a"
     },
     {
       "title": "Black Friday: além de papel higiênico, higiene e beleza são os mais vendidos do Mercado Livre",
@@ -11742,7 +11773,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 25,
+      "rank": 18,
       "story": "83de0e8103"
     },
     {
@@ -11767,8 +11798,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "a83b5a79eb"
+    },
+    {
+      "title": "Endividamento entre famílias aumenta em 28,7%, diz levantamento da FecomercioSP",
+      "summary": "Endividamento entre famílias aumenta em 28,7%, diz levantamento da FecomercioSP &nbsp;&nbsp; Exame",
+      "url": "https://exame.com/esferabrasil/endividamento-entre-familias-aumenta-em-287-diz-levantamento-da-fecomerciosp",
+      "published": "2026-11-27T19:55:32+00:00",
+      "source": "https://news.google.com/rss/search?q=site:exame.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "endividamento"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "endividamento",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "a805c4f736"
     },
     {
       "title": "PROGO® ajuda a conter o reganho de peso após as canetas",
@@ -11792,7 +11848,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 7,
       "story": "45911112af"
     },
     {
@@ -11817,7 +11873,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 8,
       "story": "09dffa1058"
     },
     {
@@ -11842,7 +11898,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 26,
+      "rank": 18,
       "story": "b407ab3b50"
     },
     {
@@ -11867,7 +11923,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 8,
       "story": "f74fcfc0be"
     },
     {
@@ -11892,7 +11948,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 27,
+      "rank": 19,
       "story": "096ddf3b15"
     },
     {
@@ -11917,7 +11973,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "e77683d707"
     },
     {
@@ -11942,8 +11998,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 9,
       "story": "a4ab4f7865"
+    },
+    {
+      "title": "Arquivos Drogarias Maestra",
+      "summary": "Arquivos Drogarias Maestra &nbsp;&nbsp; Mercado&amp;Consumo",
+      "url": "https://mercadoeconsumo.com.br/tag/drogarias-maestra",
+      "published": "2026-11-28T09:05:55+00:00",
+      "source": "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "drogarias"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "drogarias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 10,
+      "story": "f20586a326"
     },
     {
       "title": "Herdeiros da Armani avaliam comprar participação na grife em operação de venda de ações, diz agência",
@@ -11967,8 +12048,333 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 10,
       "story": "d7c86ab5a5"
+    },
+    {
+      "title": "Amancio Ortega, da Zara, adquire prédio em Lisboa e intensifica compra de imóveis",
+      "summary": "Amancio Ortega, da Zara, adquire prédio em Lisboa e intensifica compra de imóveis &nbsp;&nbsp; Bloomberg Línea Brasil",
+      "url": "https://www.bloomberglinea.com.br/negocios/amancio-ortega-da-zara-adquire-predio-em-lisboa-e-intensifica-compra-de-imoveis",
+      "published": "2026-11-28T12:48:15+00:00",
+      "source": "https://news.google.com/rss/search?q=site:bloomberglinea.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "zara"
+      ],
+      "matches": [
+        {
+          "sector": "Global Consumer",
+          "alias": "zara",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 24,
+      "story": "ec2602e2e8"
+    },
+    {
+      "title": "Infográfico: Calendário para definição da alíquota da CBS",
+      "summary": "Confira o que já foi deliberado e os próximos passos. Arraste o gráfico para o lado para ver todos os meses",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/infografico-calendario-para-definicao-da-aliquota-da-cbs",
+      "published": "2026-11-28T13:12:44+00:00",
+      "source": "https://www.jota.info/feed",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "cbs"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "cbs",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 4,
+      "story": "40b1a55f09"
+    },
+    {
+      "title": "Proibição das bets pode quadruplicar o mercado clandestino de apostas no país, diz estudo",
+      "summary": "Levantamento da consultoria britânica Regulus Partners estima que as apostas clandestinas podem movimentar quase US$ 4 bilhões no país em 2026, contra US$ 1 bilhão em 2025",
+      "url": "https://exame.com/brasil/proibicao-das-bets-pode-quadruplicar-o-mercado-clandestino-de-apostas-no-pais-diz-estudo",
+      "published": "2026-11-28T14:38:04+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "bets"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "bets",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "a2663a0a06"
+    },
+    {
+      "title": "Apesar da derrota na eleição em Taipé, Puma Shen surge como estrela do partido governista de Taiwan",
+      "summary": "Puma Shen perdeu a disputa — na qual tinha poucas chances — pela prefeitura de Taipé neste sábado (28), mas conquistou apoiadores por toda Taiwan, o que pode torná-lo um futuro candidato à presidência e uma figura incômoda para a China. O legislador de 44 anos, membro do Partido Democrático Progressista (DPP) — o mesmo do presidente Lai Ching-te —, reconheceu a derrota em um telefonema ao prefeito eleito Chiang Wan-an, do partido de oposição Kuomintang (KMT). Chiang venceu com folga, obtendo quase 54% dos votos, contra pouco menos de 46% de Shen. Embora o DPP não tenha conseguido conquistar Taipé — algo que não ocorre desde 1994 —, vale notar que, quando Shen iniciou sua campanha há seis meses, ele aparecia nas pesquisas com uma desvantagem de quase 30 pontos percentuais em relação a Chiang. O impulso que ele ganhou em Taipé levou outros candidatos do DPP a buscarem seu apoio em comícios por toda a ilha, onde o partido conquistou mais cidades e caminha para vencer no voto popular em eleições locais pela primeira vez desde 2014. “O que vimos é que ele é, na verdade, muito mais capaz e competente do que grande parte dos atuais nomes cotados pelo DPP para o futuro político”, afirmou Lev Nachman, professor associado da Universidade Nacional de Taiwan, sugerindo que uma candidatura presidencial em 2032 ou 2036 é uma possibilidade. “Certamente ainda ouviremos falar muito de Puma.” A candidatura de Shen à prefeitura impôs uma pressão inesperada sobre Chiang, de 47 anos, frequentemente apontado como um futuro candidato à presidência. Chiang é tido como bisneto de Chiang Kai-shek, que, após ser derrotado na guerra civil chinesa pelos comunistas de Mao Zedong, fugiu para Taiwan com o que restou do governo da República da China. O KMT defende, atualmente, relações mais estreitas com a China — país que Chiang já visitou, inclusive reunindo-se com autoridades chinesas. Shen, por outro lado, é detestado por Pequim, que o classificou como um “separatista pró-independência obstinado” e lhe impôs sanções, em grande parte simbólicas. A polícia da cidade de Chongqing, no sudoeste do país, chegou a incluí-lo em uma lista de “procurados” e ameaçou prendê-lo caso ele viajasse para o exterior. “Pequim tentou de todas as formas desacreditá-lo”, afirmou Yen Wei-ting, pesquisador assistente na Academia Sinica, em Taipei. No entanto, o perfil de Shen acabou ganhando ainda mais destaque. “Agora, as pessoas vão ouvir o que ele tem a dizer.” Embora Shen tenha perdido a eleição, ele demonstrou capacidade de mobilizar eleitores por meio de estratégias de campanha inovadoras, comunicação clara e sua competência como um formulador de políticas públicas sério, observou William Yang, analista sênior para o Nordeste Asiático no International Crisis Group. “Essas qualidades o preparam para ocupar, futuramente, cargos mais elevados no gabinete ou para participar de campanhas eleitorais em nível nacional.” Shen, que obteve seu doutorado em criminologia pela Universidade da Califórnia, em Irvine, liderou pesquisas sobre as diversas maneiras pelas quais a China tenta influenciar — ou até mesmo minar — a democracia insular de 23 milhões de habitantes, a qual Pequim espera, um dia, controlar. Ele foi cofundador da Kuma Academy, uma iniciativa que visa educar o público sobre a guerra moderna, ajudar as pessoas a identificar a manipulação de informações e superar o medo de um conflito. Essas ações elevaram seu perfil, levando-o a conquistar um assento no Legislativo em 2024. Shen contribuiu para a campanha de Lai, focando em aumentar a conscientização global sobre as ações da China — país que ameaça invadir Taiwan para sustentar suas reivindicações de soberania. No ano passado, Shen declarou a legisladores alemães que a desinformação propagada por Estados autoritários representa uma ameaça à democracia e aos direitos humanos, ressaltando que as intimidações de Pequim não o impedirão de se manifestar. “Isto é Taiwan, isto é liberdade, e nós jamais recuaremos”, afirmou Shen. Antes da eleição de sábado, o governo alertou para tentativas da China de interferir no processo por meio de deepfakes gerados por inteligência artificial, campanhas de desinformação, financiamento ilícito e ataques cibernéticos. “Esta eleição evidenciou, de fato, o impacto da guerra cognitiva”, disse Wang, uma jovem na casa dos vinte anos que trabalha em escritório e compareceu ao comício de Shen no sábado. “Havia todo tipo de boato circulando, e muitos deles nunca tiveram a oportunidade de ser devidamente esclarecidos ou refutados.” Mas Shen pediu aos seus apoiadores, que estavam em lágrimas, que respeitassem o resultado. “Os resultados são reais”, disse ele. “Podemos perder uma eleição, mas não deixem que a democracia de Taiwan seja perdida.” Os apoiadores de Shen autodenominaram-se parte de uma “onda oceânica” — uma referência ao último caractere de seu nome em chinês, “yang”, que significa oceano. “A ‘onda oceânica’ transformou a cultura eleitoral de Taiwan, defendendo uma campanha positiva”, disse Lai em um discurso no qual elogiou Shen. “Continuem unidos — certamente haverá outra oportunidade na próxima vez.” Ao evitar discussões sobre as relações entre os dois lados do Estreito e concentrar sua campanha em questões do cotidiano das famílias, Shen conseguiu reduzir a vantagem de Chiang, realizando grandes comícios. Na noite de sexta-feira, ele já era um nome conhecido por todos; mais de meio milhão de pessoas acompanharam uma transmissão ao vivo na qual ele respondeu a perguntas, recebeu convidados e apresentou sua família. Cerca de 400 estabelecimentos — incluindo cafés, livrarias, igrejas e até um salão de manicure — registraram-se para transmitir o bate-papo online. “É algo impressionante para um político que nunca havia disputado uma eleição um resultado desses, disse Yen, da Academia Sinica.",
+      "url": "https://valor.globo.com/mundo/noticia/2026/11/28/apesar-da-derrota-na-eleicao-em-taipe-puma-shen-surge-como-estrela-do-partido-governista-de-taiwan.ghtml",
+      "published": "2026-11-28T15:48:40+00:00",
+      "source": "https://pox.globo.com/rss/valor",
+      "matched_sectors": [
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "puma"
+      ],
+      "matches": [
+        {
+          "sector": "Global Consumer",
+          "alias": "puma",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "2f237ce1c7"
+    },
+    {
+      "title": "Arquivos rede hoteleira",
+      "summary": "Arquivos rede hoteleira &nbsp;&nbsp; Mercado&amp;Consumo",
+      "url": "https://mercadoeconsumo.com.br/tag/rede-hoteleira",
+      "published": "2026-11-28T17:56:07+00:00",
+      "source": "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Viagens"
+      ],
+      "matched_aliases": [
+        "rede hoteleira"
+      ],
+      "matches": [
+        {
+          "sector": "Viagens",
+          "alias": "rede hoteleira",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 11,
+      "story": "cf0758f0f8"
+    },
+    {
+      "title": "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+      "summary": "A Black Friday desta sexta-feira (27) movimentou mais de R$ 5,4 bilhões em compras online, um avanço de 3% em relação ao faturamento registrado na mesma data de 2025. As promoções geraram 10,5 milhões de pedidos, 10,5% a mais do que no ano passado. Leia mais (11/28/2026 - 16h33)",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml",
+      "published": "2026-11-28T19:33:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "compras online"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "compras online",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 12,
+      "story": "5570fe6e4a"
+    },
+    {
+      "title": "Brasileiro gasta menos por compra, mas vendas online na Black Friday 2026 movimentam 5,45 bilhões",
+      "summary": "Levantamento da plataforma de inteligência de mercado Neotrust mostra os setores que tiveram mais vendas e os que decepcionaram; confira",
+      "url": "https://www.estadao.com.br/economia/negocios/brasileiro-gasta-menos-por-compra-mas-vendas-online-na-black-friday-2026-movimentam-545-bilhoes",
+      "published": "2026-11-28T22:15:13+00:00",
+      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "vendas online"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "vendas online",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 12,
+      "story": "7bd4ce0c98"
+    },
+    {
+      "title": "Black Friday movimenta R$ 5,45 bilhões no comércio eletrônico brasileiro",
+      "summary": "Black Friday movimenta R$ 5,45 bilhões no comércio eletrônico brasileiro &nbsp;&nbsp; E-Commerce Brasil",
+      "url": "https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-545-bilhoes-no-comercio-eletronico-brasileiro",
+      "published": "2026-11-28T22:32:03+00:00",
+      "source": "https://news.google.com/rss/search?q=site:ecommercebrasil.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "comércio eletrônico"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "comércio eletrônico",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 12,
+      "story": "281511e3fd"
+    },
+    {
+      "title": "Descarte irregular de canetas emagrecedoras eleva risco a coletores de lixo",
+      "summary": "Descarte irregular de canetas emagrecedoras eleva risco a coletores de lixo &nbsp;&nbsp; G1",
+      "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/descarte-irregular-de-canetas-emagrecedoras-eleva-risco-a-coletores-de-lixo-15290993.ghtml",
+      "published": "2026-11-28T23:20:22+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 5,
+      "story": "614c7616f7"
+    },
+    {
+      "title": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
+      "summary": "O governo tem pouco mais de 30 dias para resolver uma série de pendências e garantir a implementação da reforma tributária em 1º de janeiro ou adiar o início da transição entre os dois sistemas. Uma postergação dependeria do aval do Congresso e do apoio de estados e municípios e pode gerar um buraco de R$ 50 bilhões no Orçamento de 2027 . Leia mais (11/28/2026 - 23h00)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml",
+      "published": "2026-11-29T02:00:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 13,
+      "story": "4f4a7dbe30"
+    },
+    {
+      "title": "Secretário da Receita descarta adiar início da reforma tributária e diz que não punirá erros de boa-fé",
+      "summary": "O secretário da Receita Federal , Robinson Barreirinhas, afirma à Folha que o órgão está preparado para a largada da reforma tributária do consumo, em 1º de janeiro de 2027, e descarta o adiamento da migração para o novo sistema. Leia mais (11/28/2026 - 23h00)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/secretario-da-receita-descarta-adiar-inicio-da-reforma-tributaria-e-diz-que-nao-punira-erros-de-boa-fe.shtml",
+      "published": "2026-11-29T02:00:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 13,
+      "story": "dc25764474"
+    },
+    {
+      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+      "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+      "published": "2026-11-29T05:00:11+00:00",
+      "source": "https://www.ft.com/rss/home",
+      "matched_sectors": [
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "eli lilly"
+      ],
+      "matches": [
+        {
+          "sector": "Global Consumer",
+          "alias": "eli lilly",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 30,
+      "story": "5ab04141ae"
+    },
+    {
+      "title": "Mercado de canetas emagrecedoras cresce 78% em doses e 67% em faturamento em 2026",
+      "summary": "Mercado de canetas emagrecedoras cresce 78% em doses e 67% em faturamento em 2026 &nbsp;&nbsp; O GLOBO",
+      "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/11/mercado-de-canetas-emagrecedoras-cresce-78percent-em-doses-e-67percent-em-faturamento-em-2026.ghtml",
+      "published": "2026-11-29T08:58:33+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 15,
+      "story": "3924404a00"
     },
     {
       "title": "Vendas de alimentos avançam e têm semana recorde",
@@ -12451,7 +12857,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "92c0af720a"
     },
     {
@@ -12484,7 +12890,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "f33629d04e"
     },
     {
@@ -12517,7 +12923,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "4bfc1b9c82"
     },
     {
@@ -12550,7 +12956,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "b585a72ffe"
     },
     {
@@ -12649,7 +13055,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 3,
+      "rank": 2,
       "story": "ebaddbd2aa"
     },
     {
@@ -12682,7 +13088,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 1,
+      "rank": 0,
       "story": "d7351bd44e"
     },
     {
@@ -12715,7 +13121,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 3,
+      "rank": 2,
       "story": "511c18e358"
     },
     {
@@ -12748,8 +13154,74 @@
         }
       ],
       "score": 16.0,
-      "rank": 4,
+      "rank": 2,
       "story": "904ac3bf85"
+    },
+    {
+      "title": "Aeroportos impulsionam receita com aluguel de áreas da União para megaigreja, hotéis e escola",
+      "summary": "Concessionárias de aeroportos passaram a obter novas fontes de receita com o aluguel de áreas ociosas para marcas de varejo, uma megaigreja de 30 mil metros quadrados, um hospital, uma escola bilíngue, hotéis e galpões logísticos, entre outros empreendimentos. Os espaços pertencem à União e fazem parte dos contratos de concessões. Leia mais (11/28/2026 - 12h30)",
+      "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/11/aeroportos-impulsionam-receita-com-aluguel-de-areas-da-uniao-para-megaigreja-hoteis-e-escola.shtml",
+      "published": "2026-11-28T15:30:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "galpões",
+        "galpões logísticos"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "galpões logísticos",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "galpões",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 16.0,
+      "rank": 4,
+      "story": "97c9e81f17"
+    },
+    {
+      "title": "O Que Se Sabe sobre a Invasão Hacker À Nuvem da Força Aérea dos EUA",
+      "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. A plataforma reúne serviços de Microsoft, Amazon, Oracle e Alphabet e sustenta sistemas de pessoal, logística, manutenção e munições O post O Que Se Sabe sobre a Invasão Hacker À Nuvem da Força Aérea dos EUA apareceu primeiro em Forbes Brasil .",
+      "url": "https://forbes.com.br/forbes-tech/2026/11/o-que-se-sabe-sobre-a-invasao-hacker-a-nuvem-da-forca-aerea-dos-eua",
+      "published": "2026-11-28T19:39:46+00:00",
+      "source": "https://forbes.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "amazon",
+        "logística"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "logística",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "amazon",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 16.0,
+      "rank": 2,
+      "story": "8c9c2fe7b4"
     },
     {
       "title": "Setor de beleza avança com refis",
@@ -12789,7 +13261,7 @@
         }
       ],
       "score": 12.0,
-      "rank": 2,
+      "rank": 1,
       "story": "2a49331f35"
     },
     {
@@ -12831,7 +13303,7 @@
         }
       ],
       "score": 12.0,
-      "rank": 2,
+      "rank": 1,
       "story": "5b624206f1"
     },
     {
@@ -12966,7 +13438,7 @@
         }
       ],
       "score": 10.0,
-      "rank": 2,
+      "rank": 1,
       "story": "bfdc76a2a7"
     },
     {
@@ -13000,58 +13472,8 @@
         }
       ],
       "score": 10.0,
-      "rank": 3,
+      "rank": 2,
       "story": "99dc12e1bf"
-    },
-    {
-      "title": "O que Lula 4 deve fazer para intensificar proteção e mobilidade social",
-      "summary": "[RESUMO] Coordenador do grupo de trabalho que definiu as bases do Bolsa Família em 2003, no primeiro governo Lula , economista analisa de que maneira o petista, em seu quarto mandato, pode abrir um novo ciclo democrático, comprometido com redução de desigualdades e mobilidade social significativa. Para viabilizar esses objetivos, propõe uma Política Social 4.0, na qual União, estados e municípios atuem de forma coordenada, usando inteligência e tecnologia para conectar pessoas e famílias aos serviços de proteção e às oportunidades de prosperidade social. Leia mais (11/21/2026 - 23h00)",
-      "url": "https://www1.folha.uol.com.br/ilustrissima/2026/11/o-que-lula-4-deve-fazer-para-intensificar-protecao-e-mobilidade-social.shtml",
-      "published": "2026-11-22T02:00:00+00:00",
-      "source": "https://feeds.folha.uol.com.br/poder/rss091.xml",
-      "matched_sectors": [
-        "Economia"
-      ],
-      "matched_aliases": [
-        "bolsa família"
-      ],
-      "matches": [
-        {
-          "sector": "Economia",
-          "alias": "bolsa família",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 1,
-      "story": "3768fd7e42"
-    },
-    {
-      "title": "O consumidor quer saúde. Mas quem está disposto a pagar por ela",
-      "summary": "ARTIGO: Por que construir um negócio B2C é tão difícil — e o que Wellhub, Oura, Hims &#038; Hers e as empresas mais valiosas da saúde ensinam sobre distribuição, recorrência e crescimento",
-      "url": "https://exame.com/exame-in/o-consumidor-quer-saude-mas-quem-esta-disposto-a-pagar-por-ela",
-      "published": "2026-11-22T07:00:52+00:00",
-      "source": "https://exame.com/feed/",
-      "matched_sectors": [
-        "Academias"
-      ],
-      "matched_aliases": [
-        "wellhub"
-      ],
-      "matches": [
-        {
-          "sector": "Academias",
-          "alias": "wellhub",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 1,
-      "story": "fb27760228"
     },
     {
       "title": "Varejo faz raio-x de consumidor da Black Friday",
@@ -14025,7 +14447,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "2b6c718e96"
     },
     {
@@ -14050,7 +14472,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "62690cf4ad"
     },
     {
@@ -14100,7 +14522,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "027a5189d7"
     },
     {
@@ -14150,7 +14572,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "e52db4c5a3"
     },
     {
@@ -14175,7 +14597,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "08f5cc10f6"
     },
     {
@@ -14250,7 +14672,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "81a3433041"
     },
     {
@@ -14275,7 +14697,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 1,
+      "rank": 0,
       "story": "3062b68f0a"
     },
     {
@@ -14375,7 +14797,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "34a9473594"
     },
     {
@@ -14400,7 +14822,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "a326c7289e"
     },
     {
@@ -14425,7 +14847,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "e1dc6ad6f7"
     },
     {
@@ -14450,7 +14872,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "22e6153afb"
     },
     {
@@ -14475,7 +14897,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "af9264af14"
     },
     {
@@ -14500,7 +14922,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "bad2785129"
     },
     {
@@ -14525,7 +14947,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "6b387a6b0a"
     },
     {
@@ -14550,7 +14972,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "82c40c789b"
     },
     {
@@ -14575,7 +14997,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "bcf07971b9"
     },
     {
@@ -14600,7 +15022,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "1973afae88"
     },
     {
@@ -14625,7 +15047,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 4,
+      "rank": 2,
       "story": "33b51905ae"
     },
     {
@@ -14652,6 +15074,156 @@
       "score": 8.0,
       "rank": 1,
       "story": "dd33513d74"
+    },
+    {
+      "title": "Final da Libertadores movimenta milhões e atrai cada vez mais patrocinadores",
+      "summary": "A final da Copa Libertadores 2026 entre Palmeiras e Estudiantes, neste sábado (28), em Montevidéu, no Uruguai, também movimenta negócios fora de campo. A decisão deve gerar impacto econômico de aproximadamente US$ 70 milhões (cerca de R$ 430 milhões) no país, segundo estimativa da divulgada pela Conmebol. De acordo com o Ministério de Turismo do Uruguai, a expectativa é receber entre 40 mil e 50 mil turistas estrangeiros. Desde a adoção do modelo de jogo único, em 2019, o número de marcas parceiras da competição passou de oito para 18, alta de 125%. As receitas comerciais cresceram 43% na comparação entre os ciclos de 2019 a 2022 e de 2023 a 2026. Os dados também foram divulgados pela Conmebol e pela FC Diez Media, agência responsável pela gestão comercial das competições de clubes da entidade. A mudança no formato das finais concentrou em uma única cidade as ações de patrocinadores e atividades para torcedores. Nesta edição, a Conmebol promoveu a Libertadores Experience, evento gratuito realizado entre os dias 25 e 27 de novembro, na Rambla de Montevidéu, com atividades para torcedores, atrações musicais e espaços de ativação das marcas. Outra novidade é a estreia de um show no intervalo da decisão. A apresentação ficará a cargo do cantor e DJ brasileiro Pedro Sampaio, em uma ação patrocinada pela Coca-Cola. A iniciativa aproxima a final de formatos de entretenimento adotados em outros eventos esportivos internacionais. O crescimento comercial também acompanha o aumento das premiações. Em 2026, o campeão receberá US$ 25 milhões pela conquista do título, enquanto o vice ficará com US$ 7 milhões. Entre 2015 e 2026, os investimentos da Conmebol em premiações cresceram 439%.",
+      "url": "https://valor.globo.com/empresas/noticia/2026/11/28/final-da-libertadores-movimenta-milhes-e-atrai-cada-vez-mais-patrocinadores.ghtml",
+      "published": "2026-11-28T14:43:28+00:00",
+      "source": "https://pox.globo.com/rss/valor/empresas",
+      "matched_sectors": [
+        "Viagens"
+      ],
+      "matched_aliases": [
+        "turismo"
+      ],
+      "matches": [
+        {
+          "sector": "Viagens",
+          "alias": "turismo",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "007bf9a2ea"
+    },
+    {
+      "title": "Movimento propõe cobrar sem pressionar em Porto Alegre",
+      "summary": "Empresas de Porto Alegre serão convidadas, a partir de 23 de novembro, a assumir compromissos públicos sobre a forma como cobram clientes com pagamentos atrasados. A proposta faz parte do #NegociaPortoAlegre, movimento que pretende incentivar uma mudança nas práticas de cobrança, substituindo abordagens baseadas em pressão por alternativas que priorizem o diálogo, a transparência e a construção de acordos possíveis para ambas as partes. A iniciativa surge em um cenário de inadimplência elevada. Em setembro de 2026, 38,08% dos consumidores e 16,15% das empresas de Porto Alegre apresentavam registros de inadimplência, segundo levantamento da Câmara de Dirigentes Lojistas de Porto Alegre (CDL POA), elaborado com dados da Equifax Boa Vista. No mesmo período, o Brasil alcançou 84,2 milhões de consumidores inadimplentes, o maior número da série histórica da Serasa, iniciada em 2016. Os indicadores ajudam a dimensionar um desafio que ultrapassa o setor financeiro e está presente na rotina de escolas, academias, clínicas, empresas de telecomunicações e outros prestadores de serviços. Para esses estabelecimentos, recuperar pagamentos é parte da manutenção do negócio. Para o consumidor, porém, uma cobrança conduzida sem considerar sua realidade financeira pode transformar uma dificuldade temporária em um conflito prolongado. É nesse ponto que o movimento pretende atuar. Sob o conceito \"Negociar é o novo cobrar\", a proposta é incentivar empresas a tratar o atraso como uma situação que exige diálogo e alternativas concretas, sem deixar de reconhecer o direito de receber pelos serviços prestados. Seis compromissos para mudar a relação com o consumidor O #NegociaPortoAlegre estabelece seis compromissos para as organizações interessadas em participar. Entre eles estão a oferta de pelo menos uma condição flexível de renegociação, a apresentação das condições por escrito antes do pagamento e a adoção de práticas de cobrança livres de ameaças, constrangimentos ou falsas situações de urgência. As empresas também devem alinhar suas equipes ao padrão de atendimento proposto pelo movimento, realizar o cadastro na plataforma e assumir o compromisso de retirar a negativação em até cinco dias úteis após o pagamento da entrada de um acordo. Embora parte dessas práticas esteja relacionada a direitos já assegurados pelo Código de Defesa do Consumidor, a iniciativa pretende reunir os compromissos em um modelo público de adesão, com critérios definidos e possibilidade de acompanhamento. Cada estabelecimento terá autonomia para estabelecer as condições de negociação que pode oferecer, respeitando suas características comerciais e operacionais. A proposta não é criar uma política única de descontos, mas incentivar uma postura comum no relacionamento com consumidores que enfrentam dificuldades para manter seus pagamentos em dia. Para identificar as participantes, o movimento contará com um selo digital vinculado ao canal de negociação de cada empresa. A adesão será gratuita e dependerá da análise das informações fornecidas e da disponibilização de um meio efetivo para que os consumidores possam consultar condições e buscar alternativas para regularizar suas pendências. Iniciativa nasce em Porto Alegre e prevê acompanhamento público O Grupo Flex, empresa sediada em Porto Alegre e especializada na negociação de contratos financeiros, foi a primeira organização a aderir à iniciativa. A proposta foi estruturada para permitir a participação de empresas independentes de diferentes setores da economia local, ampliando seu alcance e incentivando a adesão de novas organizações. A iniciativa busca incentivar uma reflexão sobre o papel das empresas na condução das cobranças e sobre a importância de preservar o relacionamento comercial mesmo quando existem pagamentos pendentes. O princípio é que flexibilidade e clareza podem contribuir para construir acordos mais sustentáveis, sem transferir a responsabilidade financeira exclusivamente para uma das partes. Além do processo de adesão, o #NegociaPortoAlegre prevê a divulgação de informações sobre a evolução do projeto. Uma revista própria apresentará os compromissos estabelecidos e, em edições posteriores, indicadores relacionados à participação de empresas, negociações realizadas e práticas de cobrança. A primeira edição foi preparada como marco inicial da iniciativa, enquanto uma segunda publicação, prevista para fevereiro de 2027, deverá apresentar os primeiros resultados. O acompanhamento pretende permitir que os compromissos anunciados sejam avaliados a partir de informações concretas, preservando os dados pessoais dos consumidores. O lançamento ocorre em um período marcado pelo pagamento do 13º salário, pelas compras de fim de ano e pelo planejamento das despesas de janeiro. A proximidade dessas datas também reforça o debate sobre a importância de negociar compromissos financeiros de acordo com a capacidade de pagamento de cada consumidor. Com adesões previstas até 31 de janeiro de 2027, o movimento pretende ampliar a participação de empresas da capital e estimular a adoção de práticas que conciliem a necessidade de receber com o respeito a quem precisa pagar. As informações sobre os compromissos, o processo de adesão e as empresas participantes estão previstas para consulta no endereço www.negociapoa.com.br.",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/11/28/movimento-propoe-cobrar-sem-pressionar-em-porto-alegre-1.ghtml",
+      "published": "2026-11-28T15:11:06+00:00",
+      "source": "https://pox.globo.com/rss/valor",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "inadimplência"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "inadimplência",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "0ccd36e1f0"
+    },
+    {
+      "title": "Vendas na Black Friday têm alta parcial de 6,7%, diz Itaú",
+      "summary": "De acordo com o banco, o destaque vai para o e-commerce, que avançou 11% até a tarde de sexta-feira. Balanço completo deve sair nos próximos dias",
+      "url": "https://veja.abril.com.br/economia/vendas-na-black-friday-tem-alta-parcial-de-67-diz-itau",
+      "published": "2026-11-28T15:27:52+00:00",
+      "source": "https://veja.abril.com.br/economia/feed",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "e-commerce"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "e-commerce",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "fa5285b2c4"
+    },
+    {
+      "title": "Hackers invadem plataforma de computação Cloud One, carro-chefe da Força Aérea dos EUA",
+      "summary": "Hackers invadiram a principal plataforma de computação em nuvem da Força Aérea dos EUA, segundo informaram à Reuters três pessoas a par do assunto, em um episódio que pode comprometer uma vasta quantidade de dados confidenciais de natureza tática, de pessoal e logística. A invasão na Cloud One foi descoberta há cerca de um mês, durante trabalhos de atualização do sistema, disseram duas dessas pessoas, acrescentando que a descoberta causou interrupções em toda a plataforma. A Reuters não conseguiu identificar os hackers, nem determinar a extensão total da invasão ou se algum dado foi roubado. Em comunicado à Reuters, a Força Aérea afirmou que \"não comenta sobre a postura de segurança, vulnerabilidades ou status operacional de redes e sistemas específicos\". \"Tomamos continuamente medidas prudentes para proteger as informações, os sistemas e as capacidades de missão do Departamento (da Força Aérea).\" UM SERVIÇO INTEGRAL Lançado em 2017, o Cloud One tinha como objetivo servir como um balcão único para as necessidades de TI da Força Aérea, combinando os recursos de quatro operadoras -- Microsoft, Amazon, Oracle e Alphabet -- para alimentar dezenas de aplicativos, incluindo aqueles que gerenciam dados de pessoal e pagamentos, bem como logística e manutenção. Entre eles estão o Sistema de Comando e Controle Baseado em Nuvem da Força Aérea, que reúne dados de radares de defesa aérea e outras fontes de dados de toda a América do Norte, e o Sistema Integrado de Munições de Combate de Teatro de Operações, que rastreia bombas e mísseis em mais de 200 bases da Força Aérea dos EUA em todo o mundo. A SAIC SAIC.O foi a principal contratada do Cloud One até 2026, quando a Leidos LDOS.N assumiu o projeto. A SAIC não respondeu a um pedido de comentário. A Leidos encaminhou as perguntas à Força Aérea. O Cloud One está entre as maiores plataformas em nuvem das Forças Armadas dos EUA, segundo duas das fontes. \"Uma violação aqui é algo muito sério\", disse uma das fontes. Os investigadores chamaram o Cyber Command, a força cibernética das Forças Armadas dos EUA, para avaliar os danos, disse uma das fontes. O Cyber Command não respondeu aos pedidos de comentário. A Reuters não conseguiu identificar a vulnerabilidade específica explorada pelos hackers. SÉRIE DE ATAQUES A notícia da violação surge em meio a uma crescente preocupação com invasões impulsionadas por IA, um problema particularmente grave para redes baseadas em nuvem devido à capacidade dos modelos de IA de detectar rapidamente pontos fracos em amplas áreas. O governo dos EUA já vem lidando com as consequências de pelo menos seis outros incidentes cibernéticos divulgados recentemente, incluindo dois no FBI, um ataque anterior aos dados do Pentágono, um vazamento recente de informações de funcionários do Departamento de Segurança Interna, uma violação que afetou pelo menos duas agências de espionagem e um ataque ao Departamento do Treasury. A Cloud One há muito tempo está na mira dos hackers. Em um comentário de 2023 publicado pela revista online FedScoop, a direção da Cloud One destacou o que chamou de \"taxa de sucesso de 100%\" ao repelir o que descreveram como um número \"impressionante\" de tentativas de invasão da plataforma. \"Não há margem para erros quando se trata de segurança\", escreveu a liderança da Cloud One.",
+      "url": "https://valor.globo.com/mundo/noticia/2026/11/28/hackers-invadem-plataforma-de-computao-cloud-one-carro-chefe-da-fora-area-dos-eua.ghtml",
+      "published": "2026-11-28T17:08:01+00:00",
+      "source": "https://pox.globo.com/rss/valor",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "logística"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "logística",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "34a9473594"
+    },
+    {
+      "title": "Black Friday perde fôlego e cresce só 3% na sexta-feira",
+      "summary": "A sexta-feira (27) da Black Friday deste ano, o dia tradicional de compras na data, movimentou R$ 5,45 bilhões no comércio eletrônico brasileiro, crescimento nominal de 3% em relação à mesma data de 2025. Ao se considerar a inflação acumulada no período (4,63% pelo IPCA), a venda teve queda real. Os dados fazem parte de um levantamento publicado neste sábado (28) pela Confi, por meio de sua solução de inteligência de mercado Neotrust. Leia também: Black Friday desacelera e cresce 5,6% na sexta-feira, ante 16,1% na véspera Véspera da Black Friday tem alta de 16,1% nas vendas Com Black Friday menos agressiva, veja quais são campeões de vendas Trata-se de uma desaceleração versus a quinta-feira (26), quando as vendas avançaram cerca de 16%, e ainda está abaixo da média de crescimento para o on-line projetada por entidades e empresas para o evento deste ano. Alto endividamento das famílias e existência de descontos e ofertas num nível menos agressivo do que em outros anos, como informado por empresas ontem, pode ter afetado o desempenho na data principal da Black Friday. Ao longo das 24 horas, foram realizados 10,49 milhões de pedidos, alta de 10,5%. O tíquete médio caiu 5,5%, passando de R$ 549,83 para R$ 519,79. Apesar do desempenho fraco, o volume registrado ontem equivale a 4,5 vezes a média diária de faturamento do setor em 2026, de R$ 1,2 bilhão. “O consumidor aproveitou a data para fazer mais pedidos, mas gastou menos, em média, por compra. Esse movimento sugere maior atenção aos preços e às oportunidades, com decisões de consumo que não necessariamente envolvem produtos de maior valor”, disse em nota Pedro Chiamulera, CEO da Confi. Na quinta-feira (26), o comércio eletrônico faturou R$ 2,94 bilhões, crescimento nominal de 16,1% em relação à quinta-feira equivalente de 2025. Ao se somar quinta-feira e sexta-feira, as datas movimentaram R$ 8,39 bilhões, avanço nominal de 7,2%, com 19 milhões de pedidos (alta de 18,7%). A empresa projeta cerca de 20% de alta para o período de quinta-feira a domingo, portanto, a variação está abaixo da estimativa e dependeria de uma aceleração forte na demanda para bater esse número. De acordo com Léo Bicalho, diretor de inteligência de mercado da Neotrust, a diferença nas taxas de crescimento entre quinta-feira e sexta-feira mostra como as vendas vêm sendo antecipadas ao longo do mês. \"Para o varejo, isso exige uma estratégia comercial mais distribuída, capaz de sustentar o interesse do consumidor ao longo de vários dias”, disse em comunicado. Segundo ele, a sexta-feira ainda concentra a procura por produtos de maior valor, especialmente nos departamentos de eletrodomésticos, eletrônicos e telefonia. Entre os departamentos de maior faturamento, eletrodomésticos liderou, com R$ 794,1 milhões movimentados na sexta-feira, crescimento de 6,1% em relação a 2025. Telefonia registrou R$ 451,8 milhões (alta de 4,7%), enquanto moda e acessórios somou R$ 414,8 milhões (avanço de 2,4%). Esses dois últimos, em termos reais, tiveram alta bem próxima ou abaixo da inflação acumulada do período, de cerca de 4,6%.",
+      "url": "https://valor.globo.com/empresas/noticia/2026/11/28/black-friday-perde-flego-e-cresce-s-3-pontos-percentuais-na-sexta-feira.ghtml",
+      "published": "2026-11-28T19:29:39+00:00",
+      "source": "https://pox.globo.com/rss/valor/empresas",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "comércio eletrônico"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "comércio eletrônico",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "2d1472d0bd"
+    },
+    {
+      "title": "Sustentabilidade tem preço: esse custo pode gerar créditos de PIS/Cofins?",
+      "summary": "Transição tributária traz oportunidade de rever interpretações, aprimorar a gestão e identificar créditos legítimos",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/sustentabilidade-tem-preco-esse-custo-pode-gerar-creditos-de-pis-cofins",
+      "published": "2026-11-29T06:04:39+00:00",
+      "source": "https://www.jota.info/feed",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "transição tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "transição tributária",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 1,
+      "story": "e5c19fc9a8"
     }
   ]
 }
