@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T10:57:35.537646+00:00",
-  "count": 512,
-  "new_this_run": 4,
+  "generated_at": "2026-12-05T12:17:42.817303+00:00",
+  "count": 517,
+  "new_this_run": 10,
   "articles": [
     {
       "title": "Tirzepatida, semaglutida e liraglutida: o que cada caneta emagrecedora",
@@ -171,7 +171,7 @@
         }
       ],
       "score": 100.0,
-      "rank": 6,
+      "rank": 5,
       "story": "9201e4cc28"
     },
     {
@@ -442,7 +442,7 @@
         }
       ],
       "score": 80.0,
-      "rank": 43,
+      "rank": 42,
       "story": "beaffd4d2f"
     },
     {
@@ -983,7 +983,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 8,
+      "rank": 7,
       "story": "fb035ee3ce"
     },
     {
@@ -1131,7 +1131,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 27,
+      "rank": 26,
       "story": "90542535be"
     },
     {
@@ -1172,7 +1172,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 13,
+      "rank": 12,
       "story": "a65fa602de"
     },
     {
@@ -1213,7 +1213,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 9,
+      "rank": 8,
       "story": "b78002b6a3"
     },
     {
@@ -1338,7 +1338,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 37,
+      "rank": 36,
       "story": "9060e5ffac"
     },
     {
@@ -1380,8 +1380,49 @@
         }
       ],
       "score": 60.0,
-      "rank": 62,
+      "rank": 61,
       "story": "662e54e737"
+    },
+    {
+      "title": "Raia e Drogasil levam campanha para trocar selos por produtos esportivos a 1,5 mil farmácias em SP",
+      "summary": "Clientes poderão acumular um selo a cada R$ 20 em compras e trocá-los por produtos da Le Coq Sportif com descontos de até 97%",
+      "url": "https://exame.com/negocios/raia-e-drogasil-levam-campanha-para-trocar-selos-por-produtos-esportivos-a-15-mil-farmacias-em-sp",
+      "published": "2026-12-05T08:08:13+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "drogasil",
+        "farmácias",
+        "raia"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "raia",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "drogasil",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 32,
+      "story": "35db7f7ae4"
     },
     {
       "title": "Anvisa aprova duas novas canetas emagrecedoras; veja quais são e para que servem",
@@ -1626,7 +1667,7 @@
         }
       ],
       "score": 56.0,
-      "rank": 25,
+      "rank": 24,
       "story": "dc3b87ed7a"
     },
     {
@@ -1677,6 +1718,55 @@
       "score": 56.0,
       "rank": 36,
       "story": "c283586f02"
+    },
+    {
+      "title": "O próximo voo da Academia Gaviões 24h: chegar a 230 unidades e estrear no setor de educação",
+      "summary": "Fundada em uma garagem em São Paulo há 52 anos, a rede de academias já opera no Brasil e no Paraguai e agora investe R$ 500 mil na criação de um instituto de formação profissional",
+      "url": "https://exame.com/negocios/o-proximo-voo-da-academia-gavioes-24h-chegar-a-230-unidades-e-estrear-no-setor-de-educacao",
+      "published": "2026-12-05T08:01:02+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Academias"
+      ],
+      "matched_aliases": [
+        "academia",
+        "academia gaviões",
+        "academias",
+        "rede de academias"
+      ],
+      "matches": [
+        {
+          "sector": "Academias",
+          "alias": "academia gaviões",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Academias",
+          "alias": "rede de academias",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Academias",
+          "alias": "academias",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Academias",
+          "alias": "academia",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 56.0,
+      "rank": 22,
+      "story": "e64328af18"
     },
     {
       "title": "Azzas detalha procedimentos para reorganização e cisão em Arezzo&Co e Soma",
@@ -2132,7 +2222,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 23,
+      "rank": 22,
       "story": "def380fa66"
     },
     {
@@ -2173,7 +2263,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 7,
+      "rank": 6,
       "story": "b0bf155a69"
     },
     {
@@ -2215,7 +2305,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 34,
+      "rank": 33,
       "story": "1372871da3"
     },
     {
@@ -2397,7 +2487,7 @@
         }
       ],
       "score": 42.0,
-      "rank": 48,
+      "rank": 47,
       "story": "6ab21bd88d"
     },
     {
@@ -3932,7 +4022,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 14,
+      "rank": 13,
       "story": "fa17dd46a6"
     },
     {
@@ -3965,7 +4055,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "b78002b6a3"
     },
     {
@@ -3998,7 +4088,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "b78002b6a3"
     },
     {
@@ -4064,7 +4154,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "e555fe1af0"
     },
     {
@@ -4164,7 +4254,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 15,
+      "rank": 14,
       "story": "90c98cd562"
     },
     {
@@ -4329,7 +4419,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 16,
+      "rank": 15,
       "story": "494cd6f916"
     },
     {
@@ -4494,7 +4584,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 20,
+      "rank": 19,
       "story": "cec6786edd"
     },
     {
@@ -4528,7 +4618,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 20,
+      "rank": 19,
       "story": "0027b96646"
     },
     {
@@ -4561,7 +4651,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 9,
+      "rank": 8,
       "story": "d1e5b507e6"
     },
     {
@@ -4594,7 +4684,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 9,
+      "rank": 8,
       "story": "b78002b6a3"
     },
     {
@@ -4727,7 +4817,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 22,
+      "rank": 21,
       "story": "e07e673725"
     },
     {
@@ -4760,7 +4850,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 23,
+      "rank": 22,
       "story": "68a4b6790f"
     },
     {
@@ -5091,7 +5181,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 13,
+      "rank": 12,
       "story": "7cef55463a"
     },
     {
@@ -5124,7 +5214,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 30,
+      "rank": 29,
       "story": "980203a3a3"
     },
     {
@@ -5190,7 +5280,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 55,
+      "rank": 54,
       "story": "aff9b7ce7e"
     },
     {
@@ -5257,7 +5347,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 33,
+      "rank": 32,
       "story": "48accf3caf"
     },
     {
@@ -5291,7 +5381,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 33,
+      "rank": 32,
       "story": "c7086d01f8"
     },
     {
@@ -5960,6 +6050,47 @@
       "score": 36.0,
       "rank": 15,
       "story": "bd6e5f0128"
+    },
+    {
+      "title": "Apesar de 'conquista histórica', reforma tributária tem cinco pontos fracos, segundo FMI e OCDE",
+      "summary": "Os organismos internacionais veem o IVA dual como marco, mas também apontam riscos como sonegação, exceções, o peso sobre os mais pobres, a conta da transição e fiscos despreparados",
+      "url": "https://exame.com/economia/apesar-de-conquista-historica-reforma-tributaria-tem-cinco-pontos-fracos-segundo-fmi-e-ocde",
+      "published": "2026-12-05T08:01:36+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "iva",
+        "iva dual",
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "iva",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "iva dual",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 36.0,
+      "rank": 18,
+      "story": "1e6195b268"
     },
     {
       "title": "Compras online na Black Friday chegam a US$ 13,1 bi nos EUA, mostra Adobe Analytics",
@@ -6886,7 +7017,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 9,
+      "rank": 8,
       "story": "27e3a8d7fa"
     },
     {
@@ -6919,7 +7050,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 6,
+      "rank": 5,
       "story": "11db8fb24f"
     },
     {
@@ -7085,7 +7216,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 9,
+      "rank": 8,
       "story": "c3b28f5489"
     },
     {
@@ -7151,7 +7282,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 28,
+      "rank": 27,
       "story": "7ddedd1141"
     },
     {
@@ -7284,7 +7415,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 16,
+      "rank": 15,
       "story": "55c60565e6"
     },
     {
@@ -7644,31 +7775,6 @@
       "score": 22.0,
       "rank": 27,
       "story": "8f62416d74"
-    },
-    {
-      "title": "Herdeiros da Armani avaliam comprar participação na grife em operação de venda de ações, diz agência",
-      "summary": "Os herdeiros do estilista Giorgio Armani , que morreu em setembro de 2025 aos 91 anos, estão considerando comprar uma fatia da empresa que leva seu sobrenome, disseram fontes à agência Reuters. Uma participação de 15% da empresa está à venda conforme Armani pediu em seu testamento. Leia mais (11/28/2026 - 08h00)",
-      "url": "https://c-level.folha.uol.com.br/negocios/2026/11/herdeiros-da-armani-avaliam-comprar-participacao-na-grife-em-operacao-de-venda-de-acoes-diz-agencia.shtml",
-      "published": "2026-11-28T11:00:00+00:00",
-      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
-      "matched_sectors": [
-        "Global Consumer"
-      ],
-      "matched_aliases": [
-        "armani"
-      ],
-      "matches": [
-        {
-          "sector": "Global Consumer",
-          "alias": "armani",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "d7c86ab5a5"
     },
     {
       "title": "Amancio Ortega, da Zara, adquire prédio em Lisboa e intensifica compra de imóveis",
@@ -10792,7 +10898,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "b63f423433"
     },
     {
@@ -10817,7 +10923,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "22c4a3b06e"
     },
     {
@@ -10867,7 +10973,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "218b5ee882"
     },
     {
@@ -11167,7 +11273,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "cf78d95f29"
     },
     {
@@ -11192,7 +11298,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "e3394fae0c"
     },
     {
@@ -11217,7 +11323,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 11,
       "story": "99c7f94433"
     },
     {
@@ -11242,7 +11348,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "8ac41d8e43"
     },
     {
@@ -11267,7 +11373,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 11,
       "story": "22f7b84438"
     },
     {
@@ -11667,7 +11773,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 6,
       "story": "1d7c2f5f72"
     },
     {
@@ -11992,7 +12098,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 18,
+      "rank": 17,
       "story": "988bf77151"
     },
     {
@@ -12092,7 +12198,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 7,
       "story": "9fa4574dd0"
     },
     {
@@ -12117,7 +12223,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 7,
       "story": "d4ba4c4edd"
     },
     {
@@ -12142,7 +12248,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 7,
       "story": "57a9e4cd7b"
     },
     {
@@ -12242,7 +12348,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 8,
       "story": "b146dce82c"
     },
     {
@@ -12367,7 +12473,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 4,
+      "rank": 3,
       "story": "2a848f9df2"
     },
     {
@@ -12392,7 +12498,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 22,
+      "rank": 21,
       "story": "0b29e43a49"
     },
     {
@@ -12442,7 +12548,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 9,
       "story": "687b7244d1"
     },
     {
@@ -12667,7 +12773,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "d73cb75be6"
     },
     {
@@ -12692,7 +12798,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "6286927908"
     },
     {
@@ -12767,7 +12873,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "c1d51aeaa5"
     },
     {
@@ -12892,7 +12998,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 26,
+      "rank": 25,
       "story": "ed91d1e5e5"
     },
     {
@@ -12967,7 +13073,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 18,
+      "rank": 17,
       "story": "333395ebdd"
     },
     {
@@ -12992,7 +13098,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 11,
       "story": "5f3d88ed73"
     },
     {
@@ -13042,7 +13148,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 13,
+      "rank": 12,
       "story": "39da973848"
     },
     {
@@ -13092,7 +13198,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 13,
       "story": "48b38aadeb"
     },
     {
@@ -13117,7 +13223,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 5,
       "story": "c136c0a8e5"
     },
     {
@@ -13142,7 +13248,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 5,
       "story": "31e7eec40b"
     },
     {
@@ -13169,6 +13275,81 @@
       "score": 20.0,
       "rank": 14,
       "story": "3cfc4e6724"
+    },
+    {
+      "title": "Em parceria com Unilever, Espaçolaser foca em crescimento a partir de experiência, diz CEO",
+      "summary": "Iniciativa com a marca Dove vai levar produtos de ponta às lojas, que conta com 811 unidades no Brasil, e ampliar jornada de autocuidado, como explica Magali Leite, CEO da rede",
+      "url": "https://exame.com/exame-in/em-parceria-com-unilever-espacolaser-foca-em-crescimento-a-partir-de-experiencia-diz-ceo",
+      "published": "2026-12-05T08:00:21+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Academias"
+      ],
+      "matched_aliases": [
+        "espaçolaser"
+      ],
+      "matches": [
+        {
+          "sector": "Academias",
+          "alias": "espaçolaser",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 30,
+      "story": "6878b1fd95"
+    },
+    {
+      "title": "'Não tem crise para quem tem criatividade', diz dono da Cacau Show rumo aos R$ 10 bilhões",
+      "summary": "Com o cacau mais caro e consumidores endividados, Alê Costa aposta em novos produtos, eficiência industrial e expansão dos negócios para alcançar a meta de faturamento até 2030",
+      "url": "https://exame.com/negocios/nao-tem-crise-para-quem-tem-criatividade-diz-dono-da-cacau-show-rumo-aos-r-10-bilhoes",
+      "published": "2026-12-05T08:01:03+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Varejo Alimentar"
+      ],
+      "matched_aliases": [
+        "cacau show"
+      ],
+      "matches": [
+        {
+          "sector": "Varejo Alimentar",
+          "alias": "cacau show",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 14,
+      "story": "9743b272a0"
+    },
+    {
+      "title": "Estudo mostra redução de quase 19% no IMC em adolescente que usam 'caneta emagrecedora', mas acende alerta importante",
+      "summary": "Estudo mostra redução de quase 19% no IMC em adolescente que usam 'caneta emagrecedora', mas acende alerta importante &nbsp;&nbsp; Crescer",
+      "url": "https://revistacrescer.globo.com/pre-adolescentes/saude/noticia/2026/12/estudo-mostra-reducao-de-quase-19percent-no-imc-em-adolescente-que-usam-caneta-emagrecedora-mas-acende-alerta-importante.ghtml",
+      "published": "2026-12-05T11:10:13+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "caneta emagrecedora"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "caneta emagrecedora",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 9,
+      "story": "57e8dbd14e"
     },
     {
       "title": "Allp Fit cresce com a família brasileira no centro",
@@ -14032,31 +14213,6 @@
       "score": 10.0,
       "rank": 0,
       "story": "6193b72355"
-    },
-    {
-      "title": "O que é a Faria Lima? Conheça por que avenida virou sinônimo do mercado financeiro brasileiro",
-      "summary": "Mesmo quem nunca esteve em São Paulo provavelmente já ouviu falar da Avenida Brigadeiro Faria Lima. Principal centro financeiro do país, a via concentra bancos, corretoras, gestoras de investimentos e escritórios de empresas do setor. Por isso, o nome é citado com frequência nas notícias sobre os rumos do mercado financeiro brasileiro. O polo financeiro sedia instituições financeiras como Safra, Itaú, BTG Pactual, JPMorgan, Bradesco, Banco do Brasil, além das multinacionais Google, Meta e Shopee. A via, situada na Zona Oeste da capital paulista, começa na região de Pinheiros, atravessa o Jardim Paulistano, Itaim Bibi, e vai até a divisa da Vila Olímpia. No noticiário, o termo “Faria Lima” não trata apenas da avenida, é usado como referência ao grupo de investidores, bancos e gestoras de investimentos, muitos desses localizados na região, e que aparecem frequentemente em reportagens, análises econômicas e debates sobre investimentos, negócios e economia. O endereço virou sinônimo do mercado e passou a ser um ponto referencial de como investidores avaliam os contextos da economia brasileira. Quem foi Faria Lima? José Vicente Faria Lima, nasceu no Rio de Janeiro em 1909, foi engenheiro aeronáutico. Antes de entrar na política presidiu a Viação Aérea São Paulo (Vasp) e foi secretário estadual de Viação e Obras Públicas. Em 1961, assumiu a presidência do BNDE por indicação de Jânio Quadros e também participou da criação do Ministério da Aeronáutica, como assistente técnico do então ministro Salgado Filho. Foi eleito prefeito de São Paulo ( 1965-1969), criou o primeiro plano diretor da cidade e sua administração é conhecida por diversas obras, como o início das obras do metrô, em dezembro de 1968, e pela construção de vias como as marginais Tietê e Pinheiros. A Avenida, antes chamada de Radial Oeste, foi construída em 1960 e passou a homenagear o ex-prefeito da capital, José Vicente Faria Lima em 1969 após o seu falecimento. O livro biográfico “Lima – Uma história de amor por São Paulo\", escrito por Emanuel Von Lauenstein Massarani, conta a trajetória do homem que dá nome a uma das avenidas mais famosas do país, coração do mercado financeiro e detalha a importância de Faria Lima para a cidade de São Paulo. *Participante do Curso Valor de Jornalismo Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/11/28/o-que-e-a-faria-lima-conheca-por-que-avenida-virou-sinonimo-do-mercado-financeiro-brasileiro.ghtml",
-      "published": "2026-11-28T11:00:00+00:00",
-      "source": "https://pox.globo.com/rss/valor/financas",
-      "matched_sectors": [
-        "E-commerce"
-      ],
-      "matched_aliases": [
-        "shopee"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "shopee",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 0,
-      "story": "dd33513d74"
     },
     {
       "title": "Final da Libertadores movimenta milhões e atrai cada vez mais patrocinadores",
@@ -15682,6 +15838,31 @@
       "score": 8.0,
       "rank": 1,
       "story": "6b8fd3e906"
+    },
+    {
+      "title": "Aparelho sul-coreano faz sucesso ao combater a flacidez sem sacrificar os volumes do rosto",
+      "summary": "Trata-se de uma preocupação crescente na era das canetas emagrecedoras",
+      "url": "https://veja.abril.com.br/saude/aparelho-sul-coreano-faz-sucesso-ao-combater-a-flacidez-sem-sacrificar-os-volumes-do-rosto",
+      "published": "2026-12-05T11:00:49+00:00",
+      "source": "https://veja.abril.com.br/feed",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 4,
+      "story": "a13055f03e"
     }
   ]
 }
