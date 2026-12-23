@@ -1,8 +1,202 @@
 {
-  "generated_at": "2026-12-23T12:52:01.122931+00:00",
-  "count": 477,
-  "new_this_run": 2,
+  "generated_at": "2026-12-23T13:42:38.280555+00:00",
+  "count": 484,
+  "new_this_run": 15,
   "articles": [
+    {
+      "title": "'Freio' da Anvisa nas canetas manipuladas pode impulsionar o lucro das redes de farmácias",
+      "summary": "No relatório em que avalia a decisão da Anvisa de suspender por 270 dias a importação de insumos para canetas emagrecedoras manipuladas, o Itaú BBA chamou a atenção para o tamanho da demanda que pode migrar das farmácias de manipulação para as grandes redes de drogarias. Pelas contas do banco, as canetas manipuladas de tirzepatida, o mesmo princípio ativo do Mounjaro, movimentaram cerca de R$ 8,9 bilhões nos 12 meses até julho. O valor equivale a 88% de tudo o que o Mounjaro vendeu nas farmácias no período. LEIA MAIS: Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras A tirzepatida é patenteada pela Eli Lilly e só pode ser vendida nas farmácias como Mounjaro até 2036, sem versões genéricas ou similares mais baratas. Porém, com a caneta chegando a custar R$ 3,5 mil por mês, a manipulação, que a lei permite mesmo para remédios com patente, virou a alternativa de quem busca um preço menor. Pelas contas do Itaú BBA, o tratamento com a versão manipulada sai por cerca de R$ 800 por mês. A decisão de quarta-feira não proíbe a manipulação, e as farmácias de manipulação podem continuar usando os insumos já liberados pela Anvisa. No entanto, para o Itaú BBA, esse estoque pode não durar até o fim da suspensão. O banco calcula que restam cerca de 160 quilos de insumo liberado, abaixo dos 171 quilos necessários para manter o ritmo atual de consumo por 270 dias. E isso considerando que nada desse volume tenha sido usado. \"A falta pode começar bem antes do fim da suspensão, abrindo espaço para a migração para as drogarias\", escrevem os analistas do Itaú BBA liderados por Rodrigo Gastim. A RD Saúde, dona da Raia e da Drogasil, pode ser a maior beneficiada em valores absolutos, segundo o levantamento. Isso porque a rede concentra mais de 30% das vendas de canetas emagrecedoras nas drogarias. Se um terço dos pacientes das farmácias de manipulação migrar para as redes, o lucro da RD em 2027 cresceria cerca de R$ 155 milhões, uma alta de 8,6%, segundo o banco. Na Pague Menos e na Panvel, o ganho seria proporcionalmente um pouco maior, de pouco mais de 9%, mas sobre lucros bem menores. Os analistas ponderam que as farmácias de manipulação podem conseguir liminares na Justiça e que parte da demanda pode 'escapar' para produtos ilegais vindos do Paraguai. Eles avaliam também que a decisão aumenta a chance de regras permanentes mais duras para a manipulação, cuja revisão a Anvisa deve apresentar em 2027.",
+      "url": "https://oglobo.globo.com/blogs/capital/post/2026/12/freio-da-anvisa-nas-canetas-manipuladas-pode-impulsionar-o-lucro-das-redes-de-farmacias.ghtml",
+      "published": "2026-12-17T13:41:21+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/economia",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "canetas manipuladas",
+        "drogarias",
+        "farmácias",
+        "farmácias de manipulação",
+        "insumos para manipulação",
+        "manipuladas",
+        "manipulação de canetas",
+        "mounjaro",
+        "pague menos",
+        "panvel",
+        "rd saúde",
+        "tirzepatida"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias de manipulação",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "manipulação de canetas",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "insumos para manipulação",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "rd saúde",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "pague menos",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "panvel",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "drogarias",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "mounjaro",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 130.0,
+      "rank": 33,
+      "story": "fee323ed7c"
+    },
+    {
+      "title": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+      "summary": "Medida cautelar suspende por 270 dias a importação de insumos dos medicamentos agonistas e coagonistas de GLP-1",
+      "url": "https://www.jota.info/saude/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras",
+      "published": "2026-12-16T23:27:13+00:00",
+      "source": "https://www.jota.info/feed",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "glp-1",
+        "insumos para manipulação",
+        "manipulação de canetas",
+        "medicamentos"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipulação de canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "insumos para manipulação",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "medicamentos",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "glp-1",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 96.0,
+      "rank": 13,
+      "story": "359fe82bca"
+    },
     {
       "title": "De Renner a Estrela, CEOs do Varejo Cobram Governo sobre Taxa das Blusinhas",
       "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. Executivos da Renner, Riachuelo, Petz e Estrela querem conhecer os efeitos da isenção sobre a economia brasileira após alta de 75% nas remessas internacionais em novembro O post De Renner a Estrela, CEOs do Varejo Cobram Governo sobre Taxa das Blusinhas apareceu primeiro em Forbes Brasil .",
@@ -209,6 +403,55 @@
       "story": "e32e9b389c"
     },
     {
+      "title": "Anvisa suspende importação de insumos de canetas antiobesidade para farmácias de manipulação",
+      "summary": "",
+      "url": "https://www.estadao.com.br/brasil/anvisa-suspende-importacao-de-insumos-de-canetas-antiobesidade-para-farmacias-de-manipulacao",
+      "published": "2026-12-16T19:12:01+00:00",
+      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/brasil/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas antiobesidade",
+        "farmácias",
+        "farmácias de manipulação"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias de manipulação",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas antiobesidade",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 80.0,
+      "rank": 27,
+      "story": "359fe82bca"
+    },
+    {
       "title": "Shopee, Mercado Livre e TikTok Shop lideram ranking de marcas de varejo mais comentadas",
       "summary": "A Shopee, o Mercado Livre e o TikTok Shop ocupam as três primeiras posições do ranking de marcas de varejo mais comentadas no Brasil, segundo levantamento da YouGov. Na reta final das compras de fim de ano, 63% dos entrevistados disseram ter conversado recentemente sobre a Shopee, enquanto 49% mencionaram o Mercado Livre e 31%, [&#8230;] O post Shopee, Mercado Livre e TikTok Shop lideram ranking de marcas de varejo mais comentadas apareceu primeiro em Mercado&amp;Consumo .",
       "url": "https://mercadoeconsumo.com.br/23/12/2026/ecommerce/shopee-mercado-livre-e-tiktok-shop-lideram-ranking-de-marcas-de-varejo-mais-comentadas",
@@ -256,95 +499,6 @@
       "score": 80.0,
       "rank": 70,
       "story": "71b54cb4bf"
-    },
-    {
-      "title": "'Freio' da Anvisa nas canetas manipuladas pode impulsionar o lucro das redes de farmácias",
-      "summary": "No relatório em que avalia a decisão da Anvisa de suspender por 270 dias a importação de insumos para canetas emagrecedoras manipuladas, o Itaú BBA chamou a atenção para o tamanho da demanda que pode migrar das farmácias de manipulação para as grandes redes de drogarias. Pelas contas do banco, as canetas manipuladas de tirzepatida, o mesmo princípio ativo do Mounjaro, movimentaram cerca de R$ 8,9 bilhões nos 12 meses até julho. O valor equivale a 88% de tudo o que o Mounjaro vendeu nas farmácias no período. LEIA MAIS: Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras A tirzepatida é patenteada pela Eli Lilly e só pode ser vendida nas farmácias como Mounjaro até 2036, sem versões genéricas ou similares mais baratas. Porém, com a caneta chegando a custar R$ 3,5 mil por mês, a manipulação, que a lei permite mesmo para remédios com patente, virou a alternativa de quem busca um preço menor. Pelas contas do Itaú BBA, o tratamento com a versão manipulada sai por cerca de R$ 800 por mês. A decisão de quarta-feira não proíbe a manipulação, e as farmácias de manipulação podem continuar usando os insumos já liberados pela Anvisa. No entanto, para o Itaú BBA, esse estoque pode não durar até o fim da suspensão. O banco calcula que restam cerca de 160 quilos de insumo liberado, abaixo dos 171 quilos necessários para manter o ritmo atual de consumo por 270 dias. E isso considerando que nada desse volume tenha sido usado. \"A falta pode começar bem antes do fim da suspensão, abrindo espaço para a migração para as drogarias\", escrevem os analistas do Itaú BBA liderados por Rodrigo Gastim. A RD Saúde, dona da Raia e da Drogasil, pode ser a maior beneficiada em valores absolutos, segundo o levantamento. Isso porque a rede concentra mais de 30% das vendas de canetas emagrecedoras nas drogarias. Se um terço dos pacientes das farmácias de manipulação migrar para as redes, o lucro da RD em 2027 cresceria cerca de R$ 155 milhões, uma alta de 8,6%, segundo o banco. Na Pague Menos e na Panvel, o ganho seria proporcionalmente um pouco maior, de pouco mais de 9%, mas sobre lucros bem menores. Os analistas ponderam que as farmácias de manipulação podem conseguir liminares na Justiça e que parte da demanda pode 'escapar' para produtos ilegais vindos do Paraguai. Eles avaliam também que a decisão aumenta a chance de regras permanentes mais duras para a manipulação, cuja revisão a Anvisa deve apresentar em 2027.",
-      "url": "https://oglobo.globo.com/blogs/capital/post/2026/12/freio-da-anvisa-nas-canetas-manipuladas-pode-impulsionar-o-lucro-das-redes-de-farmacias.ghtml",
-      "published": "2026-12-17T13:41:21+00:00",
-      "source": "https://pox.globo.com/rss/oglobo/economia",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras",
-        "drogarias",
-        "farmácias",
-        "mounjaro",
-        "pague menos",
-        "panvel",
-        "rd saúde",
-        "tirzepatida"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "rd saúde",
-          "field": "body",
-          "score": 2,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "pague menos",
-          "field": "body",
-          "score": 2,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "panvel",
-          "field": "body",
-          "score": 2,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "drogarias",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "mounjaro",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "tirzepatida",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 78.0,
-      "rank": 8,
-      "story": "fee323ed7c"
     },
     {
       "title": "Inditex, dona da Zara, supera LVMH em valor de mercado e se torna a empresa de moda mais valiosa da Europa",
@@ -427,6 +581,7 @@
         "armani",
         "boticário",
         "farmácia",
+        "farmácia de manipulação",
         "farmácias",
         "fragrância",
         "inditex",
@@ -489,6 +644,13 @@
         },
         {
           "sector": "Farmácias",
+          "alias": "farmácia de manipulação",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
           "alias": "farmácia",
           "field": "body",
           "score": 2,
@@ -523,9 +685,58 @@
           "topic": null
         }
       ],
-      "score": 66.0,
+      "score": 68.0,
       "rank": 7,
       "story": "eb57ab3eee"
+    },
+    {
+      "title": "Freio ao 'Mounjaro manipulado' pode elevar lucro das farmácias e favorecer o Paraguai",
+      "summary": "Itaú BBA vê lucro da RD Saúde 8,6% maior em 2027 se um terço da demanda migrar",
+      "url": "https://exame.com/invest/mercados/freio-ao-mounjaro-manipulado-pode-elevar-lucro-das-farmacias-e-favorecer-o-paraguai",
+      "published": "2026-12-18T05:00:42+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "farmácias",
+        "mounjaro",
+        "mounjaro manipulado",
+        "rd saúde"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "mounjaro manipulado",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "rd saúde",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "mounjaro",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 68.0,
+      "rank": 25,
+      "story": "58d44583bc"
     },
     {
       "title": "Reforma tributária prevê prazo maior para pagar impostos até implantação do split payment",
@@ -699,20 +910,27 @@
       "story": "7ae0f4e70c"
     },
     {
-      "title": "Anvisa suspende importação de insumos de canetas antiobesidade para farmácias de manipulação",
-      "summary": "",
-      "url": "https://www.estadao.com.br/brasil/anvisa-suspende-importacao-de-insumos-de-canetas-antiobesidade-para-farmacias-de-manipulacao",
-      "published": "2026-12-16T19:12:01+00:00",
-      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/brasil/",
+      "title": "Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação produzirem tirzepatida",
+      "summary": "Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação produzirem tirzepatida &nbsp;&nbsp; G1",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/16/anvisa-suspende-temporariamente-a-importacao-de-insumos-para-farmacia-de-manipulacao-da-glp-1.ghtml",
+      "published": "2026-12-16T16:50:01+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "matched_sectors": [
         "Farmácias"
       ],
       "matched_aliases": [
-        "canetas",
-        "canetas antiobesidade",
-        "farmácias"
+        "farmácias",
+        "farmácias de manipulação",
+        "tirzepatida"
       ],
       "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias de manipulação",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
         {
           "sector": "Farmácias",
           "alias": "farmácias",
@@ -722,7 +940,41 @@
         },
         {
           "sector": "Farmácias",
-          "alias": "canetas antiobesidade",
+          "alias": "tirzepatida",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 10,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
+      "summary": "Anvisa rejeita regras e suspende importação para canetas manipuladas &nbsp;&nbsp; CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/saude/anvisa-rejeita-regras-e-suspende-importacao-para-canetas-manipuladas",
+      "published": "2026-12-16T17:07:01+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas manipuladas",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
           "field": "title",
           "score": 20,
           "topic": null
@@ -736,8 +988,295 @@
         }
       ],
       "score": 60.0,
-      "rank": 7,
+      "rank": 24,
       "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa suspende por 270 dias importação de insumos usados em canetas emagrecedoras manipuladas",
+      "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou nesta quarta-feira (16) a suspensão temporária da importação de insumos usados em canetas emagrecedoras. A medida tem duração de 270 dias e busca interromper o fluxo de embarques enquanto normas que regem este mercado, que tem crescido em ritmo acelerado no país, são revistas. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/16/anvisa-suspende-por-270-dias-importacao-de-insumos-usados-em-canetas-emagrecedoras-manipuladas.ghtml",
+      "published": "2026-12-16T17:36:07+00:00",
+      "source": "https://pox.globo.com/rss/valor/empresas",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 24,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas",
+      "summary": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas &nbsp;&nbsp; Exame",
+      "url": "https://exame.com/brasil/anvisa-suspende-por-270-dias-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
+      "published": "2026-12-16T17:59:08+00:00",
+      "source": "https://news.google.com/rss/search?q=site:exame.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 24,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa suspende importação de insumos de GLP-1 para farmácias de manipulação",
+      "summary": "Anvisa suspende importação de insumos de GLP-1 para farmácias de manipulação &nbsp;&nbsp; Money Times",
+      "url": "https://www.moneytimes.com.br/anvisa-suspende-importacao-de-insumos-de-glp-1-para-farmacias-de-manipulacao",
+      "published": "2026-12-16T20:15:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "farmácias",
+        "farmácias de manipulação",
+        "glp-1"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias de manipulação",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "glp-1",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 24,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Farmácia Popular vai oferecer medicamentos manipulados para crianças; entenda",
+      "summary": "",
+      "url": "https://www.estadao.com.br/brasil/farmacia-popular-vai-oferecer-medicamentos-manipulados-para-criancas-entenda-nprm",
+      "published": "2026-12-16T20:28:09+00:00",
+      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/brasil/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "farmácia",
+        "manipulados",
+        "medicamentos"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipulados",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácia",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "medicamentos",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 16,
+      "story": "8ab7878e96"
+    },
+    {
+      "title": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas",
+      "summary": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas &nbsp;&nbsp; InfoMoney",
+      "url": "https://www.infomoney.com.br/saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
+      "published": "2026-12-16T21:20:49+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 24,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa suspende importação de princípio ativo para canetas emagrecedoras manipuladas",
+      "summary": "Anvisa suspende importação de princípio ativo para canetas emagrecedoras manipuladas &nbsp;&nbsp; G1",
+      "url": "https://g1.globo.com/jornal-nacional/video/anvisa-suspende-importacao-de-principio-ativo-para-canetas-emagrecedoras-manipuladas-15341139.ghtml",
+      "published": "2026-12-16T23:58:09+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 10,
+      "story": "359fe82bca"
+    },
+    {
+      "title": "Anvisa barra insumos de canetas emagrecedoras manipuladas: quais ações podem ganhar?",
+      "summary": "Anvisa barra insumos de canetas emagrecedoras manipuladas: quais ações podem ganhar? &nbsp;&nbsp; InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/anvisa-barra-insumos-de-canetas-emagrecedoras-manipuladas-quais-acoes-podem-ganhar",
+      "published": "2026-12-17T12:11:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "manipuladas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 10,
+      "story": "ba22198d4c"
     },
     {
       "title": "Grandes redes de farmácias entram na escala 5x2; Pague Menos cria folga de 3 dias",
@@ -1060,6 +1599,47 @@
       "story": "a6640d6967"
     },
     {
+      "title": "Mounjaro pelo SUS: São Paulo aprova liberação de canetas emagrecedoras de graça, mas põe regras médicas rigorosas",
+      "summary": "Mounjaro pelo SUS: São Paulo aprova liberação de canetas emagrecedoras de graça, mas põe regras médicas rigorosas &nbsp;&nbsp; NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOTVkMzlEazEwNGtfZ0hrNDRYY3NWa2gtam9qalBfeWcxbE9sSkVWY0pVUEd0R0U4V3pIenZoa3dSV0duSll0djdINHpuQjIzZ0NJQ05MMnV3NERram14RTNRSjFDXzhWMlNyVUQyR0RJdU5uM1hiWDBPM28yV3R3N0xnaHZ5VTl5em44SEx6U3J5cHhVTV9PcVlqS0FIbG9RSEdIaF9Qc2tVa19DZy1XbHFJWnRZdTRKRVh5bEdRUzJhTnA5NkpZY1VJM0JFRE03UURDTHpIZ2FwMTd4VmJLZjZn?oc=5",
+      "published": "2026-12-22T17:43:57+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "mounjaro"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "mounjaro",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 60.0,
+      "rank": 17,
+      "story": "04526d09ab"
+    },
+    {
       "title": "Canetas emagrecedoras podem envelhecer o rosto? Entenda o Ozempic face",
       "summary": "Canetas emagrecedoras podem envelhecer o rosto? Entenda o Ozempic face &nbsp;&nbsp; BOA FORMA",
       "url": "https://boaforma.abril.com.br/web-stories-abril/canetas-emagrecedoras-envelhecer-rosto",
@@ -1189,55 +1769,6 @@
       "score": 56.0,
       "rank": 33,
       "story": "a2eeed2e25"
-    },
-    {
-      "title": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
-      "summary": "Medida cautelar suspende por 270 dias a importação de insumos dos medicamentos agonistas e coagonistas de GLP-1",
-      "url": "https://www.jota.info/saude/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras",
-      "published": "2026-12-16T23:27:13+00:00",
-      "source": "https://www.jota.info/feed",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras",
-        "glp-1",
-        "medicamentos"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "medicamentos",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "glp-1",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 56.0,
-      "rank": 2,
-      "story": "359fe82bca"
     },
     {
       "title": "Medley aposta em conhecimento regional para fortalecer presença nas farmácias",
@@ -1485,61 +2016,69 @@
       "story": "b5afb8c720"
     },
     {
-      "title": "Toffoli nega pedido para adiar cobrança de novos tributos da reforma tributária em 2027",
-      "summary": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), rejeitou nesta quarta-feira pedidos para adiar o início da cobrança dos novos tributos sobre o consumo criados pela reforma tributária, previsto para janeiro de 2027. O ministro solicitou que a decisão seja ainda submetida ao colegiado em sessão no plenário virtual. A decisão permite que a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS) entrem em vigor na data estabelecida pela emenda constitucional aprovada no Congresso, no próximo ano. O ministro analisa pedidos das confederações da Agricultura e Pecuária do Brasil (CNA), Nacional do Comércio de Bens, Serviços e Turismo (CNC), Nacional do Transporte (CNT) e Nacional de Serviços (CNS). As entidades pedem que haja um prazo de 90 dias antes de começar as cobranças dos novos tributos criados pela reforma tributária, ou ao menos da CBS. Pela nova regra, a partir de janeiro do próximo ano será iniciada a cobrança do imposto. Um dos principais argumentos das entidades é que os contribuintes poderiam ser surpreendidos com a cobrança dos novos impostos. \"Não vislumbro, por ora, impedimento à cobrança do IBS e da CBS a partir de 2027, inclusive com base na alíquota de referência fixada pelo Senado Federal para a contribuição\", pontuou Toffoli. Com a cobrança da CBS fica extinto o PIS (Programa de Integração Social) e COFINS (Contribuição para o Financiamento da Seguridade Social). Conforme o ministro, não aplicar a CBS no prazo já estipulado \"resultaria em descompasso sistêmico que o constituinte, a princípio, buscou evitar\". \"No estágio atual de transição é necessário considerar as informações prestadas pelas autoridades requeridas, dando conta de que a maioria das medidas necessárias já foram implementadas ou estão em fase de implementação, o que afasta, a priori, o perigo de dano irreparável ou de difícil reparação\", ressaltou.",
-      "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/toffoli-nega-pedido-para-adiar-cobranca-de-novos-tributos-da-reforma-tributaria-em-2027.ghtml",
-      "published": "2026-12-16T13:14:55+00:00",
-      "source": "https://pox.globo.com/rss/oglobo/economia",
+      "title": "Farmácias de manipulação faturam R$ 13,2 bi e crescem acima do PIB",
+      "summary": "As farmácias de manipulação faturaram R$ 13,2 bilhões em 2025, com crescimento real de 29,3% entre 2021 e 2025, acima da alta do PIB no mesmo período. Os números são do Panorama Setorial 2026, levantamento da Anfarmag (Associação Nacional de Farmacêuticos Magistrais) com o IBPT (Instituto Brasileiro de Planejamento e Tributação) e ainda apontam que o país fechou o ano com 9.320 estabelecimentos, 11,1% a mais que em 2021. O avanço também aparece no emprego e na arrecadação. O número de trabalhadores com carteira assinada no setor passou de 61,2 mil, em 2021, para 69,3 mil, em 2025, alta de 13,2%. Já os tributos recolhidos pelas farmácias de manipulação somaram R$ 1,82 bilhão em 2025. Com mais estabelecimentos e fórmulas preparadas, cresce também a atenção sobre o que acontece dentro do laboratório. Para Marc Gusmão, farmacêutico e CEO da Divina Fórmula, farmácia de manipulação em São Paulo, o crescimento do setor fortalece a necessidade de uma boa gestão do negócio. \"Numa farmácia magistral, ganhar escala significa repetir o mesmo nível de controle em cada fórmula, uma a uma. Isso só se sustenta com processo documentado\", afirma. No Brasil, a referência é a RDC 67/2007, da Anvisa (Agência Nacional de Vigilância Sanitária), que define as Boas Práticas de Manipulação em Farmácias, da compra de matérias-primas à entrega da fórmula, e exige AFE (Autorização de Funcionamento de Empresa). Nos Estados Unidos, a FDA (Food and Drug Administration) separa a atividade em duas vias. As farmácias tradicionais, da seção 503A da lei federal de medicamentos, preparam fórmulas a partir de receitas individuais. As outsourcing facilities, da seção 503B, criada pelo Drug Quality and Security Act de 2013, são registradas na agência, podem produzir em maior escala e seguem as boas práticas de fabricação da indústria. Os padrões técnicos vêm da USP (United States Pharmacopeia), cujo capítulo 795, que cobre preparações de uso oral e tópico, entre outras, ganhou versão revisada oficializada em novembro de 2023. Na Europa, o modelo é descentralizado. Não há uma lei única para fórmulas magistrais, mas a referência comum é a Resolução CM/Res(2016)1 adotada pelo Comitê de Ministros do Conselho da Europa em 2016. Ela recomenda que cada preparação siga um sistema de garantia da qualidade definido por avaliação de risco para evitar diferenças de qualidade entre o medicamento feito em farmácia e o produzido pela indústria. No entanto, cada país transforma essas recomendações em norma própria, como a Espanha fez com o Real Decreto 175/2001. Fica claro que os desenhos regulatórios variam, mas os fundamentos não mudam: responsabilidade do farmacêutico, origem documentada dos insumos e controle de qualidade e rastreabilidade. \"A norma brasileira pede os mesmos fundamentos que aparecem nas referências americana e europeia. Para quem cumpre essas exigências à risca, a diferença está apenas nos detalhes de cada país\", diz Gusmão. Na Divina Fórmula, a gestão da qualidade se baseia na ISO 9001 e se traduz em rotinas verificáveis. Os fornecedores são auditados e as matérias-primas têm origem documentada e passam por ensaios em laboratório próprio: identificação por ultravioleta, quando aplicável, umidade, ponto de fusão, solubilidade e densidade. Os resultados são confrontados com os laudos dos fornecedores (CoA), e fatores de equivalência e correção entram nos cálculos quando necessário. A pesagem é conferida por código de barras e a produção tem registro de imagens e acompanhamento farmacêutico, o que permite revisar cada etapa e investigar eventuais ocorrências. Com mais de 1.200 insumos no portfólio, a farmácia mantém um programa interno de capacitação, a Universidade Divina Fórmula, consulta bases técnicas da Wolters Kluwer e da USP e é membro da LASEMI (Sociedad Española del Medicamento Individualizado), sociedade científica espanhola dedicada ao medicamento individualizado. Para prescritores e pacientes, o efeito prático dessas exigências é a possibilidade de perguntar e conferir: de onde vem o insumo, por quais análises passou e como a preparação foi registrada. No entanto, a indicação de qualquer tratamento manipulado continua cabendo a um médico ou a outro profissional de saúde habilitado.",
+      "url": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/farmacias-de-manipulacao-faturam-r-132-bi-e-crescem-acima-do-pib-1.ghtml",
+      "published": "2026-12-18T20:48:12+00:00",
+      "source": "https://pox.globo.com/rss/valor",
       "matched_sectors": [
-        "Reforma Tributária"
+        "Farmácias"
       ],
       "matched_aliases": [
-        "cbs",
-        "contribuição sobre bens e serviços",
-        "ibs",
-        "imposto sobre bens e serviços",
-        "reforma tributária"
+        "anfarmag",
+        "farmácia",
+        "farmácia de manipulação",
+        "farmácia magistral",
+        "farmácias",
+        "farmácias de manipulação"
       ],
       "matches": [
         {
-          "sector": "Reforma Tributária",
-          "alias": "reforma tributária",
+          "sector": "Farmácias",
+          "alias": "farmácias de manipulação",
           "field": "title",
           "score": 20,
           "topic": null
         },
         {
-          "sector": "Reforma Tributária",
-          "alias": "ibs",
+          "sector": "Farmácias",
+          "alias": "farmácia de manipulação",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "farmácia magistral",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "anfarmag",
           "field": "lead",
           "score": 8,
           "topic": null
         },
         {
-          "sector": "Reforma Tributária",
-          "alias": "cbs",
-          "field": "lead",
-          "score": 8,
+          "sector": "Farmácias",
+          "alias": "farmácia",
+          "field": "body",
+          "score": 2,
           "topic": null
         },
         {
-          "sector": "Reforma Tributária",
-          "alias": "imposto sobre bens e serviços",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Reforma Tributária",
-          "alias": "contribuição sobre bens e serviços",
-          "field": "lead",
-          "score": 8,
+          "sector": "Farmácias",
+          "alias": "farmácias",
+          "field": "title",
+          "score": 20,
           "topic": null
         }
       ],
-      "score": 52.0,
-      "rank": 6,
-      "story": "9369ec6d14"
+      "score": 54.0,
+      "rank": 23,
+      "story": "27ed2bdcd7"
     },
     {
       "title": "Senado aprova projeto que permite a produtores rurais adiar pagamento de impostos da reforma tributária",
@@ -2002,47 +2541,6 @@
       "story": "be6c525959"
     },
     {
-      "title": "Freio ao 'Mounjaro manipulado' pode elevar lucro das farmácias e favorecer o Paraguai",
-      "summary": "Itaú BBA vê lucro da RD Saúde 8,6% maior em 2027 se um terço da demanda migrar",
-      "url": "https://exame.com/invest/mercados/freio-ao-mounjaro-manipulado-pode-elevar-lucro-das-farmacias-e-favorecer-o-paraguai",
-      "published": "2026-12-18T05:00:42+00:00",
-      "source": "https://exame.com/feed/",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácias",
-        "mounjaro",
-        "rd saúde"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "rd saúde",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "mounjaro",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 48.0,
-      "rank": 6,
-      "story": "58d44583bc"
-    },
-    {
       "title": "De restaurantes a farmácias: os setores mais expostos ao fim da escala 6x1",
       "summary": "Estudo da Genial Investimentos analisa 65 empresas de 15 setores; mudança na jornada de trabalho também deve pressionar a inflação e reduzir o crescimento do PIB em 2027",
       "url": "https://exame.com/brasil/de-restaurantes-a-farmacias-os-setores-mais-expostos-ao-fim-da-escala-6x1",
@@ -2083,6 +2581,47 @@
       "score": 48.0,
       "rank": 6,
       "story": "7760e951d8"
+    },
+    {
+      "title": "Anvisa determina recolhimento de 3 medicamentos e suspende fórmulas manipuladas",
+      "summary": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso dos três, ficam suspensos a comercialização, a distribuição e o uso dos respectivos lotes. Lotes de medicamentos afetados Lote 5198859 do medicamento injetável fosfato dissódico de dexametasona 4,0 mg/mL, fabricado pelo Laboratório Teuto Brasileiro. Também deve ser recolhido o lote 123924 do medicamento Softol, fabricado pela empresa Arese Pharma Ltda., e utilizado para desconfortos gastrointestinais. E o lote GQX da glicose 50% injetável, em caixa com 200 ampolas, da empresa Samtec Biotecnologia Limitada. A autarquia orienta quem possui em casa medicamentos dos lotes mencionados buscar orientações no Serviço de Atendimento ao Consumidor (SAC) das empresas. Segundo a anvisa, o medicamento injetável do Laboratório Teuto Brasileiro apresentou material particulado no medicamento. Já o fármaco Softol trazia em sua rotulagem uma indicação terapêutica não prevista e informação que poderia gerar confusão. Já a glicose 50% injetável, conforme laudo emitido pela Secretaria de Saúde da Bahia, apresentou sedimento de cor preta no líquido do medicamento. Manipulados Além disso, a Anvisa também suspendeu a comercialização e a propaganda de todos os lotes de preparações manipuladas da empresa Bentivenha & Cia. \"A empresa vinha anunciando e comercializando, na internet, produtos manipulados padronizados, não vinculados à prescrição prévia (receita médica). Medicamentos manipulados devem ser produzidos de forma personalizada e mediante prescrição médica, com a finalidade exclusiva de atender às necessidades de saúde específicas dos pacientes e que não podem ser sanadas pelas opções ofertadas pela indústria\", diz a nota.",
+      "url": "https://oglobo.globo.com/saude/noticia/2026/12/23/anvisa-determina-recolhimento-de-3-medicamentos-e-suspende-comercializacao-de-formulas-manipuladas.ghtml",
+      "published": "2026-12-23T12:30:22+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/saude",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "manipuladas",
+        "medicamento",
+        "medicamentos"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipuladas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "medicamentos",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "medicamento",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 48.0,
+      "rank": 55,
+      "story": "4e9bb31e0d"
     },
     {
       "title": "Menor Tributação no Brasil Favorece Gigantes do E-commerce Diante de Restrições nos EUA e na UE",
@@ -2423,39 +2962,6 @@
       "story": "66971696ae"
     },
     {
-      "title": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras",
-      "summary": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras &nbsp;&nbsp; G1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/16/denuncias-dos-ultimos-dias-serao-apuradas-diz-diretor-da-anvisa.ghtml",
-      "published": "2026-12-16T13:20:57+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 2,
-      "story": "701fc8d15f"
-    },
-    {
       "title": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho",
       "summary": "O ministro do Trabalho, Luiz Marinho , afirmou nesta quarta-feira (16) que seria \"mesquinharia\" das empresas descontar o dia a mais de descanso, proporcionado pelo fim da escala 6x1 , no pagamento do vale-refeição para os funcionários. Leia mais (12/16/2026 - 11h35)",
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/seria-mesquinharia-mexer-em-vale-refeicao-com-fim-da-escala-6x1-diz-ministro-do-trabalho.shtml",
@@ -2553,105 +3059,6 @@
       "score": 40.0,
       "rank": 13,
       "story": "fd1b0fb5f1"
-    },
-    {
-      "title": "Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação produzirem tirzepatida",
-      "summary": "Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação produzirem tirzepatida &nbsp;&nbsp; G1",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/16/anvisa-suspende-temporariamente-a-importacao-de-insumos-para-farmacia-de-manipulacao-da-glp-1.ghtml",
-      "published": "2026-12-16T16:50:01+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácias",
-        "tirzepatida"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "tirzepatida",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 2,
-      "story": "359fe82bca"
-    },
-    {
-      "title": "Anvisa suspende por 270 dias importação de insumos usados em canetas emagrecedoras manipuladas",
-      "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou nesta quarta-feira (16) a suspensão temporária da importação de insumos usados em canetas emagrecedoras. A medida tem duração de 270 dias e busca interromper o fluxo de embarques enquanto normas que regem este mercado, que tem crescido em ritmo acelerado no país, são revistas. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/16/anvisa-suspende-por-270-dias-importacao-de-insumos-usados-em-canetas-emagrecedoras-manipuladas.ghtml",
-      "published": "2026-12-16T17:36:07+00:00",
-      "source": "https://pox.globo.com/rss/valor/empresas",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 5,
-      "story": "359fe82bca"
-    },
-    {
-      "title": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas",
-      "summary": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas &nbsp;&nbsp; Exame",
-      "url": "https://exame.com/brasil/anvisa-suspende-por-270-dias-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
-      "published": "2026-12-16T17:59:08+00:00",
-      "source": "https://news.google.com/rss/search?q=site:exame.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 5,
-      "story": "359fe82bca"
     },
     {
       "title": "Anvisa suspende importação do princípio ativo de canetas emagrecedoras",
@@ -2784,138 +3191,6 @@
       "score": 40.0,
       "rank": 13,
       "story": "aa6c8ea380"
-    },
-    {
-      "title": "Anvisa suspende importação de insumos de GLP-1 para farmácias de manipulação",
-      "summary": "Anvisa suspende importação de insumos de GLP-1 para farmácias de manipulação &nbsp;&nbsp; Money Times",
-      "url": "https://www.moneytimes.com.br/anvisa-suspende-importacao-de-insumos-de-glp-1-para-farmacias-de-manipulacao",
-      "published": "2026-12-16T20:15:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácias",
-        "glp-1"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "glp-1",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 5,
-      "story": "359fe82bca"
-    },
-    {
-      "title": "Farmácia Popular vai oferecer medicamentos manipulados para crianças; entenda",
-      "summary": "",
-      "url": "https://www.estadao.com.br/brasil/farmacia-popular-vai-oferecer-medicamentos-manipulados-para-criancas-entenda-nprm",
-      "published": "2026-12-16T20:28:09+00:00",
-      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/brasil/",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácia",
-        "medicamentos"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "farmácia",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "medicamentos",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 3,
-      "story": "8ab7878e96"
-    },
-    {
-      "title": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas",
-      "summary": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas &nbsp;&nbsp; InfoMoney",
-      "url": "https://www.infomoney.com.br/saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
-      "published": "2026-12-16T21:20:49+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 5,
-      "story": "359fe82bca"
-    },
-    {
-      "title": "Anvisa suspende importação de princípio ativo para canetas emagrecedoras manipuladas",
-      "summary": "Anvisa suspende importação de princípio ativo para canetas emagrecedoras manipuladas &nbsp;&nbsp; G1",
-      "url": "https://g1.globo.com/jornal-nacional/video/anvisa-suspende-importacao-de-principio-ativo-para-canetas-emagrecedoras-manipuladas-15341139.ghtml",
-      "published": "2026-12-16T23:58:09+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 2,
-      "story": "359fe82bca"
     },
     {
       "title": "Congresso aprova Desenrola 3.0 com renegociação de dívidas para MEIs",
@@ -3083,37 +3358,37 @@
       "story": "611ca7c2f5"
     },
     {
-      "title": "Anvisa barra insumos de canetas emagrecedoras manipuladas: quais ações podem ganhar?",
-      "summary": "Anvisa barra insumos de canetas emagrecedoras manipuladas: quais ações podem ganhar? &nbsp;&nbsp; InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/anvisa-barra-insumos-de-canetas-emagrecedoras-manipuladas-quais-acoes-podem-ganhar",
-      "published": "2026-12-17T12:11:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "title": "Anvisa suspende importação de insumo para tirzepatida manipulada: o que muda",
+      "summary": "Anvisa suspende importação de insumo para tirzepatida manipulada: o que muda &nbsp;&nbsp; Assine Abril",
+      "url": "https://saude.abril.com.br/medicina/tirzepatida-manipulada-anvisa-suspende-insumo",
+      "published": "2026-12-17T12:44:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "matched_sectors": [
         "Farmácias"
       ],
       "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
+        "tirzepatida",
+        "tirzepatida manipulada"
       ],
       "matches": [
         {
           "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
+          "alias": "tirzepatida manipulada",
           "field": "title",
           "score": 20,
           "topic": null
         },
         {
           "sector": "Farmácias",
-          "alias": "canetas",
+          "alias": "tirzepatida",
           "field": "title",
           "score": 20,
           "topic": null
         }
       ],
       "score": 40.0,
-      "rank": 2,
-      "story": "ba22198d4c"
+      "rank": 20,
+      "story": "6f3497a472"
     },
     {
       "title": "Endividamento das famílias mantém-se elevado desde 2021 e atingiu recorde 50,1% em agosto, afirma BC",
@@ -3834,7 +4109,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 18,
+      "rank": 17,
       "story": "9942c75164"
     },
     {
@@ -4033,7 +4308,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 20,
+      "rank": 19,
       "story": "ace06ca650"
     },
     {
@@ -4101,7 +4376,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 9,
+      "rank": 8,
       "story": "ace06ca650"
     },
     {
@@ -4306,6 +4581,105 @@
       "story": "ace06ca650"
     },
     {
+      "title": "Senado pressiona, Anvisa aceita rever em 28 dias trava contra a tirzepatida manipulada e acordo é chamado de band-aid sobre um câncer",
+      "summary": "Senado pressiona, Anvisa aceita rever em 28 dias trava contra a tirzepatida manipulada e acordo é chamado de band-aid sobre um câncer &nbsp;&nbsp; ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
+      "url": "https://ictq.com.br/assuntos-regulatorios/anvisa-tirzepatida-acordo-senado",
+      "published": "2026-12-22T12:27:22+00:00",
+      "source": "https://news.google.com/rss/search?q=site:ictq.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "tirzepatida",
+        "tirzepatida manipulada"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida manipulada",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 29,
+      "story": "ef495716fd"
+    },
+    {
+      "title": "O peso volta depois das canetas emagrecedoras? Livro discute o pós-tratamento",
+      "summary": "O peso volta depois das canetas emagrecedoras? Livro discute o pós-tratamento &nbsp;&nbsp; Vitória News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWpPMy1TZ04xMW4tUUVnTWU1cHhLOTFLZFdvUzVZdWUzSEw0SU1lemI3ODZpbm5OR2RSZGE4TVRPcHVFYUo0TnJqa21UWHVNYWhLRGlVNmN3X1YtNnRISWd6VEFoU3RCNnVyblY0ZTV0SlhxTUhmR0ttUDVYTWJrNjF4UUFNQjh6QVVzbnAyYWdPZDYwN0k2eHZ3bzNvRV9IUU9tZGtB?oc=5",
+      "published": "2026-12-22T13:17:36+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 5,
+      "story": "5357a63879"
+    },
+    {
+      "title": "Senado fecha acordo com a Anvisa e, na mesma noite, senadores acionam a PGR por interferência da indústria na trava da tirzepatida manipulada",
+      "summary": "Senado fecha acordo com a Anvisa e, na mesma noite, senadores acionam a PGR por interferência da indústria na trava da tirzepatida manipulada &nbsp;&nbsp; ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
+      "url": "https://ictq.com.br/assuntos-regulatorios/senadores-pgr-anvisa-tirzepatida",
+      "published": "2026-12-22T13:26:04+00:00",
+      "source": "https://news.google.com/rss/search?q=site:ictq.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "tirzepatida",
+        "tirzepatida manipulada"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida manipulada",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 41,
+      "story": "2ecc44fb83"
+    },
+    {
       "title": "Casas Bahia divulga plano de recuperação judicial e propõe renegociar dívida",
       "summary": "A Casas Bahia divulgou nesta segunda-feira (21) o plano de recuperação judicial do grupo. Segundo fato relevante publicado pela companhia no site da CVM (Comissão de Valores Mobiliários), o objetivo da proposta é mudar o perfil da dívida, gerar fluxo de caixa para pagá-la e garantir a continuidade das atividades empresariais. Leia mais (12/22/2026 - 11h33)",
       "url": "https://c-level.folha.uol.com.br/negocios/2026/12/casas-bahia-divulga-plano-de-recuperacao-judicial-e-propoe-renegociar-divida.shtml",
@@ -4471,8 +4845,41 @@
         }
       ],
       "score": 40.0,
-      "rank": 32,
+      "rank": 31,
       "story": "ace06ca650"
+    },
+    {
+      "title": "Anvisa monitora seis notificações de gravidez durante uso de canetas emagrecedoras",
+      "summary": "Anvisa monitora seis notificações de gravidez durante uso de canetas emagrecedoras &nbsp;&nbsp; ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlVkQVpsSG9qS0hsbURZbXRuU2pVeW5wLU5ycmZjUUxOYy0xZmJHT2NJV2daWk1ZUU1kams0dmdBcXZoWXdTMFhuRUZsNE4yS2lMbnR1OV9hVzdldnlfa3R2LV9kcG1qTVp1bHVwV19VQllrYklybXpPN2hTZ3l5aw?oc=5",
+      "published": "2026-12-22T19:55:41+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 15,
+      "story": "cef40cee11"
     },
     {
       "title": "O futuro do e-commerce em 2027: tendências que vão transformar o varejo digital",
@@ -4607,6 +5014,40 @@
       "story": "0e22dd85c8"
     },
     {
+      "title": "Arezzo firma parceira com iFood para acelerar as compras de Natal",
+      "summary": "Acordo prevê a entrega de presentes em até três horas na capital paulista",
+      "url": "https://veja.abril.com.br/economia/arezzo-firma-parceira-com-ifood-para-acelerar-as-compras-de-natal",
+      "published": "2026-12-23T13:00:46+00:00",
+      "source": "https://veja.abril.com.br/feed",
+      "matched_sectors": [
+        "Fashion",
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "arezzo",
+        "ifood"
+      ],
+      "matches": [
+        {
+          "sector": "Fashion",
+          "alias": "arezzo",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "ifood",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 65,
+      "story": "b3f45a2c66"
+    },
+    {
       "title": "Mulheres que usam Mounjaro engravidaram mesmo com anticoncepcional; França recomenda camisinha",
       "summary": "A agência reguladora de medicamentos da França recomendou, nesta quinta-feira, o reforço dos métodos contraceptivos entre mulheres que utilizam o Mounjaro, medicamento à base de tirzepatida indicado para o tratamento do diabetes e da obesidade, após a identificação de casos de gravidez não planejada em pacientes que faziam uso da caneta e usavam anticoncepcionais orais. Pipoca é saudável? Conheça os 5 benefícios do alimento O que isso pode significar: Já fantasiou sexualmente com alguém que não era o seu parceiro? A Agência Nacional de Segurança de Medicamentos (ANSM) francesa passou a orientar que mulheres que tomam anticoncepcionais orais utilizem um método adicional, como o preservativo, durante as quatro semanas seguintes ao início do tratamento com tirzepatida, bem como durante as quatro semanas posteriores a cada aumento da dose. Segundo uma mensagem enviada pela agência reguladora aos profissionais de saúde, outra possibilidade é \"mudar para um método contraceptivo que não seja oral\". A agência ressalta, contudo, que não está comprovado que a tirzepatida possa reduzir a eficácia dos anticoncepcionais orais, embora essa possibilidade também não possa ser descartada. \"Os dados sobre o uso de tirzepatida em mulheres grávidas são limitados\", mas \"os estudos realizados em animais demonstraram toxicidade reprodutiva\", afirma a ANSM. A autoridade lembra que o medicamento \"não é recomendado durante a gravidez\" nem \"para mulheres em idade fértil que não utilizem métodos contraceptivos\". No ano passado, a Agência Reguladora de Medicamentos e Produtos de Saúde do Reino Unido (MHRA) também emitiu um alerta à população britânica sobre contracepção e canetas emagrecedoras após registrar dezenas de notificações relacionadas a gestações em mulheres que utilizavam medicamentos como Ozempic, Wegovy e Mounjaro. Assim como a agência francesa, a MHRA afirmou que existe a possibilidade de que o Mounjaro reduza a eficácia de anticoncepcionais orais, como a pílula, em pessoas com sobrepeso, e que mulheres que utilizam o medicamento devem recorrer a métodos contraceptivos de barreira, como o preservativo. O órgão regulador do Reino Unido também frisou que esses medicamentos não devem ser utilizados durante a gravidez, enquanto a mulher estiver tentando engravidar ou durante a amamentação, pois \"não há dados de segurança suficientes para saber se o uso do medicamento pode causar danos ao bebê\".",
       "url": "https://oglobo.globo.com/saude/noticia/2026/12/18/franca-detecta-casos-de-gravidez-em-mulheres-que-usam-mounjaro-mesmo-com-anticoncepcional.ghtml",
@@ -4654,47 +5095,6 @@
       "score": 38.0,
       "rank": 5,
       "story": "1a1a6037cd"
-    },
-    {
-      "title": "Escala 5x2: Ministério do Trabalho vê 46% dos acordos com as categorias profissionais contrariando regras da nova jornada",
-      "summary": "O Ministério do Trabalho e Emprego (MTE) identificou 17.365 acordos e convenções coletivas em desacordo com a emenda constitucional do fim da escala 6x1 de um total de 37.405 em vigor, o que representa 46,4%. Outros 20.040 (53,6%), foram classificados em conformidade com as novas regras. O balanço foi atualizado nesta quarta-feira pelo ministro Luiz Marinho. Escala 5x2 começa a valer hoje: Veja o que muda na jornada de trabalho e entenda as novas regras Escala 5x2: Quem continuar trabalhando 44 horas terá direito a duas horas extras por semana, diz ministério Marinho minimizou o volume de acordos desenquadrados nas novas regras, afirmando que várias negociações foram realizadas nos últimos dias e que ainda não foram formalizadas e registradas no sistema. —Tem um conjunto de acordos realizados que ainda não está registrado no sistema. A diferença no mundo real para quem não se adequou é pequena — explicou Marinho. As empresas que adotarem a nova escala 5x2 e jornada máxima de 42 horas na semana, sem corte de salário, não precisam realizar acordos com sindicatos de trabalhadores, segundo o MTE. Saiba: O que muda a partir de hoje para empregadores de babás, cuidadores e domésticas Foram considerados no levantamento acordos que apresentam pelo menos uma das seguintes condições: jornada normal superior a 42 horas semanais; escalas com apenas um repouso semanal, como 6x1; piso salarial fixado para jornadas de 44 horas semanais ou 220 horas mensais e previsão de horas extras somente após 44 horas semanais ou indicação expressa de 44 horas como limite. O Ministério informou que criou um espaço específico no site oficial sobre o fim da escala 6x1. O novo espaço aborda questões sobre ajuste a nova escala 5x2, como ficam as categorias com regimes especiais e esclarecimentos sobre a implementação das novas regras para trabalhadores e empregadores. O site traz o que muda para cada setor, dados sobre acordos em vigor e quais setores já se adaptaram às novas regras. A nova escala 5x2, em vigor a partir desta quarta-feira, prevê cinco dias de trabalho, dois de descanso de preferência nos finais de semana e jornada semanal reduzida de 44 horas para 42 horas, sem corte de salário. A partir de 16 de dezembro de 2027, a carga de trabalho semanal baixa para 40 horas de forma definitiva. Faça as contas: Com escala 5x2, valor pago por hora extra vai subir, calculadora mostra como fica no seu caso Pela escala antiga, são seis dias de trabalho, um descanso remunerado e jornada semanal de 44 horas. Essa regra mudou com a aprovação da proposta de emenda constitucional (PEC) do fim da 6x1 pelo Congresso Nacional em outubro. Jornada e descanso Jornada: O limite semanal cai de 44 para 42 horas em 16 de dezembro de 2026. A próxima redução, para 40 horas, será em 16 de dezembro de 2027. Folgas: empregados terão dois dias de repouso semanal remunerado, um preferencialmente aos domingos. Salário: A redução da jornada e a ampliação do descanso semanal ocorrem sem redução salarial. Transição definida no STF Turnos: Sem acordo ou convenção coletiva até 15 de dezembro de 2026, as 42 horas podem ser divididas em cinco dias com jornadas de até 8h24, sem adicional pelos 24 minutos, segundo decisão do STF. Entenda: Implementação da escala 5x2 impacta rotina em condomínios e pode elevar custos Folgas: A liminar permite que acordo ou convenção coletiva defina a distribuição das folgas, preservado o direito a dois repousos remunerados por semana. Negociação: Sindicatos e empregadores têm 90 dias a partir de 16 de dezembro para rever contrapartidas dos acordos e convenções coletivas.",
-      "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-ministerio-do-trabalho-ve-46percent-dos-acordos-com-as-categorias-profissionais-contrariando-regras-da-nova-jornada.ghtml",
-      "published": "2026-12-16T13:21:21+00:00",
-      "source": "https://pox.globo.com/rss/oglobo/economia",
-      "matched_sectors": [
-        "Economia"
-      ],
-      "matched_aliases": [
-        "escala 5x2",
-        "escala 6x1",
-        "jornada de trabalho"
-      ],
-      "matches": [
-        {
-          "sector": "Economia",
-          "alias": "escala 6x1",
-          "field": "lead",
-          "score": 8,
-          "topic": "jornada_trabalho"
-        },
-        {
-          "sector": "Economia",
-          "alias": "escala 5x2",
-          "field": "title",
-          "score": 20,
-          "topic": "jornada_trabalho"
-        },
-        {
-          "sector": "Economia",
-          "alias": "jornada de trabalho",
-          "field": "lead",
-          "score": 8,
-          "topic": "jornada_trabalho"
-        }
-      ],
-      "score": 36.0,
-      "rank": 5,
-      "story": "cce4186352"
     },
     {
       "title": "Toffoli nega adiamento da reforma tributária",
@@ -5484,6 +5884,55 @@
       "story": "e65d7fb0c6"
     },
     {
+      "title": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas",
+      "summary": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um homem de 41 anos, residente de Mogi Guaçu. Ele tinha doença autoimune preexistente. Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras 'Nunca senti tanta dor na vida': empresário relata em rede social como está sendo o isolamento após contrair Mpox Com isso, o número de óbitos pela doença esse ano no Brasil chega a cinco óbitos – dois em São Paulo e três no Rio de Janeiro. Já o número de casos confirmados no país totalizava 2.932 até a última terça-feira. É quase o triplo dos 1.081 casos notificados no ano passado, embora abaixo das 10.633 infecções e 14 mortes registradas em 2022. Abaixo, em 8 pontos, entenda mais sobre a doença, sua transmissão e quais as formas de se proteger da mpox, incluindo para quem é indicada a vacinação. 1 - O que é a mpox? A mpox é uma doença infecciosa antigamente chamada de “varíola dos macacos” causada pelo vírus também denominado mpox, que antes era nomeado “monkeypox”. A mudança do nome foi feita para adotar uma linguagem acessível em diferentes idiomas e evitar a menção aos macacos, já que os animais não são hospedeiros comuns do patógeno, apenas foram a espécie em que o vírus foi isolado pela primeira vez em laboratório. A mpox é considerada uma doença zoonótica por originalmente circular entre animais em determinadas regiões do continente africano, especialmente entre roedores, mas ter se adaptado nos últimos anos e passado a se disseminar de forma sustentada entre humanos. Em 2022, o vírus se disseminou pela primeira vez de forma global e levou a Organização Mundial da Saúde (OMS) a decretar emergência de saúde pública de importância internacional. Desde então, a mpox circula entre os países. Segundo um informe da OMS, de janeiro de 2025 até setembro de 2026 foram 65.784 casos e 264 mortes pelo vírus registrados mundialmente. Geralmente, a doença tem um curso considerado benigno, ou seja, o quadro se resolve dentro de algumas semanas. No entanto, em alguns casos, especialmente de indivíduos com condições que afetam o sistema imunológico, como aqueles que vivem com HIV e imunossupressão, transplantados ou que realizam um tratamento oncológico, a mpox pode levar a quadros graves, como internação e óbito. 2 - Quem pode se vacinar contra a mpox? A OMS e o Ministério da Saúde recomendam a vacinação de adultos de grupos prioritários por serem considerados de maior exposição ao vírus ou risco aumentado de desenvolver doença grave. O imunizante é aplicado em duas doses, com um intervalo de 28 dias entre elas. Estudos conduzidos em meio ao uso após o surto de 2022 indicam uma efetividade de cerca de 80% em reduzir o risco de infecção. Seguindo as orientações do Grupo Consultivo Estratégico de Especialistas em Imunização (SAGE) da OMS, o Brasil recomenda a vacinação prioritária de: Pessoas vivendo com HIV/aids com contagem de CD4 (um tipo de células de defesa) inferior a 100 células/mm³, que têm maior risco de evoluir para um quadro grave de mpox. Caso haja mais doses, o Ministério da Saúde orienta ampliar para: Pessoas vivendo com HIV com CD4 inferior a 200 células/mm³; Usuários de profilaxia pré-exposição ao HIV (PrEP), estratégia de uso de comprimidos por pessoas que não vivem com HIV para evitar a infecção pelo vírus; Profissionais de laboratório que manipulam amostras de mpox e Pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados. O ministério é o responsável por adquirir e enviar as doses aos estados e municípios. As secretarias municipais de Saúde, porém, são as que organizam a aplicação das vacinas nos postos de saúde. Segundo a pasta da Saúde, “pessoas que integram os grupos recomendados devem acompanhar as orientações dos serviços de saúde de referência onde já recebem atendimento para verificar a elegibilidade, fazer o cadastro e agendar a vacinação”. Já quem teve contato de risco com indivíduos infectados com mpox deve procurar um serviço de saúde o mais breve possível para avaliação da indicação de vacinação pós-exposição. 3 - Por que não há mais doses da vacina de mpox disponíveis? Apenas uma fabricante no mundo, a Bavarian Nordic, da Dinamarca, produz a vacina pré-qualificada pela OMS, o que restringe a oferta global. O Ministério da Saúde recebeu, na última quinta-feira, 25 mil doses que, segundo a pasta, representam “todo o quantitativo disponível no mercado mundial para o Brasil”. Para conseguir vacinar mais pessoas, a pasta realiza ainda, seguindo as diretrizes da OMS, a aplicação intradérmica da vacina, feita na camada superficial da pele, em vez da via intramuscular, no músculo. Essa mudança permite o uso de 0,1 ml do imunizante no lugar da dose padrão de 0,5 ml, ou seja, cada unidade passa a permitir cinco aplicações. Dessa forma, as 25 mil doses podem atender mais de 60 mil pessoas, considerando o esquema vacinal de duas doses. De acordo com a OMS, estudos mostraram que a estratégia induz o mesmo número de anticorpos e gera uma proteção semelhante à dose tradicional. No entanto, como não há trabalhos suficientes feitos com pessoas que vivem com HIV, esse público ainda segue a recomendação de utilizar a dose padrão, de 0,5 ml. 4 - Vai haver vacinação em massa contra a mpox? Por enquanto, a OMS não recomenda a vacinação em massa contra a mpox, como foi feita com a Covid-19, por exemplo. Os motivos envolvem a oferta limitada de doses, que tampouco consegue alcançar os grupos prioritários nos países que realizam a imunização contra o vírus, e o risco menor para a população geral. Embora em alta, a incidência e gravidade da mpox são distintas de vírus que alcançam uma disseminação mais ampla na população. A Covid-19, por exemplo, que se transmite pelo ar, chegou a provocar quase 300 mil casos e mais quatro mil óbitos em apenas um dia no Brasil, em 2021, enquanto a mpox circula de forma mais concentrada em determinados grupos e, ao longo de todo o pior ano do surto, em 2022, provocou cerca de 10 mil casos e 14 óbitos no país. Nesse contexto, as autoridades adotam estratégias, com base em evidências epidemiológicas, focadas na vacinação desses grupos com maior circulação do vírus e risco de adoecimento para, mesmo com poucas doses, conseguir proteger ao máximo aqueles que desenvolvem formas graves e conter a disseminação do patógeno, sem necessidade de uma ampla e custosa campanha da imunização em massa. — No cenário epidemiológico brasileiro atual, o risco de adquirir mpox para uma pessoa que não apresenta exposições relevantes ao vírus é considerado baixo, embora não seja inexistente. Qualquer pessoa pode adquirir a infecção, independentemente de idade, sexo, orientação sexual ou condição imunológica, desde que tenha uma exposição capaz de permitir a transmissão. Mas os números, embora justifiquem o reforço da vigilância epidemiológica, não indicam, por si só, uma disseminação generalizada da doença na população brasileira — diz Alexandre Naime Barbosa, chefe do Departamento de Infectologia da Universidade Estadual de São Paulo (Unesp). 5 - A mpox é transmitida pelo sexo? As autoridades de saúde consideram que o vírus da mpox pode ser transmitido pelo contato direto com lesões ou erupções na pele de pessoa infectada; secreções corporais (pus, sangue das lesões, saliva); objetos contaminados (roupas, toalhas, lençóis, utensílios) ou contato próximo e prolongado com secreções respiratórias. Embora não seja a única fonte de disseminação, a vigilância das infecções notificadas desde 2022 aponta um predomínio de casos cuja transmissão foi ligada a relações sexuais. Uma revisão de dados publicados entre setembro de 2022 e setembro de 2024 em 222 estudos, abrangendo 45.553 pacientes com mpox, apontou que 95,3% daqueles com dados disponíveis relataram contato sexual como fonte de transmissão. O trabalho foi divulgado em dezembro do ano passado na revista científica Journal of Infection and Public Health. — A principal forma é o contato físico próximo e direto com uma pessoa infectada, especialmente com as lesões de pele e de mucosas, que podem apresentar uma elevada concentração de partículas virais. Desde o início do surto mundial, em 2022, uma parcela expressiva das infecções tem ocorrido durante relações sexuais, em razão da intensidade e da duração do contato físico, independentemente da orientação sexual das pessoas envolvidas. A dinâmica de transmissão da mpox é muito diferente daquela observada na Covid-19 ou no sarampo, doenças nas quais a transmissão pelo ar desempenha um papel epidemiológico muito mais relevante — afirma Naime Barbosa. Na revisão, 89,1% eram homens que fazem sexo com homens (classificação técnica usada na epidemiologia), público que representa a maioria dos usuários de PrEP, por isso a recomendação de imunização do grupo. — A PrEP é frequentemente utilizada por pessoas inseridas em redes de contatos sexuais nas quais também existe maior circulação do vírus da mpox. Mas a estratégia de vacinação deve reconhecer as diferentes vulnerabilidades sem estigmatizar comportamentos, orientações sexuais ou condições de saúde — complementa o infectologista. A OMS reconhece que “pessoas com múltiplos parceiros sexuais apresentam maior risco de contrair mpox”, mas reforça que “são necessárias mais pesquisas sobre como a mpox se dissemina durante surtos em diferentes ambientes e sob diferentes condições”. Além disso, embora o assunto seja um tópico de debate entre cientistas, não há consenso sobre classificar a mpox como uma infecção sexualmente transmissível (IST). As autoridades também frisam que o uso de preservativo não impede a contaminação, já que a infecção ocorre pelo contato com as lesões pelo corpo. 6 - Como se proteger da mpox? Não há, no momento, recomendação das autoridades de saúde de evitar aglomerações. Na avaliação de Naime Barbosa, \"não há justificativa epidemiológica, no cenário atual brasileiro, para que a população deixe de utilizar transportes públicos ou de frequentar eventos sociais\": — O risco de adquirir mpox simplesmente por utilizar transporte público, frequentar um shopping center, assistir a um espetáculo ou permanecer em um ambiente com muitas pessoas é considerado baixíssimo a nulo. A aglomeração, por si só, não é o principal fator de risco. O que determina uma maior probabilidade de transmissão é a natureza do contato físico estabelecido entre as pessoas naquele ambiente. A preocupação deve estar concentrada nas situações de exposição efetivamente relevantes, especialmente no contato íntimo com pessoas que apresentem lesões de pele ou outros sintomas sugestivos da doença. Além da vacinação nos grupos elegíveis, a OMS afirma que a principal forma de prevenção é evitar contato direto com pessoas com suspeita ou confirmação da doença. Por isso, recomenda: Se alguém que você conhece receber o diagnóstico de mpox ou apresentar suspeita da doença, evite contato próximo com essa pessoa, incluindo contato sexual; Conheça os sintomas e monitore-se regularmente; Se apresentar sintomas, procure orientação médica e mantenha-se em isolamento enquanto aguarda a realização do teste; Limpe e desinfete ambientes que possam ter sido contaminados pelo vírus por uma pessoa infectada e em período de transmissão; Mantenha-se informado sobre a situação da mpox na sua região; Tenha conversas abertas e sem julgamentos com pessoas com quem você mantém contato próximo (especialmente contato sexual) sobre eventuais sintomas que você ou elas possam apresentar. 7 - Quais os sintomas da mpox? O período de incubação, que é o tempo entre a exposição ao vírus e o início dos sintomas, costuma variar de 3 a 16 dias, podendo chegar a 21 dias. Os sinais mais comuns são: Erupções cutâneas ou lesões de pele; Adenomegalia - Linfonodos inchados na região do pescoço (ínguas); Febre; Dor de cabeça; Dores no corpo; Calafrio; Fraqueza; As lesões podem ser planas ou elevadas, com líquido claro ou amarelado, evoluindo para crostas que secam e caem. Podem surgir no rosto, mãos, pés, boca, genitais, ânus e outras partes do corpo. — A orientação que dou aos pacientes é manter suas atividades habituais, sem restrições desnecessárias, mas procurar atendimento médico diante do aparecimento de lesões cutâneas inexplicadas, especialmente vesículas, pústulas ou ulcerações, inclusive nas regiões genital, anal e oral. Pessoas que tiveram contato próximo com um caso suspeito ou confirmado também devem procurar um serviço de saúde para avaliação da possibilidade de vacinação pós-exposição — diz o infectologista da Unesp. 8 - O que fazer em caso de sintomas de mpox? O Ministério da Saúde orienta procurar uma unidade de saúde se: Apresentar lesões na pele associadas a febre ou ínguas; Teve contato próximo com caso suspeito ou confirmado; Pertence a um grupo com maior risco de complicações: pessoas vivendo com HIV/aids, gestantes, transplantados, pacientes oncológicos, crianças e idosos. \"Pessoas com sintomas compatíveis com mpox, como lesões ou erupções na pele, devem procurar um serviço de saúde para avaliação. Durante o atendimento, os profissionais investigam possíveis exposições, orientam sobre os cuidados necessários e, quando indicado, realizam a coleta de amostras para diagnóstico laboratorial. Quem teve contato próximo com pessoas com suspeita ou confirmação da doença também deve procurar um serviço de saúde para avaliação do risco de exposição e receber orientações sobre o monitoramento de sinais e sintomas, como lesões na pele, febre e aumento dos linfonodos\", diz. O diagnóstico é realizado por meio de exame feito com amostras coletadas, preferencialmente, a partir da secreção das lesões. A maioria dos casos evolui para melhora entre 2 e 4 semanas. Não há tratamento específico aprovado para mpox. Por isso, o manejo consiste no alívio dos sintomas, na prevenção e tratamento de complicações e em cuidados clínicos de suporte, caso o quadro evolua para um estágio mais grave, enquanto o próprio sistema imunológico combate o vírus.",
+      "url": "https://oglobo.globo.com/saude/noticia/2026/12/17/mpox-com-a-2a-morte-confirmada-em-sp-tire-todas-as-duvidas-sobre-a-infeccao-vacina-transmissao-e-sintomas.ghtml",
+      "published": "2026-12-17T07:30:00+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/saude",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas",
+        "canetas emagrecedoras",
+        "insumos para manipulação",
+        "manipulação de canetas"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "manipulação de canetas",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "insumos para manipulação",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "canetas",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 32.0,
+      "rank": 1,
+      "story": "49bad44459"
+    },
+    {
       "title": "Casas Bahia propõe deságio de 80% e troca de dívida por ações",
       "summary": "A Casas Bahia protocolou a primeira versão do plano de recuperação judicial, que ainda deve sofrer ajustes. A proposta para reestruturar a dívida de R$ 17,3 bilhões inclui deságio de 80% do valor dos créditos e conversão em equity para os credores que colaborarem com a reestruturação da companhia. O plano prevê o pagamento dos credores trabalhistas (ex-funcionários) até R$ 70 mil individuais em até 11 parcelas mensais, com a primeira sendo de R$ 8 mil. A empresa anunciou o desligamento de cerca de 3 mil colaboradores em agosto deste ano, com o fechamento de mais de 300 lojas. Casas Bahia negocia financiamento DIP com Itaú Magalu ocupa o vácuo de lojas da Casas Bahia Já os credores quirografários, sem garantia real, terão duas opções de pagamento. Na primeira, recebem até R$ 6 mil sem deságio em 30 dias após a homologação do plano. Na segunda, com deságio de 80% no valor do crédito, a ser pago em cinco parcelas anuais, após período de cerca de 4,5 anos de carência corrigidos por IPCA mais 2% ao ano. Os micro e pequenos fornecedores terão seus créditos quitados até o valor de R$ 80 mil em 30 dias. O restante será pago com deságio de 80% em quatro parcelas anuais, com 23 meses de carência corrigidos por IPCA mais 2% ao ano. Casas Bahia: empresa buscar apoio dos credores para reestruturar R$ 17,3 bi de dívida Divulgação Os credores que colaborarem com a empresa, oferecendo crédito ou dando prazo de pagamento no fornecimento de mercadorias, poderão converter a dívida em ações da empresa. Nesse caso, a Casas Bahia deve emitir novos papéis conversíveis em ações. A conversão deve ocorrer após três anos da data da emissão ao preço médio ponderado dos últimos 90 dias antes da transação. Aqueles que não forem colaboradores do plano e concordarem em não litigar ou contestar o plano, poderão ter uma redução no tamanho do haircut para 50%, o restante sendo quitado por meio de conversão em equity. A Casas Bahia também ofereceu condições diferenciadas para as empresas de frete, que terão a dívida total de R$ 200 milhões paga em até 60 parcelas mensais sem deságio, corrigida por IPCA mais 3%. Reestruturadores: Renato Carvalho navega as crises e o mar cearense Ternium vai ao STF contra decisão favorável à CSN em caso Usiminas O plano ainda prevê uma conversão em equity para os detentores da 2ª série da 11 ª emissão de debêntures após 90 dias da homologação, ao preço de R$ 3,71, valor acima da cotação atual do papel de R$ 0,62. Esses títulos de dívida possuem alienação fiduciária das ações da Casas Bahia e foram emitidos em 2025 como parte da recuperação extrajudicial, primeira tentativa da empresa de reestruturar a dívida de R$ 4,1 bilhões. Desse total, R$ 3,6 bilhões já foram convertidos pela Mapa Capital, que assumiu os créditos que pertenciam ao Bradesco e ao Banco do Brasil, e demais credores, restando cerca de R$ 567 milhões a serem convertidos. O grupo encerrou o quarto trimestre com prejuízo de R$ 4,5 bilhões, cerca de nove vezes maior que os R$ 496 milhões do mesmo período de 2025. A empresa prevê uma receita operacional líquida de R$ 12,4 bilhões para 2027, com fluxo de caixa de R$ 1,7 bilhão, já considerando a implementação do plano e a entrada de novos recursos que estão sendo negociados com bancos credores.",
       "url": "https://pipelinevalor.globo.com/negocios/noticia/casas-bahia-propoe-desagio-de-80percent-e-troca-de-divida-por-acoes.ghtml",
@@ -5526,37 +5975,45 @@
       "story": "280050edcc"
     },
     {
-      "title": "Reforma tributária pode elevar em 59% a tributação federal do comércio",
-      "summary": "Mesmo com alíquota da CBS abaixo da estimada pelo TCU, comércio e serviços serão os setores mais afetados pela substituição do PIS/Cofins, aponta estudo",
-      "url": "https://veja.abril.com.br/economia/reforma-tributaria-pode-elevar-em-59-a-tributacao-federal-do-comercio",
-      "published": "2026-12-16T13:00:39+00:00",
-      "source": "https://veja.abril.com.br/feed",
+      "title": "Rede UFit abre nove academias em 2026 e chega a Minas Gerais",
+      "summary": "A Rede UFit Academia encerra 2026 com mais de 25 unidades abertas em Santa Catarina, no Paraná e em Minas Gerais, além de 500 colaboradores e 40 mil alunos ativos, segundo dados da própria empresa. No ano, a empresa inaugurou nove academias, abriu a primeira unidade no modelo de franquia e passou a operar fora da Região Sul. Nove inaugurações em doze meses O calendário começou em janeiro, com a entrega do CT UFit Pedra Branca, em Palhoça, o primeiro centro de treinamento (CT) da rede. No mesmo mês, a UFit Jardim Dourado foi reinaugurada com equipamentos novos. Em 14 de março, foi inaugurada a UFit Balneário Camboriú, no Centro da cidade, que conta com mais de 1.000 m² e 150 equipamentos. Em 16 de maio, foi a vez da UFit São Domingos, em Navegantes. Em 6 de junho, a UFit Roosevelt, em Uberlândia (MG), levou a marca para fora de Santa Catarina e do Paraná e se tornou a primeira franquia da rede. No segundo semestre, o CT UFit Santa Terezinha, em Gaspar, abriu em 5 de setembro. Em outubro, a rede inaugurou duas unidades que, segundo a empresa, têm mais de 1.100 m² cada: a UFit Serra Alta, a primeira de São Bento do Sul, em 24 de outubro, e a UFit Pomerode, em 29 de outubro. Em dezembro, a rede inaugurou a UFit São João Batista, no dia 14, e a UFit Bombinhas, no dia 19, as primeiras unidades da rede nas duas cidades. Atividade física em alta entre adultos A expansão acontece em um período de crescimento da prática de exercícios no país. Segundo o Vigitel Brasil 2006-2024, do Ministério da Saúde, a frequência de adultos das capitais que praticam ao menos 150 minutos semanais de atividade física moderada no tempo livre passou de 30,3% em 2009 para 42,3% em 2024. Entre as mulheres, o índice foi de 22,2% para 37,9% no mesmo período. O relatório aponta, porém, relativa estabilidade na população total entre 2019 e 2024. Novas modalidades e ações com a comunidade Em 2026, a rede lançou o UFit Kids, com turmas para crianças de 4 a 12 anos, e passou a oferecer aulas de HIIT dentro da área de musculação. Em Balneário Camboriú, o evento UFit Sessions teve duas edições na Shed Club: uma com aulas de bike, em maio, e outra de FitDance, em novembro. As unidades também participaram de ações sociais ao longo do ano. Segundo a rede, a campanha de Dia das Crianças arrecadou mais de 1.140 brinquedos, e parte das doações foi entregue à ONG Cantinho da Alegria. Houve ainda a Páscoa solidária, a entrega de alimentos e roupas ao Asilo Santa Maria dos Anjos, em Palhoça, e um encontro com a Rede Feminina de Itapema sobre a prevenção do câncer de mama, no Outubro Rosa. Próximas aberturas Para 2027, a UFit prevê seis unidades no Meio-Oeste e no Oeste de Santa Catarina, regiões em que ainda não tem academias: Catanduvas (fevereiro), Videira e Concórdia (maio), Maravilha (julho), Joaçaba e Herval d'Oeste (agosto). Segundo a empresa, os meses são previsões e podem mudar conforme o andamento das obras. Também estão em implantação a UFit Cidade Nova, em Itajaí, e a UFit São Francisco do Sul. Sobre a UFit Academia A UFit Academia é uma rede de academias criada em Santa Catarina, com mais de 25 unidades abertas em Santa Catarina, no Paraná e em Minas Gerais, mais de 500 colaboradores e mais de 40 mil alunos ativos. A Central Administrativa da rede fica em Itapema (SC). Para mais informações, basta acessar ufitacademia.com.br.",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/rede-ufit-abre-nove-academias-em-2026-e-chega-a-minas-gerais-1.ghtml",
+      "published": "2026-12-23T13:33:35+00:00",
+      "source": "https://pox.globo.com/rss/valor",
       "matched_sectors": [
-        "Reforma Tributária"
+        "Academias"
       ],
       "matched_aliases": [
-        "cbs",
-        "reforma tributária"
+        "academia",
+        "academias",
+        "rede de academias"
       ],
       "matches": [
         {
-          "sector": "Reforma Tributária",
-          "alias": "reforma tributária",
+          "sector": "Academias",
+          "alias": "rede de academias",
+          "field": "body",
+          "score": 2,
+          "topic": null
+        },
+        {
+          "sector": "Academias",
+          "alias": "academias",
           "field": "title",
           "score": 20,
           "topic": null
         },
         {
-          "sector": "Reforma Tributária",
-          "alias": "cbs",
+          "sector": "Academias",
+          "alias": "academia",
           "field": "lead",
           "score": 8,
           "topic": null
         }
       ],
-      "score": 28.0,
-      "rank": 4,
-      "story": "7b80fd9144"
+      "score": 30.0,
+      "rank": 18,
+      "story": "9ffdfe0f69"
     },
     {
       "title": "Magalu projeta chegar perto de R$ 70 bi em vendas em 2027, com foco em grandes marcas, diz CEO",
@@ -6121,7 +6578,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 18,
+      "rank": 17,
       "story": "92a8477297"
     },
     {
@@ -6188,7 +6645,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 19,
+      "rank": 18,
       "story": "4aa93c79ae"
     },
     {
@@ -6256,7 +6713,7 @@
       ],
       "score": 28.0,
       "rank": 8,
-      "story": "7db6b00891"
+      "story": "c105e5b101"
     },
     {
       "title": "Aos 90 anos, como o maior supermercado do RS compete no setor bilionário dos shoppings",
@@ -6421,7 +6878,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 28,
+      "rank": 27,
       "story": "9d88e7a936"
     },
     {
@@ -6525,6 +6982,39 @@
       "story": "a20729a0ad"
     },
     {
+      "title": "Senado propõe anular decisão da Anvisa e gera reação do setor",
+      "summary": "Abrafarma defende autonomia da agência em veto a insumos de GLP-1 O post Senado propõe anular decisão da Anvisa e gera reação do setor apareceu primeiro em Panorama Farmacêutico .",
+      "url": "https://panoramafarmaceutico.com.br/senado-propoe-anular-decisao-da-anvisa-e-gera-reacao-do-setor",
+      "published": "2026-12-22T23:00:00+00:00",
+      "source": "https://panoramafarmaceutico.com.br/feed/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "anular decisão da anvisa",
+        "glp-1"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "anular decisão da anvisa",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "glp-1",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 28.0,
+      "rank": 41,
+      "story": "5eb7e3645a"
+    },
+    {
       "title": "Magazine Luiza conclui operação para alongar R$ 2 bi em dívidas",
       "summary": "O Magazine Luiza concluiu nesta terça-feira (22) uma operação de alongamento de R$ 2 bilhões em dívidas contraídas via emissão de debêntures, que venceriam nos próximos dois anos, informou a empresa nesta terça-feira. Com a renegociação, afirmou a varejista, os compromissos passam a ter prazo de quatro anos, com dois anos de carência. “A medida fortalece a estrutura financeira do Magalu e amplia sua flexibilidade para aproveitar eventuais oportunidades de crescimento de mercado, principalmente no varejo físico”, acrescentou em comunicado à imprensa. A operação, realizada com o Banco do Brasil, reduz a concentração de vencimentos no curto prazo. Do total de R$ 4,1 bilhões em dívidas, o Magalu terá R$ 300 milhões em vencimentos em 2027 e R$ 700 milhões em 2028. “As lojas físicas continuam a ter um papel muito importante na nossa estratégia de negócios, sobretudo em um momento em que o consumidor busca novas experiências de compra”, afirmou o diretor financeiro da companhia, Roberto Belíssimo. “Queremos estar preparados para aproveitar oportunidades de mercado, seja por meio de novas lojas ou da escolha de pontos comerciais, sempre com muita disciplina na alocação de capital.” A transação foi concluída à taxa de CDI + 1,95%, abaixo das taxas indicativas observadas no mercado para operações de dívida com características semelhantes, segundo a empresa, mesmo considerando títulos com prazos de vencimento mais curtos. Magalu Divulgação",
       "url": "https://valor.globo.com/empresas/noticia/2026/12/22/magazine-luiza-conclui-operao-para-alongar-r-2-bi-em-dvidas.ghtml",
@@ -6554,7 +7044,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 30,
+      "rank": 29,
       "story": "05cd3f7b6f"
     },
     {
@@ -6622,8 +7112,41 @@
         }
       ],
       "score": 28.0,
-      "rank": 34,
+      "rank": 33,
       "story": "2ea96e9496"
+    },
+    {
+      "title": "CIDE-Digital acaba de dar à loja própria o protagonismo que ela esperava no e-commerce",
+      "summary": "Descubra como a CIDE-Digital encarece o marketplace e faz a loja própria ganhar espaço na proteção da margem do seller.",
+      "url": "https://www.ecommercebrasil.com.br/artigos/cide-digital-acaba-de-dar-a-loja-propria-o-protagonismo-que-ela-esperava-no-e-commerce",
+      "published": "2026-12-23T10:00:00+00:00",
+      "source": "https://www.ecommercebrasil.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "e-commerce",
+        "marketplace"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "e-commerce",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "marketplace",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 28.0,
+      "rank": 16,
+      "story": "8a91e88b42"
     },
     {
       "title": "Canetas para os músculos: o que esperar das novas medicações que preservam a massa magra",
@@ -6657,39 +7180,6 @@
       "score": 28.0,
       "rank": 17,
       "story": "00648bd1d4"
-    },
-    {
-      "title": "Anvisa determina recolhimento de 3 medicamentos e suspende fórmulas manipuladas",
-      "summary": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso dos três, ficam suspensos a comercialização, a distribuição e o uso dos respectivos lotes. Lotes de medicamentos afetados Lote 5198859 do medicamento injetável fosfato dissódico de dexametasona 4,0 mg/mL, fabricado pelo Laboratório Teuto Brasileiro. Também deve ser recolhido o lote 123924 do medicamento Softol, fabricado pela empresa Arese Pharma Ltda., e utilizado para desconfortos gastrointestinais. E o lote GQX da glicose 50% injetável, em caixa com 200 ampolas, da empresa Samtec Biotecnologia Limitada. A autarquia orienta quem possui em casa medicamentos dos lotes mencionados buscar orientações no Serviço de Atendimento ao Consumidor (SAC) das empresas. Segundo a anvisa, o medicamento injetável do Laboratório Teuto Brasileiro apresentou material particulado no medicamento. Já o fármaco Softol trazia em sua rotulagem uma indicação terapêutica não prevista e informação que poderia gerar confusão. Já a glicose 50% injetável, conforme laudo emitido pela Secretaria de Saúde da Bahia, apresentou sedimento de cor preta no líquido do medicamento. Manipulados Além disso, a Anvisa também suspendeu a comercialização e a propaganda de todos os lotes de preparações manipuladas da empresa Bentivenha & Cia. \"A empresa vinha anunciando e comercializando, na internet, produtos manipulados padronizados, não vinculados à prescrição prévia (receita médica). Medicamentos manipulados devem ser produzidos de forma personalizada e mediante prescrição médica, com a finalidade exclusiva de atender às necessidades de saúde específicas dos pacientes e que não podem ser sanadas pelas opções ofertadas pela indústria\", diz a nota.",
-      "url": "https://oglobo.globo.com/saude/noticia/2026/12/23/anvisa-determina-recolhimento-de-3-medicamentos-e-suspende-comercializacao-de-formulas-manipuladas.ghtml",
-      "published": "2026-12-23T12:30:22+00:00",
-      "source": "https://pox.globo.com/rss/oglobo/saude",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "medicamento",
-        "medicamentos"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "medicamentos",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "medicamento",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 28.0,
-      "rank": 17,
-      "story": "4e9bb31e0d"
     },
     {
       "title": "Disputas judiciais e administrativas de 53 companhias somam R$ 1,3 tri",
@@ -6894,41 +7384,8 @@
         }
       ],
       "score": 24.0,
-      "rank": 7,
+      "rank": 6,
       "story": "ef2a47e73c"
-    },
-    {
-      "title": "Farmácias de manipulação faturam R$ 13,2 bi e crescem acima do PIB",
-      "summary": "As farmácias de manipulação faturaram R$ 13,2 bilhões em 2025, com crescimento real de 29,3% entre 2021 e 2025, acima da alta do PIB no mesmo período. Os números são do Panorama Setorial 2026, levantamento da Anfarmag (Associação Nacional de Farmacêuticos Magistrais) com o IBPT (Instituto Brasileiro de Planejamento e Tributação) e ainda apontam que o país fechou o ano com 9.320 estabelecimentos, 11,1% a mais que em 2021. O avanço também aparece no emprego e na arrecadação. O número de trabalhadores com carteira assinada no setor passou de 61,2 mil, em 2021, para 69,3 mil, em 2025, alta de 13,2%. Já os tributos recolhidos pelas farmácias de manipulação somaram R$ 1,82 bilhão em 2025. Com mais estabelecimentos e fórmulas preparadas, cresce também a atenção sobre o que acontece dentro do laboratório. Para Marc Gusmão, farmacêutico e CEO da Divina Fórmula, farmácia de manipulação em São Paulo, o crescimento do setor fortalece a necessidade de uma boa gestão do negócio. \"Numa farmácia magistral, ganhar escala significa repetir o mesmo nível de controle em cada fórmula, uma a uma. Isso só se sustenta com processo documentado\", afirma. No Brasil, a referência é a RDC 67/2007, da Anvisa (Agência Nacional de Vigilância Sanitária), que define as Boas Práticas de Manipulação em Farmácias, da compra de matérias-primas à entrega da fórmula, e exige AFE (Autorização de Funcionamento de Empresa). Nos Estados Unidos, a FDA (Food and Drug Administration) separa a atividade em duas vias. As farmácias tradicionais, da seção 503A da lei federal de medicamentos, preparam fórmulas a partir de receitas individuais. As outsourcing facilities, da seção 503B, criada pelo Drug Quality and Security Act de 2013, são registradas na agência, podem produzir em maior escala e seguem as boas práticas de fabricação da indústria. Os padrões técnicos vêm da USP (United States Pharmacopeia), cujo capítulo 795, que cobre preparações de uso oral e tópico, entre outras, ganhou versão revisada oficializada em novembro de 2023. Na Europa, o modelo é descentralizado. Não há uma lei única para fórmulas magistrais, mas a referência comum é a Resolução CM/Res(2016)1 adotada pelo Comitê de Ministros do Conselho da Europa em 2016. Ela recomenda que cada preparação siga um sistema de garantia da qualidade definido por avaliação de risco para evitar diferenças de qualidade entre o medicamento feito em farmácia e o produzido pela indústria. No entanto, cada país transforma essas recomendações em norma própria, como a Espanha fez com o Real Decreto 175/2001. Fica claro que os desenhos regulatórios variam, mas os fundamentos não mudam: responsabilidade do farmacêutico, origem documentada dos insumos e controle de qualidade e rastreabilidade. \"A norma brasileira pede os mesmos fundamentos que aparecem nas referências americana e europeia. Para quem cumpre essas exigências à risca, a diferença está apenas nos detalhes de cada país\", diz Gusmão. Na Divina Fórmula, a gestão da qualidade se baseia na ISO 9001 e se traduz em rotinas verificáveis. Os fornecedores são auditados e as matérias-primas têm origem documentada e passam por ensaios em laboratório próprio: identificação por ultravioleta, quando aplicável, umidade, ponto de fusão, solubilidade e densidade. Os resultados são confrontados com os laudos dos fornecedores (CoA), e fatores de equivalência e correção entram nos cálculos quando necessário. A pesagem é conferida por código de barras e a produção tem registro de imagens e acompanhamento farmacêutico, o que permite revisar cada etapa e investigar eventuais ocorrências. Com mais de 1.200 insumos no portfólio, a farmácia mantém um programa interno de capacitação, a Universidade Divina Fórmula, consulta bases técnicas da Wolters Kluwer e da USP e é membro da LASEMI (Sociedad Española del Medicamento Individualizado), sociedade científica espanhola dedicada ao medicamento individualizado. Para prescritores e pacientes, o efeito prático dessas exigências é a possibilidade de perguntar e conferir: de onde vem o insumo, por quais análises passou e como a preparação foi registrada. No entanto, a indicação de qualquer tratamento manipulado continua cabendo a um médico ou a outro profissional de saúde habilitado.",
-      "url": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/farmacias-de-manipulacao-faturam-r-132-bi-e-crescem-acima-do-pib-1.ghtml",
-      "published": "2026-12-18T20:48:12+00:00",
-      "source": "https://pox.globo.com/rss/valor",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácia",
-        "farmácias"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "farmácia",
-          "field": "body",
-          "score": 2,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 22.0,
-      "rank": 4,
-      "story": "27ed2bdcd7"
     },
     {
       "title": "Eurofarma vai vender novo remédio para enxaqueca da americana Pfizer",
@@ -6962,31 +7419,6 @@
       "score": 22.0,
       "rank": 26,
       "story": "56752e0154"
-    },
-    {
-      "title": "Escala 5×2 pode reduzir vale-refeição e vale-transporte? Entenda o que muda",
-      "summary": "Benefícios podem ter ajustes conforme os dias trabalhados e as regras coletivas; salário não pode ser reduzido com a nova jornada",
-      "url": "https://veja.abril.com.br/economia/escala-5x2-pode-reduzir-vale-refeicao-e-vale-transporte-entenda-o-que-muda",
-      "published": "2026-12-16T13:02:15+00:00",
-      "source": "https://veja.abril.com.br/feed",
-      "matched_sectors": [
-        "Economia"
-      ],
-      "matched_aliases": [
-        "vale-refeição"
-      ],
-      "matches": [
-        {
-          "sector": "Economia",
-          "alias": "vale-refeição",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 1,
-      "story": "9a0956f060"
     },
     {
       "title": "Crise financeira no agro impulsiona nova ferramenta contra inadimplência rural",
@@ -7212,31 +7644,6 @@
       "score": 20.0,
       "rank": 4,
       "story": "4697938550"
-    },
-    {
-      "title": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
-      "summary": "Anvisa rejeita regras e suspende importação para canetas manipuladas &nbsp;&nbsp; CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/saude/anvisa-rejeita-regras-e-suspende-importacao-para-canetas-manipuladas",
-      "published": "2026-12-16T17:07:01+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "359fe82bca"
     },
     {
       "title": "FarMelhor adquire 60% da Poupaqui e assume controle da rede de farmácias",
@@ -7937,31 +8344,6 @@
       "score": 20.0,
       "rank": 4,
       "story": "0775b44fac"
-    },
-    {
-      "title": "Anvisa suspende importação de insumo para tirzepatida manipulada: o que muda",
-      "summary": "Anvisa suspende importação de insumo para tirzepatida manipulada: o que muda &nbsp;&nbsp; Assine Abril",
-      "url": "https://saude.abril.com.br/medicina/tirzepatida-manipulada-anvisa-suspende-insumo",
-      "published": "2026-12-17T12:44:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "tirzepatida"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "tirzepatida",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "6f3497a472"
     },
     {
       "title": "Descarte de canetas emagrecedoras colocam garis em risco",
@@ -10210,7 +10592,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "a9b2f5aab2"
     },
     {
@@ -10235,7 +10617,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "9cdd4a8b15"
     },
     {
@@ -10460,7 +10842,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 5,
       "story": "9abe1b6c7d"
     },
     {
@@ -10485,7 +10867,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 5,
       "story": "67ef48a7a4"
     },
     {
@@ -10510,7 +10892,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 14,
       "story": "7e27c88493"
     },
     {
@@ -10614,6 +10996,31 @@
       "story": "02b35e87f7"
     },
     {
+      "title": "Anvisa monitora 6 registros de gestação pós 'pílula e caneta emagrecedora'",
+      "summary": "Anvisa monitora 6 registros de gestação pós 'pílula e caneta emagrecedora' &nbsp;&nbsp; UOL",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUU9WOHNVRDZ0UWg2QnBRQldOdVQyMUtVYUZrem9tMDlKRkc4UHVuUW43N3JFdG45aHUtZG9BQ3dPUW41eENYU1ZGaE5MWk0yR1hLX1ZlT0NiZEpRUlNkYmpYbzVMc19BdVhWMl8zQTEwNGZXOUQ0am93bEhhNjFWZkpuMEdyc0k4ZHBGV016NFk4NjUyWkttNm1xR0NQOE5BYTBYVFVXa1FUcGRvNlZTVF9DQkwxT1pNUk9oTmRYU2hQbW54eGpTb0dzTzl4VVRK?oc=5",
+      "published": "2026-12-21T15:43:49+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "caneta emagrecedora"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "caneta emagrecedora",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 6,
+      "story": "51095d0174"
+    },
+    {
       "title": "STF pode julgar ainda nesta semana acordo para adiar em dois meses reforma tributária",
       "summary": "O Supremo Tribunal Federal (STF) pode decidir ainda nesta semana se homologa ou não o acordo apresentado pela União com confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre consumo. A proposta foi apresentada ao relator, ministro Dias Toffoli, no sábado (19). Segundo apurou o Valor, o ministro está analisando a proposta e deve dar uma decisão individual, que será levada a referendo do plenário da Corte, em sessão virtual durante o recesso. A expectativa de interlocutores do Ministério da Fazenda é de que uma decisão seja dada ainda nesta semana. O acordo negociado pela pasta, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do Imposto sobre Bens e Serviços (IBS) com entidades do setor produtivo prevê o adiamento da cobrança dos novos tributos para março de 2027, e não mais em janeiro. A proposta foi apresentada na mesma ação em que os ministros rejeitaram, por 7 votos a 3, o pedido das entidades para adiar em um ano a medida. O adiamento deverá ter um impacto fiscal líquido em torno de R$ 10 bilhões para a União, com estimativas preliminares da equipe econômica apuradas pelo Valor que variam de R$ 8,8 bilhões a R$ 11,3 bilhões. De acordo com as estimativas do acordo, a implementação da reforma nos dois primeiros meses do próximo ano geraria uma arrecadação nominal adicional de R$ 14,4 bilhões a R$ 16,9 bilhões. O cálculo do impacto fiscal líquido considera a manutenção da cobrança do IPI com o adiamento da reforma, levando em conta que parte da arrecadação do tributo é repartida com Estados e municípios. Como o Imposto Seletivo, que substitui em parte o IPI, tem uma base de incidência mais restrita, parte da arrecadação seria absorvida pela CBS, cuja receita não é compartilhada com os demais entes federativos. Por outro lado, o governo prevê uma redução de R$ 10,2 bilhões nas despesas da União no período. Desse total, R$ 5,6 bilhões referem-se ao Fundo de Compensação das Perdas com a Substituição do IPI pelo Imposto Seletivo, uma despesa primária que será reduzida com o adiamento. Os outros R$ 4,6 bilhões correspondem ao Fundo de Compensação de Benefícios Fiscais do ICMS, mas, nesse caso, é despesa financeira e sua redução precisa de autorização. Como mostrou o Valor, o movimento pelo adiamento ganhou força com a participação do futuro ministro da Fazenda, Luiz Carlos Trabuco, na negociação do acordo. Até então, o ministro da Fazenda, Dario Durigan, e o secretário especial da Receita Federal, Robinson Barreirinhas, defendiam publicamente a manutenção do cronograma original da reforma e descartavam qualquer possibilidade de adiamento. Nos bastidores, contudo, alguns técnicos que participavam das discussões defendiam a postergação por receio de que nem todos os atores envolvidos estivessem preparados para a implementação, mas ainda não havia uma decisão política nesse sentido. O setor produtivo, no entanto, procurou o governo em busca de uma solução negociada. Com a preocupação de fortalecer o diálogo com as empresas e evitar ruídos na implementação da reforma, Trabuco e a equipe econômica passaram a avaliar a concessão de um prazo adicional de adaptação, mas sem acolher a tese jurídica defendida pelas entidades no STF. A equipe econômica discordava dessa tese e defendia a decisão de Toffoli, inclusive para evitar validar um entendimento jurídico considerado equivocado. Além disso, a disposição do governo para negociar o adiamento era recente, e a construção de um consenso entre os envolvidos exigia tempo, com o julgamento já em andamento no STF. Segundo um interlocutor, o acordo final foi um gesto de cooperação com o setor produtivo, motivado por questões operacionais, e não pelo reconhecimento de um vício jurídico na implementação da reforma. Em contrapartida, as confederações se comprometeram a colaborar com a implementação da reforma e a não repetir pedidos cautelares para suspender o cronograma. O documento também prevê que, ao longo de 2027, as administrações tributárias priorizem a orientação dos contribuintes e a correção de inconsistências. O adiamento terá caráter excepcional e não alterará as demais etapas do cronograma de transição.",
       "url": "https://valor.globo.com/brasil/noticia/2026/12/21/stf-pode-julgar-ainda-nesta-semana-acordo-para-adiar-em-dois-meses-reforma-tributria.ghtml",
@@ -10639,6 +11046,31 @@
       "story": "a612a51dfe"
     },
     {
+      "title": "CRF-CE alerta para riscos do consumo de canetas emagrecedoras clandestinas",
+      "summary": "CRF-CE alerta para riscos do consumo de canetas emagrecedoras clandestinas &nbsp;&nbsp; CRF-CE",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTJiUXFjQkFaTUE4VUM1SE8tNXdZcnR1LVU0QmZaWXY2NVVMZ0IwQ0VFcGlTOVhtZl9zYWYzdThTWVdSejJISkpET1RBR3N5T0ktMG1sbHdSUDBxczc0c0Z6RDE5ZndaZE0zbTZETElTQ3dCX0xlZ0xoZURPVTZ5Y255OUFNRHFVWHZ5N3Y2UzV2SWRsR0JBeTg3cERwV2NWWmlSRzBnTXJDSUU?oc=5",
+      "published": "2026-12-21T16:45:25+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 6,
+      "story": "3884a652c4"
+    },
+    {
       "title": "Setor de turismo cobra gestão profissionalizada no ministério e na Embratur",
       "summary": "Setor de turismo cobra gestão profissionalizada no ministério e na Embratur &nbsp;&nbsp; VEJA",
       "url": "https://veja.abril.com.br/politica/setor-de-turismo-cobra-gestao-profissionalizada-no-ministerio-e-na-embratur",
@@ -10660,7 +11092,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 6,
       "story": "dd17dbbc2b"
     },
     {
@@ -10710,7 +11142,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 6,
       "story": "76548f8df6"
     },
     {
@@ -10862,6 +11294,31 @@
       "score": 20.0,
       "rank": 7,
       "story": "4a3042cc91"
+    },
+    {
+      "title": "Por que a proibição das bets não se traduz em impulso ao varejo",
+      "summary": "Por que a proibição das bets não se traduz em impulso ao varejo &nbsp;&nbsp; VEJA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb1hfLVEyRUJiN3IwMmM4QkJhSjV1bDZYQXVoeThUZGFpTWpYQVFqcGNqUXllSDFMbWJrc0JCUEc1LVM1TmttSUhySmhGakVnWldYcTFiOWM2SHZIaHgxVFFTWWp2N0pLQTJvUmgtNktvWnlPTURNZnh3bzhmRzBKdDBlcTRfcWhQWDNJT2tmdHVPZ0o5RWZ1WnNpTQ?oc=5",
+      "published": "2026-12-21T19:55:11+00:00",
+      "source": "https://news.google.com/rss/search?q=site:veja.abril.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "bets"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "bets",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 7,
+      "story": "c105e5b101"
     },
     {
       "title": "Anvisa libera novo estudo com Elevidys, medicamento de R$ 20 mi para distrofia muscular de Duchenne",
@@ -11060,7 +11517,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 7,
       "story": "2f38c92533"
     },
     {
@@ -11085,7 +11542,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 7,
       "story": "1143c83335"
     },
     {
@@ -11260,7 +11717,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 8,
       "story": "ea88390ed8"
     },
     {
@@ -11285,7 +11742,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 21,
+      "rank": 20,
       "story": "4e3e9f17d4"
     },
     {
@@ -11464,6 +11921,31 @@
       "story": "883af021fd"
     },
     {
+      "title": "Análise de projeto sobre canetas emagrecedoras fica para 2027 no Senado",
+      "summary": "Análise de projeto sobre canetas emagrecedoras fica para 2027 no Senado &nbsp;&nbsp; Rádio Cidade 99.7 FM",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDl2WmprQzNyZmNPREdSWmhlWHhHTXlJUUxKVW1lQkZ2bzUycWtOcUs5bGRseEpjYUhVRHN0dTFvTXVlWWtWU01rNm9xcVJPUUI1OEhlVHlkc1RJaWdKWE84bnV1d2JzU3NZbkU5VHhUdHpEV3V4QnlFemZ0NDBDNTJFZ1VmRkJzd0JCbWU3Sno0ZjNFYl9KbmN6Mnltdw?oc=5",
+      "published": "2026-12-22T11:03:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "canetas emagrecedoras"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "canetas emagrecedoras",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 9,
+      "story": "40a126521e"
+    },
+    {
       "title": "Negócio 'escondido' no interior do RS fatura R$ 210 milhões vendendo livros em mercados e farmácias",
       "summary": "Negócio 'escondido' no interior do RS fatura R$ 210 milhões vendendo livros em mercados e farmácias &nbsp;&nbsp; Exame",
       "url": "https://exame.com/negocios/negocio-escondido-no-interior-do-rs-fatura-r-210-milhoes-vendendo-livros-em-mercados-e-farmacias",
@@ -11510,7 +11992,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 22,
+      "rank": 21,
       "story": "d3fc6389e5"
     },
     {
@@ -11639,31 +12121,6 @@
       "story": "4c1aebb3e1"
     },
     {
-      "title": "Senado pressiona, Anvisa aceita rever em 28 dias trava contra a tirzepatida manipulada e acordo é chamado de band-aid sobre um câncer",
-      "summary": "Senado pressiona, Anvisa aceita rever em 28 dias trava contra a tirzepatida manipulada e acordo é chamado de band-aid sobre um câncer &nbsp;&nbsp; ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "url": "https://ictq.com.br/assuntos-regulatorios/anvisa-tirzepatida-acordo-senado",
-      "published": "2026-12-22T12:27:22+00:00",
-      "source": "https://news.google.com/rss/search?q=site:ictq.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "tirzepatida"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "tirzepatida",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 6,
-      "story": "ef495716fd"
-    },
-    {
       "title": "Varejo chinês inspira transformação digital das farmácias brasileiras",
       "summary": "Integração de serviços, telemedicina e canais proprietários estão entre as estratégias para ampliar a fidelização O post Varejo chinês inspira transformação digital das farmácias brasileiras apareceu primeiro em Panorama Farmacêutico .",
       "url": "https://panoramafarmaceutico.com.br/varejo-chines-inspira-transformacao-digital-das-farmacias-brasileiras",
@@ -11685,7 +12142,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 9,
       "story": "810118242c"
     },
     {
@@ -11712,31 +12169,6 @@
       "score": 20.0,
       "rank": 2,
       "story": "17f8102484"
-    },
-    {
-      "title": "Senado fecha acordo com a Anvisa e, na mesma noite, senadores acionam a PGR por interferência da indústria na trava da tirzepatida manipulada",
-      "summary": "Senado fecha acordo com a Anvisa e, na mesma noite, senadores acionam a PGR por interferência da indústria na trava da tirzepatida manipulada &nbsp;&nbsp; ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "url": "https://ictq.com.br/assuntos-regulatorios/senadores-pgr-anvisa-tirzepatida",
-      "published": "2026-12-22T13:26:04+00:00",
-      "source": "https://news.google.com/rss/search?q=site:ictq.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "tirzepatida"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "tirzepatida",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 10,
-      "story": "2ecc44fb83"
     },
     {
       "title": "Reforma Tributária Segue Adiada? Veja o Que Vale para as Empresas",
@@ -11885,7 +12317,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 24,
+      "rank": 23,
       "story": "56e82b7ca1"
     },
     {
@@ -11985,7 +12417,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "ee9198ca51"
     },
     {
@@ -12160,7 +12592,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 26,
+      "rank": 25,
       "story": "7a43c6c4a7"
     },
     {
@@ -12185,7 +12617,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 13,
+      "rank": 12,
       "story": "c8b483bc6d"
     },
     {
@@ -12310,7 +12742,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 30,
+      "rank": 29,
       "story": "c7edb820d9"
     },
     {
@@ -12335,7 +12767,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 13,
       "story": "b24f6e5297"
     },
     {
@@ -12435,8 +12867,33 @@
         }
       ],
       "score": 20.0,
-      "rank": 31,
+      "rank": 30,
       "story": "3e98d235d5"
+    },
+    {
+      "title": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados",
+      "summary": "Em sua última entrevista como CEO global da JBS, Gilberto Tomazoni revela os planos de expansão global, a aposta em novos produtos para além da carne e comenta o processo de sucessão que marca o retorno da família Batista ao comando da companhia",
+      "url": "https://exame.com/negocios/a-proxima-jbs-do-acougue-a-farmacia-a-gigante-de-us-862-bilhoes-mira-novos-mercados",
+      "published": "2026-12-23T10:27:18+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "farmácia"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "farmácia",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 14,
+      "story": "1026b66e93"
     },
     {
       "title": "Nova corrida por espaço nos escritórios e galpões de alto padrão ganha tração",
@@ -12489,6 +12946,31 @@
       "story": "ead0773727"
     },
     {
+      "title": "Mulher é flagrada com 1.160 ampolas de tirzepatida e anabolizantes em Foz",
+      "summary": "Mulher é flagrada com 1.160 ampolas de tirzepatida e anabolizantes em Foz &nbsp;&nbsp; GDia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0kzcXNkckxiTF9UMGFBcHJ4VDl6Q3daT2luWVgtQmw4QmxCVkcwMU96MlI2M3JlSDJ6V19ReWJSOG90UWRPVmJzeklyeHk3cE45QXV2REkwbjY3SDAwTzlZWmY3V28yVExZVGFJOFFfdU5HZjFybzBpS1NVOUpIOE9CXzh0TDlnNjQwVGNycHpZZDNGRW5ZazBER0RKWWV3OFg2R3FVR3hHQQ?oc=5",
+      "published": "2026-12-23T11:46:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "tirzepatida"
+      ],
+      "matches": [
+        {
+          "sector": "Farmácias",
+          "alias": "tirzepatida",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 14,
+      "story": "39bed80c12"
+    },
+    {
       "title": "Academias lotam em janeiro; laboratório recomenda avaliação",
       "summary": "Janeiro é o mês em que mais gente procura academia no Brasil. Segundo dados do Google Trends citados pela Band, o interesse por academias no primeiro mês do ano é cerca de 30% maior do que nos demais meses. Para quem está saindo do sedentarismo ou voltando a treinar depois de um tempo parado, o Analysis Laboratório - Laboratório de Exames em Porto Alegre orienta um passo antes do primeiro treino: saber como está a saúde. A recomendação parte de um cenário conhecido. Pelos dados de 2024 do Vigitel, levantamento do Ministério da Saúde nas capitais, 42,3% dos adultos faziam ao menos 150 minutos semanais de atividade física moderada no tempo livre, ou seja, a maioria ainda está abaixo desse patamar. No mesmo levantamento, 62,6% dos adultos estavam com excesso de peso, 29,7% relataram diagnóstico de hipertensão e 12,9%, de diabetes. A Atualização da Diretriz em Cardiologia do Esporte e do Exercício, publicada em 2019 pela Sociedade Brasileira de Cardiologia (SBC) e pela Sociedade Brasileira de Medicina do Exercício e do Esporte (SBMEE), recomenda uma avaliação pré-participação antes do início da atividade física. Ela começa pela consulta, com histórico de saúde e exame físico, e lista como rotina voltada à saúde exames de sangue e urina como hemograma, glicemia de jejum, perfil lipídico, função dos rins e enzimas do fígado. A ideia é identificar condições que pedem tratamento ou cuidado antes de aumentar o esforço. Alterações como colesterol alto, glicose elevada e anemia muitas vezes não causam sintomas e só aparecem no exame. \"Muita gente começa o ano com a matrícula feita e os exames atrasados. O check-up não substitui a consulta, mas entrega ao médico e ao profissional de educação física um retrato de como o corpo está antes de aumentar a carga. Colesterol e glicose, por exemplo, não costumam dar sinal na academia, mas aparecem no exame de sangue\", afirma Diego de Lima Duarte, CRBM5: 11135 do Analysis - Laboratório em Porto Alegre. Para quem vai treinar com mais intensidade, o laboratório reúne 29 exames em uma única coleta no Analysis - Check-up para Atletas. O pacote inclui hemograma, glicose, colesterol e frações, triglicerídeos, função dos rins e do fígado, sódio, potássio e magnésio, hormônios, ferro, ferritina, vitaminas B12 e D e CPK, enzima usada para acompanhar o desgaste muscular. A coleta pede jejum de 12 horas. Quem não pratica esporte de forma intensa, mas quer começar o ano com os exames em dia, pode optar pelo Analysis - Check-up Mulher ou pelo Analysis - Check-up Homem, com 22 exames cada. A versão masculina inclui o PSA, exame ligado à saúde da próstata. Os exames podem ser feitos em qualquer unidade Analysis Laboratório em Porto Alegre e na Região Metropolitana ou pela Analysis - Coleta Domiciliar, em que a equipe de enfermagem vai até a casa ou a empresa do paciente. Os resultados ficam disponíveis online. A orientação vale também para quem já treina e quer comparar os marcadores de um ciclo de treinos para outro. Os resultados devem ser avaliados por um médico, que pode pedir exames complementares, como o eletrocardiograma, de acordo com o histórico de cada pessoa. Mais informações: Analysis Laboratório | (51) 3365-8449 | WhatsApp (51) 98257-4586 | Unidades em Porto Alegre e Região Metropolitana",
       "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/academias-lotam-em-janeiro-laboratorio-recomenda-avaliacao-1.ghtml",
@@ -12510,18 +12992,17 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 14,
       "story": "6afa7e9f54"
     },
     {
-      "title": "AWS e STMicroelectronics ampliam acordo bilionário de fornecimento para data centers de IA",
-      "summary": "A Amazon Web Services (AWS) e a STMicroelectronics concordaram em ampliar sua colaboração para o fornecimento de tecnologias essenciais de semicondutores para data centers, à medida que ambas as companhias buscam aproveitar a demanda por infraestrutura de inteligência artificial (IA). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/16/aws-e-stmicroelectronics-ampliam-acordo-bilionrio-de-fornecimento-para-data-centers-de-ia.ghtml",
-      "published": "2026-12-16T12:57:37+00:00",
-      "source": "https://pox.globo.com/rss/valor/empresas",
+      "title": "Centros de entrega improvisados da Amazon provocam ‘caos’ nas calçadas de Nova York",
+      "summary": "É uma cena comum em Nova York, tanto em grandes avenidas, como a Park Avenue, quanto em ruas estreitas do Brooklyn e do Queens. Um caminhão-baú estaciona, ocupando um disputado espaço junto ao meio-fio ou parando em fila dupla. A porta traseira se abre e entregadores da Amazon.com Inc. se reúnem com carrinhos de mão para descarregar centenas de encomendas antes de se dispersarem em todas as direções para fazer as entregas. Caminhões congestionando as ruas de Nova York não são exatamente uma novidade. Mas, como costuma acontecer com a Amazon, a gigante do comércio eletrônico leva a situação ao extremo. “O problema é que eles não ficam lá por cinco ou dez minutos, como qualquer outro caminhão de entregas”, disse o vereador Phil Wong, cujo distrito no Queens abriga vários armazéns e estações de entrega da Amazon. “Eles ficam lá o dia inteiro.” Acomodar o comércio eletrônico não tem sido fácil para a cidade mais populosa dos Estados Unidos, onde 8,5 milhões de habitantes recebem cerca de 2,5 milhões de encomendas por dia. Os chamados “pontos de ancoragem” — nos quais um caminhão-baú abastece vários entregadores que utilizam carrinhos de mão ou bicicletas de carga — podem ajudar a reduzir o trânsito nas ruas, já que um único veículo pode substituir várias vans que, de outra forma, teriam de circular pelo mesmo bairro. Mas essa estratégia também transfere o congestionamento para as calçadas e, por vezes, bloqueia ruas quando os motoristas não encontram vagas para estacionar. Até mesmo clientes fiéis da Amazon consideram a situação um tanto excessiva. Pedestres reclamam da dificuldade de circular por calçadas lotadas, ciclistas compartilham relatos de quase colisões em ciclovias bloqueadas e proprietários de pequenos negócios temem que os caminhões da Amazon estejam impedindo consumidores de visitar suas lojas. Em uma tentativa, em grande parte infrutífera, de combater o problema, moradores enviam e-mails a vereadores, desabafam nas redes sociais e, às vezes, confrontam motoristas da Amazon. “Em cidades densamente povoadas como Nova York, implementamos métodos de entrega que reduzem o congestionamento, ao mesmo tempo que continuamos oferecendo aos clientes as entregas rápidas e acessíveis com as quais eles contam”, afirmou Steve Kelly, porta-voz da Amazon, em comunicado enviado por e-mail. Ele acrescentou que o uso de bicicletas elétricas de carga e de entregas a pé pela companhia retirou vans das ruas e criou oportunidades para pequenos negócios. Como evidência de que a Amazon tem trabalhado em conjunto com a cidade, Kelly citou um acordo negociado com o vereador Wong para encerrar o uso dos pontos de ancoragem em seu distrito. Ainda assim, o problema se arrasta há anos sem uma solução abrangente. O Departamento de Transportes da cidade tem um programa-piloto para abrir “microcentros” de entrega — espaços dedicados à transferência segura de encomendas pelos motoristas. Até agora, porém, existem apenas quatro, todos em Manhattan, e a cidade busca locais em outras regiões. Embora o prefeito Zohran Mamdani tenha criado, em abril, um novo escritório de gestão do espaço junto ao meio-fio, que deverá ajudar a coordenar as entregas, nenhum plano imediato foi apresentado. Na semana passada, a Câmara Municipal aprovou uma legislação histórica de proteção às entregas, a Delivery Protection Act, que impõe novas restrições à Amazon e a outras empresas de logística, mas não trata especificamente das estações de entrega nas calçadas. A Amazon, que se opôs à legislação, já havia alugado espaços em Manhattan onde seus caminhões podem descarregar encomendas, mas suspendeu os planos de alugar novos locais após a aprovação da lei. Assim, na maioria dos bairros, pelo menos por enquanto, os entregadores montam seus próprios centros de distribuição improvisados onde quer que consigam estacionar um caminhão. Quem está por perto simplesmente precisa lidar com a situação. “A Amazon fica estacionada em fila dupla por horas, causando caos”, disse Melitón Zapata, proprietário da Panadería Y Pizzería Coatzingo, em Jackson Heights, no Queens. Segundo ele, os caminhões frequentemente bloqueiam seu estabelecimento e dificultam o acesso dos clientes. Donavan Diaz testemunhou o mesmo problema em frente à loja de chapéus onde trabalha, na East Houston Street, no sul de Manhattan. “É muito difícil circular com eles ali”, afirmou. “Simplesmente não acho que empresas privadas deveriam ter o direito de bloquear calçadas públicas.” Conflitos desse tipo são comuns em cidades grandes e pequenas dos Estados Unidos, onde moradores e comerciantes frequentemente assumem uma postura territorial em relação às calçadas em frente às suas lojas e às vagas de estacionamento diante de suas casas, disse Chrissy Mancini Nichols, diretora nacional de gestão do espaço junto ao meio-fio da Walker Consultants, consultoria sediada em San Francisco. Um fator que agrava o caos em Nova York é que a maioria dos 3 milhões de vagas de estacionamento da cidade é gratuita e não exige autorização, afirmou. Para as empresas contratadas para realizar entregas da Amazon, eventuais multas de estacionamento acabam se tornando apenas um custo operacional. “Acho que a Amazon é a principal responsável neste momento”, disse ela. “É uma situação bastante peculiar, porque eles decidiram usar seus veículos como centros de distribuição.” O vereador Wong afirmou ter recebido centenas de reclamações de moradores desde o verão americano sobre as operações de entrega da Amazon, que ocupam ruas e calçadas de seu distrito por horas a fio. Às vezes, um caminhão-baú vazio permanece estacionado apenas para reservar espaço para outro veículo que chegará mais tarde, com uma nova carga, disse ele. “Eles congestionam as ruas residenciais, o que era um grande problema para mim, porque são muitos caminhões”, afirmou Wong. O vereador Christopher Marte, do sul de Manhattan, disse ter recebido reclamações semelhantes. Marte, cujo distrito inclui ruas estreitas do centro financeiro da cidade, afirmou que vários moradores reclamaram de um caminhão que montou um centro de entregas em um ponto de ônibus, dificultando o acesso de pessoas com mobilidade reduzida. Segundo ele, a Amazon deveria alugar mais espaços de armazenagem para acomodar suas operações de entrega. “A Amazon está lucrando com nossos espaços públicos, usando as ruas como áreas de carga e armazenagem”, afirmou. “Não permitimos que nenhuma empresa faça isso.” O proprietário de uma pequena empresa que transporta encomendas da Amazon pelo Brooklyn afirmou que a companhia e as empresas de entrega têm tentado alugar espaços em estacionamentos e outras propriedades privadas para aliviar o congestionamento nas ruas e calçadas. Os centros de entrega da cidade estão concentrados em Manhattan, e são necessárias áreas destinadas a essa atividade no Queens e no Brooklyn, onde vive a maior parte da população, disse o empresário, que falou sob condição de anonimato por não estar autorizado a divulgar os planos da Amazon. Enquanto isso, nova-iorquinos como Andrew Mastice, trabalhador sindicalizado da Local 731 que atua em obras viárias, negociam com os entregadores para garantir que todos consigam realizar seu trabalho. “Todo mundo está disputando uma vaga para estacionar. É Nova York”, disse Mastice, que faz compras regularmente na Amazon. “Eu dou um desconto para eles.”",
+      "url": "https://valor.globo.com/inovacao/noticia/2026/12/23/centros-de-entrega-improvisados-da-amazon-provocam-caos-nas-calcadas-de-nova-york.ghtml",
+      "published": "2026-12-23T12:52:43+00:00",
+      "source": "https://pox.globo.com/rss/valor",
       "matched_sectors": [
-        "E-commerce",
-        "Global Consumer"
+        "E-commerce"
       ],
       "matched_aliases": [
         "amazon"
@@ -12530,21 +13011,39 @@
         {
           "sector": "E-commerce",
           "alias": "amazon",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Global Consumer",
-          "alias": "amazon",
-          "field": "lead",
-          "score": 8,
+          "field": "title",
+          "score": 20,
           "topic": null
         }
       ],
-      "score": 16.0,
-      "rank": 1,
-      "story": "cd6efb0a76"
+      "score": 20.0,
+      "rank": 32,
+      "story": "b456b42417"
+    },
+    {
+      "title": "Agência de Comunicação - Rede UFit abre nove academias em 2026 e chega a Minas Gerais",
+      "summary": "Agência de Comunicação - Rede UFit abre nove academias em 2026 e chega a Minas Gerais &nbsp;&nbsp; Estadão Blue Studio",
+      "url": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/knewin-dino/rede-ufit-abre-nove-academias-em-2026-e-chega-a-minas-gerais",
+      "published": "2026-12-23T13:40:41+00:00",
+      "source": "https://news.google.com/rss/search?q=saude+site:estadao.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Academias"
+      ],
+      "matched_aliases": [
+        "academias"
+      ],
+      "matches": [
+        {
+          "sector": "Academias",
+          "alias": "academias",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 15,
+      "story": "9ffdfe0f69"
     },
     {
       "title": "Impostos sobre os combustíveis mudam em janeiro",
@@ -12578,39 +13077,6 @@
       "score": 16.0,
       "rank": 1,
       "story": "f756579579"
-    },
-    {
-      "title": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas",
-      "summary": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um homem de 41 anos, residente de Mogi Guaçu. Ele tinha doença autoimune preexistente. Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras 'Nunca senti tanta dor na vida': empresário relata em rede social como está sendo o isolamento após contrair Mpox Com isso, o número de óbitos pela doença esse ano no Brasil chega a cinco óbitos – dois em São Paulo e três no Rio de Janeiro. Já o número de casos confirmados no país totalizava 2.932 até a última terça-feira. É quase o triplo dos 1.081 casos notificados no ano passado, embora abaixo das 10.633 infecções e 14 mortes registradas em 2022. Abaixo, em 8 pontos, entenda mais sobre a doença, sua transmissão e quais as formas de se proteger da mpox, incluindo para quem é indicada a vacinação. 1 - O que é a mpox? A mpox é uma doença infecciosa antigamente chamada de “varíola dos macacos” causada pelo vírus também denominado mpox, que antes era nomeado “monkeypox”. A mudança do nome foi feita para adotar uma linguagem acessível em diferentes idiomas e evitar a menção aos macacos, já que os animais não são hospedeiros comuns do patógeno, apenas foram a espécie em que o vírus foi isolado pela primeira vez em laboratório. A mpox é considerada uma doença zoonótica por originalmente circular entre animais em determinadas regiões do continente africano, especialmente entre roedores, mas ter se adaptado nos últimos anos e passado a se disseminar de forma sustentada entre humanos. Em 2022, o vírus se disseminou pela primeira vez de forma global e levou a Organização Mundial da Saúde (OMS) a decretar emergência de saúde pública de importância internacional. Desde então, a mpox circula entre os países. Segundo um informe da OMS, de janeiro de 2025 até setembro de 2026 foram 65.784 casos e 264 mortes pelo vírus registrados mundialmente. Geralmente, a doença tem um curso considerado benigno, ou seja, o quadro se resolve dentro de algumas semanas. No entanto, em alguns casos, especialmente de indivíduos com condições que afetam o sistema imunológico, como aqueles que vivem com HIV e imunossupressão, transplantados ou que realizam um tratamento oncológico, a mpox pode levar a quadros graves, como internação e óbito. 2 - Quem pode se vacinar contra a mpox? A OMS e o Ministério da Saúde recomendam a vacinação de adultos de grupos prioritários por serem considerados de maior exposição ao vírus ou risco aumentado de desenvolver doença grave. O imunizante é aplicado em duas doses, com um intervalo de 28 dias entre elas. Estudos conduzidos em meio ao uso após o surto de 2022 indicam uma efetividade de cerca de 80% em reduzir o risco de infecção. Seguindo as orientações do Grupo Consultivo Estratégico de Especialistas em Imunização (SAGE) da OMS, o Brasil recomenda a vacinação prioritária de: Pessoas vivendo com HIV/aids com contagem de CD4 (um tipo de células de defesa) inferior a 100 células/mm³, que têm maior risco de evoluir para um quadro grave de mpox. Caso haja mais doses, o Ministério da Saúde orienta ampliar para: Pessoas vivendo com HIV com CD4 inferior a 200 células/mm³; Usuários de profilaxia pré-exposição ao HIV (PrEP), estratégia de uso de comprimidos por pessoas que não vivem com HIV para evitar a infecção pelo vírus; Profissionais de laboratório que manipulam amostras de mpox e Pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados. O ministério é o responsável por adquirir e enviar as doses aos estados e municípios. As secretarias municipais de Saúde, porém, são as que organizam a aplicação das vacinas nos postos de saúde. Segundo a pasta da Saúde, “pessoas que integram os grupos recomendados devem acompanhar as orientações dos serviços de saúde de referência onde já recebem atendimento para verificar a elegibilidade, fazer o cadastro e agendar a vacinação”. Já quem teve contato de risco com indivíduos infectados com mpox deve procurar um serviço de saúde o mais breve possível para avaliação da indicação de vacinação pós-exposição. 3 - Por que não há mais doses da vacina de mpox disponíveis? Apenas uma fabricante no mundo, a Bavarian Nordic, da Dinamarca, produz a vacina pré-qualificada pela OMS, o que restringe a oferta global. O Ministério da Saúde recebeu, na última quinta-feira, 25 mil doses que, segundo a pasta, representam “todo o quantitativo disponível no mercado mundial para o Brasil”. Para conseguir vacinar mais pessoas, a pasta realiza ainda, seguindo as diretrizes da OMS, a aplicação intradérmica da vacina, feita na camada superficial da pele, em vez da via intramuscular, no músculo. Essa mudança permite o uso de 0,1 ml do imunizante no lugar da dose padrão de 0,5 ml, ou seja, cada unidade passa a permitir cinco aplicações. Dessa forma, as 25 mil doses podem atender mais de 60 mil pessoas, considerando o esquema vacinal de duas doses. De acordo com a OMS, estudos mostraram que a estratégia induz o mesmo número de anticorpos e gera uma proteção semelhante à dose tradicional. No entanto, como não há trabalhos suficientes feitos com pessoas que vivem com HIV, esse público ainda segue a recomendação de utilizar a dose padrão, de 0,5 ml. 4 - Vai haver vacinação em massa contra a mpox? Por enquanto, a OMS não recomenda a vacinação em massa contra a mpox, como foi feita com a Covid-19, por exemplo. Os motivos envolvem a oferta limitada de doses, que tampouco consegue alcançar os grupos prioritários nos países que realizam a imunização contra o vírus, e o risco menor para a população geral. Embora em alta, a incidência e gravidade da mpox são distintas de vírus que alcançam uma disseminação mais ampla na população. A Covid-19, por exemplo, que se transmite pelo ar, chegou a provocar quase 300 mil casos e mais quatro mil óbitos em apenas um dia no Brasil, em 2021, enquanto a mpox circula de forma mais concentrada em determinados grupos e, ao longo de todo o pior ano do surto, em 2022, provocou cerca de 10 mil casos e 14 óbitos no país. Nesse contexto, as autoridades adotam estratégias, com base em evidências epidemiológicas, focadas na vacinação desses grupos com maior circulação do vírus e risco de adoecimento para, mesmo com poucas doses, conseguir proteger ao máximo aqueles que desenvolvem formas graves e conter a disseminação do patógeno, sem necessidade de uma ampla e custosa campanha da imunização em massa. — No cenário epidemiológico brasileiro atual, o risco de adquirir mpox para uma pessoa que não apresenta exposições relevantes ao vírus é considerado baixo, embora não seja inexistente. Qualquer pessoa pode adquirir a infecção, independentemente de idade, sexo, orientação sexual ou condição imunológica, desde que tenha uma exposição capaz de permitir a transmissão. Mas os números, embora justifiquem o reforço da vigilância epidemiológica, não indicam, por si só, uma disseminação generalizada da doença na população brasileira — diz Alexandre Naime Barbosa, chefe do Departamento de Infectologia da Universidade Estadual de São Paulo (Unesp). 5 - A mpox é transmitida pelo sexo? As autoridades de saúde consideram que o vírus da mpox pode ser transmitido pelo contato direto com lesões ou erupções na pele de pessoa infectada; secreções corporais (pus, sangue das lesões, saliva); objetos contaminados (roupas, toalhas, lençóis, utensílios) ou contato próximo e prolongado com secreções respiratórias. Embora não seja a única fonte de disseminação, a vigilância das infecções notificadas desde 2022 aponta um predomínio de casos cuja transmissão foi ligada a relações sexuais. Uma revisão de dados publicados entre setembro de 2022 e setembro de 2024 em 222 estudos, abrangendo 45.553 pacientes com mpox, apontou que 95,3% daqueles com dados disponíveis relataram contato sexual como fonte de transmissão. O trabalho foi divulgado em dezembro do ano passado na revista científica Journal of Infection and Public Health. — A principal forma é o contato físico próximo e direto com uma pessoa infectada, especialmente com as lesões de pele e de mucosas, que podem apresentar uma elevada concentração de partículas virais. Desde o início do surto mundial, em 2022, uma parcela expressiva das infecções tem ocorrido durante relações sexuais, em razão da intensidade e da duração do contato físico, independentemente da orientação sexual das pessoas envolvidas. A dinâmica de transmissão da mpox é muito diferente daquela observada na Covid-19 ou no sarampo, doenças nas quais a transmissão pelo ar desempenha um papel epidemiológico muito mais relevante — afirma Naime Barbosa. Na revisão, 89,1% eram homens que fazem sexo com homens (classificação técnica usada na epidemiologia), público que representa a maioria dos usuários de PrEP, por isso a recomendação de imunização do grupo. — A PrEP é frequentemente utilizada por pessoas inseridas em redes de contatos sexuais nas quais também existe maior circulação do vírus da mpox. Mas a estratégia de vacinação deve reconhecer as diferentes vulnerabilidades sem estigmatizar comportamentos, orientações sexuais ou condições de saúde — complementa o infectologista. A OMS reconhece que “pessoas com múltiplos parceiros sexuais apresentam maior risco de contrair mpox”, mas reforça que “são necessárias mais pesquisas sobre como a mpox se dissemina durante surtos em diferentes ambientes e sob diferentes condições”. Além disso, embora o assunto seja um tópico de debate entre cientistas, não há consenso sobre classificar a mpox como uma infecção sexualmente transmissível (IST). As autoridades também frisam que o uso de preservativo não impede a contaminação, já que a infecção ocorre pelo contato com as lesões pelo corpo. 6 - Como se proteger da mpox? Não há, no momento, recomendação das autoridades de saúde de evitar aglomerações. Na avaliação de Naime Barbosa, \"não há justificativa epidemiológica, no cenário atual brasileiro, para que a população deixe de utilizar transportes públicos ou de frequentar eventos sociais\": — O risco de adquirir mpox simplesmente por utilizar transporte público, frequentar um shopping center, assistir a um espetáculo ou permanecer em um ambiente com muitas pessoas é considerado baixíssimo a nulo. A aglomeração, por si só, não é o principal fator de risco. O que determina uma maior probabilidade de transmissão é a natureza do contato físico estabelecido entre as pessoas naquele ambiente. A preocupação deve estar concentrada nas situações de exposição efetivamente relevantes, especialmente no contato íntimo com pessoas que apresentem lesões de pele ou outros sintomas sugestivos da doença. Além da vacinação nos grupos elegíveis, a OMS afirma que a principal forma de prevenção é evitar contato direto com pessoas com suspeita ou confirmação da doença. Por isso, recomenda: Se alguém que você conhece receber o diagnóstico de mpox ou apresentar suspeita da doença, evite contato próximo com essa pessoa, incluindo contato sexual; Conheça os sintomas e monitore-se regularmente; Se apresentar sintomas, procure orientação médica e mantenha-se em isolamento enquanto aguarda a realização do teste; Limpe e desinfete ambientes que possam ter sido contaminados pelo vírus por uma pessoa infectada e em período de transmissão; Mantenha-se informado sobre a situação da mpox na sua região; Tenha conversas abertas e sem julgamentos com pessoas com quem você mantém contato próximo (especialmente contato sexual) sobre eventuais sintomas que você ou elas possam apresentar. 7 - Quais os sintomas da mpox? O período de incubação, que é o tempo entre a exposição ao vírus e o início dos sintomas, costuma variar de 3 a 16 dias, podendo chegar a 21 dias. Os sinais mais comuns são: Erupções cutâneas ou lesões de pele; Adenomegalia - Linfonodos inchados na região do pescoço (ínguas); Febre; Dor de cabeça; Dores no corpo; Calafrio; Fraqueza; As lesões podem ser planas ou elevadas, com líquido claro ou amarelado, evoluindo para crostas que secam e caem. Podem surgir no rosto, mãos, pés, boca, genitais, ânus e outras partes do corpo. — A orientação que dou aos pacientes é manter suas atividades habituais, sem restrições desnecessárias, mas procurar atendimento médico diante do aparecimento de lesões cutâneas inexplicadas, especialmente vesículas, pústulas ou ulcerações, inclusive nas regiões genital, anal e oral. Pessoas que tiveram contato próximo com um caso suspeito ou confirmado também devem procurar um serviço de saúde para avaliação da possibilidade de vacinação pós-exposição — diz o infectologista da Unesp. 8 - O que fazer em caso de sintomas de mpox? O Ministério da Saúde orienta procurar uma unidade de saúde se: Apresentar lesões na pele associadas a febre ou ínguas; Teve contato próximo com caso suspeito ou confirmado; Pertence a um grupo com maior risco de complicações: pessoas vivendo com HIV/aids, gestantes, transplantados, pacientes oncológicos, crianças e idosos. \"Pessoas com sintomas compatíveis com mpox, como lesões ou erupções na pele, devem procurar um serviço de saúde para avaliação. Durante o atendimento, os profissionais investigam possíveis exposições, orientam sobre os cuidados necessários e, quando indicado, realizam a coleta de amostras para diagnóstico laboratorial. Quem teve contato próximo com pessoas com suspeita ou confirmação da doença também deve procurar um serviço de saúde para avaliação do risco de exposição e receber orientações sobre o monitoramento de sinais e sintomas, como lesões na pele, febre e aumento dos linfonodos\", diz. O diagnóstico é realizado por meio de exame feito com amostras coletadas, preferencialmente, a partir da secreção das lesões. A maioria dos casos evolui para melhora entre 2 e 4 semanas. Não há tratamento específico aprovado para mpox. Por isso, o manejo consiste no alívio dos sintomas, na prevenção e tratamento de complicações e em cuidados clínicos de suporte, caso o quadro evolua para um estágio mais grave, enquanto o próprio sistema imunológico combate o vírus.",
-      "url": "https://oglobo.globo.com/saude/noticia/2026/12/17/mpox-com-a-2a-morte-confirmada-em-sp-tire-todas-as-duvidas-sobre-a-infeccao-vacina-transmissao-e-sintomas.ghtml",
-      "published": "2026-12-17T07:30:00+00:00",
-      "source": "https://pox.globo.com/rss/oglobo/saude",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas",
-        "canetas emagrecedoras"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "canetas",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 16.0,
-      "rank": 1,
-      "story": "49bad44459"
     },
     {
       "title": "Big Iron anuncia terceira unidade em BH com setor em alta",
@@ -12943,56 +13409,6 @@
       "score": 10.0,
       "rank": 3,
       "story": "24e1b5d269"
-    },
-    {
-      "title": "Juros dos Treasuries sobem com melhora no apetite por risco e à espera de dados de atividade",
-      "summary": "Os juros dos Treasuries ganharam tração e passaram a operar com um leve viés de alta na manhã desta quarta-feira, à espera da divulgação de uma série de dados de atividade econômica nos Estados Unidos, com destaque para o número de vendas no varejo. A melhora no apetite por risco também exerce alguma pressão nas taxas, visto que os índices futuros das bolsas americanas tentam recuperar parte das perdas da véspera, sobretudo no setor de tecnologia. O rendimento da T-note de 2 anos subia a 4,706%, de 4,679% do ajuste anterior, próximo às 9h55 (horário de Brasília). A taxa da T-note de 10 anos avançava a 4,868%, de 4,840% do fechamento anterior. Uma leitura em linha com o esperado para o grupo de controle no relatório de vendas no varejo reforçaria a narrativa de que os gastos continuam sendo um importante motor do crescimento real nos EUA, mesmo diante de uma possível desaceleração no ritmo dos investimentos em capital (capex) voltados para a inteligência artificial, diz Ian Lyngen, da BMO Capital. “Por ora, a questão mais relevante é se a instabilidade observada no mercado acionário durante novembro afetou a disposição dos consumidores para gastar”, observa o estrategista de juros. Também são aguardadas as leituras preliminares dos PMIs de dezembro da S&amp;P Global.",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/16/juros-dos-treasuries-sobem-com-melhora-no-apetite-por-risco-e-espera-de-dados-de-atividade.ghtml",
-      "published": "2026-12-16T13:00:55+00:00",
-      "source": "https://pox.globo.com/rss/valor/financas",
-      "matched_sectors": [
-        "Economia"
-      ],
-      "matched_aliases": [
-        "vendas no varejo"
-      ],
-      "matches": [
-        {
-          "sector": "Economia",
-          "alias": "vendas no varejo",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 1,
-      "story": "488aa00384"
-    },
-    {
-      "title": "Lucro Presumido na reforma: os critérios para escolher a consultoria tributária",
-      "summary": "O Lucro Presumido começa 2027 mais caro para quem fatura acima de R$ 5 milhões por ano. A Lei Complementar 239/2026, sancionada em 24 de novembro, dobrou de 10% para 20% o acréscimo nos percentuais de presunção do IRPJ e da CSLL sobre a parcela da receita bruta anual que passa desse limite. Nos serviços em geral, a presunção sobre o excedente vai de 35,2% em 2026 para 38,4%, com efeito a partir de janeiro no IRPJ e de março na CSLL. Ao mesmo tempo, pelo calendário da Lei Complementar 214/2025, a CBS substitui o PIS e a Cofins a partir de 2027, com apuração não cumulativa, baseada em créditos. A escolha do regime, formalizada no primeiro pagamento do ano e irretratável para todo o ano-calendário, ganhou novas variáveis. E a escolha do parceiro que ajuda a fazer essa conta passou a pesar no resultado. Carlos Gago, CEO da Trinity Consultoria Tributária, que atende empresas do Lucro Presumido e do Lucro Real e trabalha lado a lado com o contador, resume o ponto de partida: \"O empresário do Presumido escolheu o regime porque era simples, e simples continuará sendo. O problema é que ele escolheu também uma estrutura de tributação sobre consumo que vai deixar de existir. A reforma não pergunta se ele está no Presumido. Ela pergunta quanto crédito a operação dele gera. E empresa de serviços, em geral, gera pouco\". 1. Diagnóstico antes da proposta Uma consultoria séria começa pelo levantamento da situação atual: quanto a empresa recolhe hoje de PIS e Cofins cumulativos e de IRPJ e CSLL presumidos, qual é a margem efetiva da operação e como estão os registros contábeis. Sem esse diagnóstico, qualquer proposta é estimativa. O que perguntar: que dados a consultoria precisa, de que período e quem vai fornecê-los? 2. Mapa de créditos para a transição Com a CBS, o imposto passa a depender do crédito que a operação gera. O segundo critério é a capacidade de mapear quais compras de bens e serviços da empresa geram crédito e quanto desse valor será aproveitável na CBS e no IBS. Para empresas de serviços, em que a folha de pagamento costuma ser o principal custo e não gera crédito, essa conta define boa parte do resultado. O que perguntar: a consultoria vai simular os cenários de 2027 com os números reais da empresa, no Lucro Presumido e no Lucro Real? 3. Responsabilidade pela apuração A consultoria não substitui o contador. O contador segue como parceiro estratégico da empresa e é quem detém a escrituração e a apuração. O papel da consultoria é trabalhar com ele no diagnóstico, no planejamento e nas simulações. Essa divisão precisa estar escrita no contrato, com a definição de quem responde por cada entrega. \"O contador é quem conhece a operação. O nosso papel é transformar o que ele já tem em um calendário de caixa da transição, com cenários, para que a empresa decida em 2026 o que vai sentir em 2027\", afirma Gago. O que perguntar: quem fica responsável pela apuração, quem valida as simulações e como o contador participa de cada etapa? 4. Método e risco explicados por escrito Planejamento tributário envolve teses que podem ser questionadas, prazos e cenários em que o resultado não se confirma. O quarto critério é a transparência: a consultoria precisa explicar como chega a cada conclusão, em que base legal se apoia e quais riscos existem. \"Desconfie de quem promete resultado garantido em um planejamento tributário. Isso não existe de forma honesta. O que existe é tese bem construída, risco bem explicado e método transparente. Quem não fala de risco é porque não está olhando pra ele, ou não quer que você olhe\", diz Gago. Perguntas para fazer antes de contratar Qual é a primeira etapa do trabalho e o que ela entrega? Que dados serão usados? A simulação compara os dois regimes com os números da empresa? Como o contador participa? Quais riscos estão envolvidos em cada recomendação? As respostas, por escrito, mostram se há processo ou apenas promessa. O próximo passo Na Trinity, a primeira fase do trabalho é um diagnóstico sem custo, feito junto com o contador da empresa e apoiado na ContadorIA, ferramenta de raio-X tributário desenvolvida pela consultoria. A ferramenta organiza as informações e aponta o que merece investigação técnica, sem substituir o julgamento profissional. Com a escolha do regime de 2027 marcada para o primeiro pagamento do ano, o diagnóstico é a etapa que antecede essa decisão.",
-      "url": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/16/lucro-presumido-na-reforma-os-criterios-para-escolher-a-consultoria-tributaria-1.ghtml",
-      "published": "2026-12-16T13:19:00+00:00",
-      "source": "https://pox.globo.com/rss/valor",
-      "matched_sectors": [
-        "Reforma Tributária"
-      ],
-      "matched_aliases": [
-        "lei complementar 214"
-      ],
-      "matches": [
-        {
-          "sector": "Reforma Tributária",
-          "alias": "lei complementar 214",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 1,
-      "story": "142bde0429"
     },
     {
       "title": "Dólar recua e Bolsa sobe, com mercado de olho em dados dos EUA e na equipe econômica de Trabuco",
@@ -14341,7 +14757,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "b489e6d1c6"
     },
     {
@@ -14391,7 +14807,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "de81e10299"
     },
     {
@@ -14468,31 +14884,6 @@
       "score": 8.0,
       "rank": 2,
       "story": "d46432904b"
-    },
-    {
-      "title": "Senado propõe anular decisão da Anvisa e gera reação do setor",
-      "summary": "Abrafarma defende autonomia da agência em veto a insumos de GLP-1 O post Senado propõe anular decisão da Anvisa e gera reação do setor apareceu primeiro em Panorama Farmacêutico .",
-      "url": "https://panoramafarmaceutico.com.br/senado-propoe-anular-decisao-da-anvisa-e-gera-reacao-do-setor",
-      "published": "2026-12-22T23:00:00+00:00",
-      "source": "https://panoramafarmaceutico.com.br/feed/",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "glp-1"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "glp-1",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
-      "rank": 3,
-      "story": "5eb7e3645a"
     },
     {
       "title": "Presente de Natal atrasado? Como rastrear a compra pelo canal oficial",
@@ -14618,6 +15009,31 @@
       "score": 8.0,
       "rank": 4,
       "story": "c4feec1754"
+    },
+    {
+      "title": "Parceria leva aulas gratuitas à praia durante o verão no Rio",
+      "summary": "Parceria entre Orla Rio e TotalPass oferece aulas gratuitas de funcional, yoga e alongamento na Barra da Tijuca, Ipanema e Copacabana",
+      "url": "https://exame.com/bussola/parceria-no-rio-propoe-verao-com-aulas-gratuitas-na-praia",
+      "published": "2026-12-23T10:00:02+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "Academias"
+      ],
+      "matched_aliases": [
+        "totalpass"
+      ],
+      "matches": [
+        {
+          "sector": "Academias",
+          "alias": "totalpass",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 4,
+      "story": "35e38fb7c5"
     },
     {
       "title": "Preços sobem 0,67% em dezembro e IPCA-15 fecha 2026 com alta de 5,08%",
