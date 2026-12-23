@@ -103,6 +103,20 @@ BR_ONLY_SECTORS = {
 TOPIC_CAPS = {
     "jornada_trabalho": 12,
     "desenrola": 8,
+    # Bets: ~9 materias/dia desde a proibicao (out/2026). Conta HISTORIAS, nao
+    # materias, e quem fica e quem tem mais relevancia (rank). Angulo de
+    # consumo no titulo fica fora do limite (_TOPIC_BYPASS_POR_TOPICO).
+    "bets": 15,
+}
+
+# Alem das empresas cobertas, termos que tiram a materia do limite de um
+# topico especifico. Bets: o que importa para o varejo e o efeito no consumo
+# ("Consumo em supermercados cresce 6,5% apos proibicao das bets", "Assai ja
+# sente aumento de vendas com fim das bets"), nao a briga regulatoria.
+_TOPIC_BYPASS_POR_TOPICO = {
+    "bets": re.compile(
+        r"\b(varejo|varejistas?|consumo|consumidor(es)?|supermercados?|vendas|"
+        r"abras|comercio|compras|atacarejo|renda|orcamento das familias)\b"),
 }
 
 # Se a matéria cita diretamente empresas cobertas no título, ela não deve
@@ -368,6 +382,8 @@ FEED_URLS = [
     # Menos, Panvel, DPSP). Ate dez/2026 so entrava quando caia em alguma
     # busca do Google News (3 materias no historico).
     "https://panoramafarmaceutico.com.br/feed/",
+    # O feed traz 10 materias por pagina, ~1 dia; em 15/12 o site publicou 12.
+    "https://panoramafarmaceutico.com.br/feed/?paged=2",
     "https://neofeed.com.br/feed/",
     "https://pox.globo.com/rss/epocanegocios",
     "https://forbes.com.br/feed/",
@@ -1177,13 +1193,17 @@ def apply_topic_caps(articles: List[dict]) -> List[dict]:
     if not TOPIC_CAPS:
         return articles
 
+    # Relevancia primeiro (rank, quando ja calculado), score como desempate.
     ordered = sorted(
         articles,
-        key=lambda x: (x.get("score", 0), _parse_published_for_sort(x)),
+        key=lambda x: (x.get("rank", 0), x.get("score", 0), _parse_published_for_sort(x)),
         reverse=True,
     )
 
     topic_counts = {topic: 0 for topic in TOPIC_CAPS}
+    # Historias ja contadas por topico: outra versao da mesma noticia fica
+    # sem gastar vaga (assign_stories roda antes dos caps).
+    historias = {topic: set() for topic in TOPIC_CAPS}
     kept = []
 
     for a in ordered:
@@ -1197,12 +1217,25 @@ def apply_topic_caps(articles: List[dict]) -> List[dict]:
             kept.append(a)
             continue
 
+        title_n = normalize(a.get("title", ""))
+        if any(t in _TOPIC_BYPASS_POR_TOPICO and _TOPIC_BYPASS_POR_TOPICO[t].search(title_n)
+               for t in topics):
+            kept.append(a)
+            continue
+
+        sid = a.get("story")
+        if sid and any(sid in historias[t] for t in topics):
+            kept.append(a)
+            continue
+
         if all(topic_counts[t] >= TOPIC_CAPS[t] for t in topics):
             continue
 
         kept.append(a)
         for t in topics:
             topic_counts[t] += 1
+            if sid:
+                historias[t].add(sid)
 
     return kept
 
@@ -1606,11 +1639,13 @@ def run_ci(output_path: str, since_hours: int = 48, keep_days: int = 7,
 
     keep_cutoff = (datetime.now(timezone.utc) - timedelta(days=keep_days)).isoformat()
     merged = [a for a in existing if (not a.get("published")) or a["published"] >= keep_cutoff]
-    merged = apply_topic_caps(merged)
+    # Rank e historias ANTES dos caps: o cap de bets escolhe por relevancia e
+    # conta uma vaga por historia.
     agora = datetime.now(timezone.utc)
     for a in merged:
         a["rank"] = rank_article(a, agora)
     assign_stories(merged)
+    merged = apply_topic_caps(merged)
     merged.sort(key=lambda a: (-a.get("score", 0), a.get("published") or ""), reverse=False)
 
     path.write_text(json.dumps({

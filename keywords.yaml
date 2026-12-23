@@ -635,6 +635,27 @@ sectors:
     - alias: manipulados
       requires_any: [canetas, tirzepatida, semaglutida, glp-1, mounjaro,
                      ozempic, insumos, anvisa, farmácias, medicamentos]
+    # Setor e redes regionais. Vieram do Panorama Farmaceutico (dez/2026):
+    # "Varejo farmaceutico recua 5,6% em novembro", "Drogal inaugura 500a
+    # loja" e "MIPs entram em nova fase" ficavam de fora sem termo nenhum.
+    # Pacheco e Araujo so com "drogaria": sozinhos pegam o senador e qualquer
+    # sobrenome. Sao Joao so com "farmacias", pelo mesmo motivo.
+    - varejo farmacêutico
+    - medicamentos isentos de prescrição
+    - alias: mips
+      requires_any: [medicamentos, medicamento, farmácia, farmácias, drogaria,
+                     drogarias, isentos, prescrição, otc, varejo, autocuidado]
+    - drogal
+    - farma conde
+    - farmácias são joão
+    - farmácia são joão
+    - alias: nissei
+      requires_any: [farmácia, farmácias, drogaria, drogarias, rede, lojas,
+                     paraná, varejo]
+    - drogaria pacheco
+    - drogarias pacheco
+    - drogaria araujo
+    - drogarias araujo
     # Simples
     - raiadrogasil
     # Nome institucional da RaiaDrogasil desde 2024. Ja estava em
@@ -870,9 +891,27 @@ sectors:
       requires_none: [dívida pública, dívida bruta, endividamento do governo,
                       endividamento público, estados, municípios, empresas
                       estatais]
-    - apostas online
-    - apostas esportivas
-    - bettors
+    # topic: bets -> limite de 15 historias na base (TOPIC_CAPS no clipping.py)
+    # Mesmo bloqueio de "bets": sem ele, o caso Willer Tomaz/PF entrava pelo
+    # lead ("Moraes autoriza operacao da PF em que Flavio e Willer sao alvos").
+    - alias: apostas online
+      topic: bets
+      requires_none: [polícia federal, pf investiga, pf suspeita, pf mira, operação da pf,
+                      alvo da pf, alvos da pf, alvos de operação, sócio oculto,
+                      willer, loterj, lavagem de dinheiro, flamengo, corinthians,
+                      palmeiras, futebol feminino, premier league, federação,
+                      camisa, camisas, copa do mundo, novela, novelas, filmes,
+                      séries]
+    - alias: apostas esportivas
+      topic: bets
+      requires_none: [polícia federal, pf investiga, pf suspeita, pf mira, operação da pf,
+                      alvo da pf, alvos da pf, alvos de operação, sócio oculto,
+                      willer, loterj, lavagem de dinheiro, flamengo, corinthians,
+                      palmeiras, futebol feminino, premier league, federação,
+                      camisa, camisas, copa do mundo, novela, novelas, filmes,
+                      séries]
+    - alias: bettors
+      topic: bets
     # Beneficios (vale-refeicao/alimentacao): tema de consumo que nao existia.
     - vale-refeição
     - vale refeição
@@ -938,6 +977,7 @@ sectors:
                       eua, estados unidos, conference board, japão,
                       china, alemanha, frança, reino unido, eurozona]
     - alias: bets
+      topic: bets
       requires_any: [varejo, consumo, endividamento, inadimplência, regulamentação,
                      lei das bets, vício, apostas online, apostas esportivas,
                      apostadores, jogadores, ministério da fazenda, banco central,
@@ -951,6 +991,9 @@ sectors:
                       # Fora do angulo de consumo: escandalo policial,
                       # futebol e entretenimento (out/2026, ~10% das bets).
                       polícia federal, pf investiga, pf suspeita, sócio oculto,
+                      pf mira, operação da pf, alvo da pf, alvos da pf,
+                      alvos de operação, willer, loterj, lavagem de dinheiro,
+                      federação,
                       flamengo, corinthians, palmeiras, futebol feminino,
                       premier league, camisa, camisas, copa do mundo,
                       novela, novelas, filmes, séries]
@@ -1530,6 +1573,8 @@ ranking:
      pao de acucar, cencosud, boticario, grupo boticario, o boticario,
      bluefit, panobianco, selfit, bodytech, totalpass, wellhub, gympass,
      planet fitness, hypera, ems, eurofarma, profarma, dpsp, pacheco,
+     drogal, farma conde, farmacias sao joao, farmacia sao joao, nissei,
+     drogaria pacheco, drogarias pacheco, drogaria araujo, drogarias araujo,
      eli lilly, novo nordisk, leroy merlin, havan, marabraz, tok&stok,
      ifood, walmart, nike, adidas, skechers, l'oreal, lvmh, inditex, zara,
      h&m, sephora, centauro, decathlon]
