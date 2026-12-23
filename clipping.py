@@ -188,7 +188,7 @@ TRUSTED_SOURCE_DOMAINS = {
     "bloomberg.com", "bbc.co.uk", "bbc.com", "economist.com",
     "dowjones.io", "marketwatch.com", "barrons.com",
     # Especializados de saude/farma (relevantes pra tese GLP-1)
-    "panoramafarmaceutico.com.br", "guiadafarmacia.com.br",
+    "panoramafarmaceutico.com.br", "guiadafarmacia.com.br", "ictq.com.br",
     "saude.abril.com.br",
     # Hispanicos (via Google News site:)
     "ambito.com", "iproup.com", "eleconomista.com.mx", "elfinanciero.com.mx",
@@ -404,6 +404,11 @@ FEED_URLS = [
     "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "https://news.google.com/rss/search?q=site:ecommercebrasil.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "https://news.google.com/rss/search?q=site:panoramafarmaceutico.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    # ICTQ (instituto de pos-graduacao farma): Joomla com RSS desligado (todas
+    # as categorias dao 404 em ?format=feed). ~2 materias/semana, quase todas
+    # sobre regulacao de GLP-1 manipulado; o site: do Google News pega as
+    # mesmas da pagina de ultimas materias, sem precisar de raspagem.
+    "https://news.google.com/rss/search?q=site:ictq.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "https://news.google.com/rss/search?q=site:reuters.com+business&hl=en-US&gl=US&ceid=US:en",
 
     # ----- Google News: Saúde (GLP-1, canetas emagrecedoras) -----
@@ -688,7 +693,8 @@ _VEICULOS_GN = {normalize(v) for v in (
     "Mercado&Consumo", "E-Commerce Brasil", "Meio e Mensagem", "PEGN",
     "Diário do Comércio", "Panorama Farmacêutico", "Guia da Farmácia",
     "Jornal Correio", "iProUP", "Ámbito", "Ámbito Financiero",
-    "El Economista", "El Financiero")}
+    "El Economista", "El Financiero", "ICTQ",
+    "ICTQ – Instituto de Ciência, Tecnologia e Qualidade")}
 
 _SUFIXO_GN_RE = re.compile(r"^(.{15,}?)\s+[-–—|]\s+([^-–—|]{1,60})$")
 _SUFIXO_FOLHA_RE = re.compile(r"(?<=.{15})\s+-\s+\d{2}/\d{2}/\d{4}\s+-\s+[^-–—|]{1,40}$")
