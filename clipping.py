@@ -364,6 +364,10 @@ FEED_URLS = [
     "https://www.jota.info/feed",
     "https://mercadoeconsumo.com.br/feed/",
     "https://www.ecommercebrasil.com.br/feed/",
+    # Panorama Farmaceutico: especializado em varejo farma (RD Saude, Pague
+    # Menos, Panvel, DPSP). Ate dez/2026 so entrava quando caia em alguma
+    # busca do Google News (3 materias no historico).
+    "https://panoramafarmaceutico.com.br/feed/",
     "https://neofeed.com.br/feed/",
     "https://pox.globo.com/rss/epocanegocios",
     "https://forbes.com.br/feed/",
@@ -399,6 +403,7 @@ FEED_URLS = [
     # E-Commerce Brasil usa. O site: cobre 2 dias e ja e padrao comprovado.
     "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "https://news.google.com/rss/search?q=site:ecommercebrasil.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "https://news.google.com/rss/search?q=site:panoramafarmaceutico.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "https://news.google.com/rss/search?q=site:reuters.com+business&hl=en-US&gl=US&ceid=US:en",
 
     # ----- Google News: Saúde (GLP-1, canetas emagrecedoras) -----
@@ -748,6 +753,7 @@ def normalize_title_for_dedup(title: str) -> str:
         # Sem estes, a mesma materia vinda do feed direto e do Google News
         # ("... - Mercado&Consumo") nao seria reconhecida como duplicata.
         r"mercado consumo|e commerce brasil|ecommercebrasil com br|"
+        r"panorama farmaceutico|panoramafarmaceutico com br|"
         r"pipelinevalor|pipeline|"
         r"o globo|o globo brasil"
     )
@@ -850,6 +856,7 @@ def _search_rule(scope_text: str, rule: dict, context_text: str) -> bool:
 _VEICULO_NO_TEXTO_RE = re.compile(
     r"e-?commerce\s+brasil\b|ecommercebrasil(?:\.com\.br)?"
     r"|mercado\s*&\s*consumo|mercadoeconsumo(?:\.com\.br)?"
+    r"|panorama\s+farmaceutico\b|panoramafarmaceutico(?:\.com\.br)?"
 )
 
 
