@@ -998,6 +998,7 @@ _RANKING = _load_ranking_terms()
 _RANK_COBERTURA_RE = _terms_re(_RANKING.get("cobertura"))
 _RANK_CONCORRENTE_RE = _terms_re(_RANKING.get("concorrentes"))
 _RANK_FONTES_FRACAS = {d.lower() for d in (_RANKING.get("fontes_fracas") or [])}
+_RANK_TEMAS_RE = _terms_re(_RANKING.get("temas_prioritarios"))
 _RANK_POLITICA_RE = re.compile(
     r"\b(lula|bolsonaro|flavio|eleic\w*|debate|candidat\w*|datafolha|quaest|"
     r"campanha|reeleit\w*|segundo turno|stf)\b")
@@ -1021,6 +1022,9 @@ _RANK_W = {
     "mercado": -0.8,
     "pergunta": -1.0,
     "fonte_fraca": -1.0,
+    # Fora do backtest: peso manual para temas que o usuario pediu para
+    # monitorar (ranking.temas_prioritarios no keywords.yaml).
+    "tema_prioritario": 1.5,
     "idade_dia": -0.5,
 }
 
@@ -1053,6 +1057,7 @@ def rank_article(a_dict: dict, now: Optional[datetime] = None) -> int:
          + w["alias_no_titulo"] * any(m.get("field") == "title" for m in matches)
          + w["cobertura_no_titulo"] * _validada(_RANK_COBERTURA_RE)
          + w["concorrente_no_titulo"] * _validada(_RANK_CONCORRENTE_RE)
+         + w["tema_prioritario"] * _validada(_RANK_TEMAS_RE)
          + w["politica"] * bool(_RANK_POLITICA_RE.search(title_n))
          + w["explicativo"] * bool(_RANK_EXPLICATIVO_RE.search(title_n))
          + w["mercado"] * bool(_RANK_MERCADO_RE.search(title_n))

@@ -592,6 +592,49 @@ sectors:
   # FARMÁCIAS
   # ------------------------------------------------------------
   Farmácias:
+    # Manipulacao de GLP-1 e o PDL 1.372/2026 (dez/2026): o Senado tenta
+    # sustar a decisao da Anvisa que suspendeu por 270 dias a importacao de
+    # insumos de tirzepatida/semaglutida para farmacias de manipulacao.
+    # Antes nao havia termo de manipulacao: as materias entravam por
+    # "canetas" ou "tirzepatida" e ficavam com relevancia 2-10.
+    - pdl 1.372/2026
+    - pdl 1372/2026
+    - pdl 1.372
+    - pdl 1372
+    - decreto legislativo 1.372
+    - alias: pdl
+      requires_any: [anvisa, manipulação, manipulados, manipuladas, manipulada,
+                     manipulado, tirzepatida, semaglutida, glp-1, canetas,
+                     insumos, farmácias, senado, decreto legislativo]
+    - alias: decreto legislativo
+      requires_any: [anvisa, manipulação, manipulados, manipuladas, manipulada,
+                     manipulado, tirzepatida, semaglutida, glp-1, canetas,
+                     insumos, farmácias]
+    - anular decisão da anvisa
+    - sustar decisão da anvisa
+    - sustar a decisão da anvisa
+    - derrubar decisão da anvisa
+    - farmácias de manipulação
+    - farmácia de manipulação
+    - farmácias magistrais
+    - farmácia magistral
+    - anfarmag
+    - tirzepatida manipulada
+    - semaglutida manipulada
+    - canetas manipuladas
+    - mounjaro manipulado
+    - glp-1 manipulado
+    - manipulação de canetas
+    - manipulação de glp-1
+    - manipulação de tirzepatida
+    - manipulação de semaglutida
+    - insumos para manipulação
+    - alias: manipuladas
+      requires_any: [canetas, tirzepatida, semaglutida, glp-1, mounjaro,
+                     ozempic, insumos, anvisa, farmácias]
+    - alias: manipulados
+      requires_any: [canetas, tirzepatida, semaglutida, glp-1, mounjaro,
+                     ozempic, insumos, anvisa, farmácias, medicamentos]
     # Simples
     - raiadrogasil
     # Nome institucional da RaiaDrogasil desde 2024. Ja estava em
@@ -1493,3 +1536,14 @@ ranking:
   # Fontes com volume e zero escolha no backtest (Forbes Brasil 45
   # candidatas, JOTA 21, G1 20): perdem posicao, nao sao excluidas.
   fontes_fracas: [forbes.com.br, jota.info, g1.globo.com]
+  # Temas que voce pediu para monitorar: no titulo, somam como empresa
+  # coberta, e um pouco mais (peso 1,5), para chegar as Sugeridas. So
+  # contam quando o matching de setor validou o termo no titulo.
+  temas_prioritarios:
+    [pdl, decreto legislativo, farmacias de manipulacao, farmacia de manipulacao,
+     farmacias magistrais, farmacia magistral, anfarmag, tirzepatida manipulada,
+     semaglutida manipulada, canetas manipuladas, mounjaro manipulado,
+     glp-1 manipulado, manipuladas, manipulados, manipulacao de canetas,
+     manipulacao de glp-1, manipulacao de tirzepatida, manipulacao de semaglutida,
+     insumos para manipulacao, anular decisao da anvisa,
+     sustar decisao da anvisa, derrubar decisao da anvisa]
