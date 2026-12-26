@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:18:44.981945+00:00",
-  "count": 342,
-  "new_this_run": 11,
+  "generated_at": "2026-12-26T10:19:19.131003+00:00",
+  "count": 343,
+  "new_this_run": 4,
   "articles": [
     {
       "title": "Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização",
@@ -2662,7 +2662,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 33,
+      "rank": 32,
       "story": "effaf8a843"
     },
     {
@@ -2699,87 +2699,71 @@
       "story": "2e2796442c"
     },
     {
-      "title": "Abertura do mercado de VR foi sabotada, diz Flash",
-      "summary": "Para Pedro Lane, cofundador e diretor de operações da companhia de cartões de benefícios Flash, o mercado de vale-refeição e vale-alimentação só não passou por uma mudança ainda por uma sabotagem de concorrentes, que estão há mais tempo operando no setor. Leia mais (12/19/2026 - 07h00)",
-      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/abertura-do-mercado-de-vr-foi-sabotado-diz-flash.shtml",
-      "published": "2026-12-19T10:00:00+00:00",
+      "title": "El señor de los pingüinos: el documental de Chubut que llegó a Amazon Prime Video",
+      "summary": "El señor de los pingüinos: el documental de Chubut que llegó a Amazon Prime Video &nbsp;&nbsp; Ambito",
+      "url": "https://www.ambito.com/espectaculos/el-senor-los-pinguinos-el-documental-chubut-que-llego-amazon-prime-video-n6358403",
+      "published": "2026-12-25T16:00:00+00:00",
+      "source": "https://news.google.com/rss/search?q=%28%22Mercado+Libre%22+OR+%22Mercado+Pago%22+OR+Galperin+OR+Amazon+OR+%22TikTok+Shop%22+OR+Temu+OR+Shein+OR+Shopee+OR+Nubank%29+site%3Aambito.com+when%3A2d&hl=es-419&gl=AR&ceid=AR:es-419",
+      "matched_sectors": [
+        "E-commerce",
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "amazon"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "amazon",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Global Consumer",
+          "alias": "amazon",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 32,
+      "story": "9a4b544187"
+    },
+    {
+      "title": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
+      "summary": "Após usar tecnologia para implementar a jornada 5x2 sem necessidade de contratações extraordinárias , a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que são três dias consecutivos de descanso -sempre aos sábados, domingos e segundas-feiras- a cada seis semanas. Além disso, a empresa implementou a short friday , horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE). Leia mais (12/26/2026 - 07h00)",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
+      "published": "2026-12-26T10:00:00+00:00",
       "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
       "matched_sectors": [
+        "Farmácias",
         "Economia"
       ],
       "matched_aliases": [
-        "vale-alimentação",
-        "vale-refeição",
-        "vr"
+        "escala 5x2",
+        "pague menos"
       ],
       "matches": [
         {
-          "sector": "Economia",
-          "alias": "vale-refeição",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Economia",
-          "alias": "vale-alimentação",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Economia",
-          "alias": "vr",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 36.0,
-      "rank": 5,
-      "story": "b618b6ed2c"
-    },
-    {
-      "title": "GPA tem novo Comitê Estratégico Financeiro; confira outras mudanças",
-      "summary": "A Mercado&#38;Consumo traz, semanalmente, as principais movimentações registradas no corpo diretivo de empresas relacionadas ao varejo e ao consumo no Brasil. Nesta semana, GPA anunciou novo Comitê Estratégico Financeiro; Grupo OLX confirmou novo CCO; e Farmácias Nissei apresentou novo vice-presidente de Vendas e Operações. Confira, a seguir, as principais mudanças anunciadas por grandes empresas nesta semana: GPA O [&#8230;] O post GPA tem novo Comitê Estratégico Financeiro; confira outras mudanças apareceu primeiro em Mercado&amp;Consumo .",
-      "url": "https://mercadoeconsumo.com.br/19/12/2026/gestao/gpa-tem-novo-comite-estrategico-financeiro-confira-outras-mudancas",
-      "published": "2026-12-19T10:00:39+00:00",
-      "source": "https://mercadoeconsumo.com.br/feed/",
-      "matched_sectors": [
-        "Varejo Alimentar",
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "farmácias",
-        "gpa",
-        "nissei"
-      ],
-      "matches": [
-        {
-          "sector": "Varejo Alimentar",
-          "alias": "gpa",
+          "sector": "Farmácias",
+          "alias": "pague menos",
           "field": "title",
           "score": 20,
           "topic": null
         },
         {
-          "sector": "Farmácias",
-          "alias": "nissei",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "Farmácias",
-          "alias": "farmácias",
-          "field": "lead",
-          "score": 8,
-          "topic": null
+          "sector": "Economia",
+          "alias": "escala 5x2",
+          "field": "title",
+          "score": 20,
+          "topic": "jornada_trabalho"
         }
       ],
-      "score": 36.0,
-      "rank": 13,
-      "story": "ca030b0345"
+      "score": 40.0,
+      "rank": 41,
+      "story": "e53d3b7d52"
     },
     {
       "title": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
@@ -3113,7 +3097,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 16,
+      "rank": 15,
       "story": "43c102fdba"
     },
     {
@@ -4012,7 +3996,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 5,
+      "rank": 4,
       "story": "8a91e88b42"
     },
     {
@@ -4078,7 +4062,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 13,
+      "rank": 12,
       "story": "96df3fd81e"
     },
     {
@@ -4549,7 +4533,7 @@
         }
       ],
       "score": 22.0,
-      "rank": 6,
+      "rank": 5,
       "story": "566274d382"
     },
     {
@@ -7924,7 +7908,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "6a6fee04c8"
     },
     {
@@ -8124,7 +8108,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 14,
       "story": "50b5c0e396"
     },
     {
@@ -8749,7 +8733,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 23,
+      "rank": 22,
       "story": "0b95e0d542"
     },
     {
@@ -8774,7 +8758,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "803dcd3533"
     },
     {
@@ -8799,7 +8783,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "b4c9164444"
     },
     {
@@ -8924,7 +8908,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 5,
       "story": "00bff14d18"
     },
     {
@@ -9192,6 +9176,39 @@
       "score": 16.0,
       "rank": 3,
       "story": "34c21d7c03"
+    },
+    {
+      "title": "Marc Márquez e Warren Buffett: lições sobre sucessão e a hora de parar",
+      "summary": "Com programa de afiliados e parceiros como Mercado Livre e Shopee, plataforma direciona intenção de compra para varejistas e exige operação alinhada",
+      "url": "https://exame.com/bussola/marc-marquez-e-warren-buffett-licoes-sobre-sucessao-e-hora-de-parar",
+      "published": "2026-12-26T07:00:58+00:00",
+      "source": "https://exame.com/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "mercado livre",
+        "shopee"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "shopee",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "mercado livre",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 16.0,
+      "rank": 5,
+      "story": "6240ae9246"
     },
     {
       "title": "Comércio paulistano deve fechar dezembro com retração de 9,9%, apesar das vendas de Natal",
