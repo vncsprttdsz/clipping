@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T11:27:04.294951+00:00",
-  "count": 297,
-  "new_this_run": 4,
+  "generated_at": "2027-01-02T09:11:00.132692+00:00",
+  "count": 302,
+  "new_this_run": 16,
   "articles": [
     {
       "title": "Indústria farmacêutica renova combate a canetas de farmácia de manipulação em 2027",
@@ -81,7 +81,7 @@
         }
       ],
       "score": 100.0,
-      "rank": 33,
+      "rank": 30,
       "story": "fc85a3d389"
     },
     {
@@ -141,7 +141,7 @@
         }
       ],
       "score": 76.0,
-      "rank": 35,
+      "rank": 25,
       "story": "bc1f8a4b91"
     },
     {
@@ -271,7 +271,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 13,
+      "rank": 9,
       "story": "022bc5e6a2"
     },
     {
@@ -320,7 +320,7 @@
         }
       ],
       "score": 68.0,
-      "rank": 23,
+      "rank": 16,
       "story": "c30ec838b1"
     },
     {
@@ -436,7 +436,7 @@
         }
       ],
       "score": 64.0,
-      "rank": 13,
+      "rank": 8,
       "story": "f011a411bb"
     },
     {
@@ -600,7 +600,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 27,
+      "rank": 24,
       "story": "aa1f50fcb1"
     },
     {
@@ -665,7 +665,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 8,
+      "rank": 7,
       "story": "3b83916e3a"
     },
     {
@@ -706,7 +706,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 12,
+      "rank": 8,
       "story": "4bcfbae9f3"
     },
     {
@@ -747,7 +747,7 @@
         }
       ],
       "score": 60.0,
-      "rank": 32,
+      "rank": 23,
       "story": "afc86128f2"
     },
     {
@@ -797,7 +797,7 @@
         }
       ],
       "score": 56.0,
-      "rank": 21,
+      "rank": 16,
       "story": "6e32ce09d4"
     },
     {
@@ -846,8 +846,65 @@
         }
       ],
       "score": 56.0,
-      "rank": 49,
+      "rank": 38,
       "story": "c29d3bd925"
+    },
+    {
+      "title": "Reforma Tributária: 77% das micro e pequenas empresas mantêm opção pelo Simples, diz pesquisa do Sebrae",
+      "summary": "O Simples Nacional continua sendo o regime tributário preferido pelas micro e pequenas empresas brasileiras em 2027, mesmo diante das mudanças previstas pela Reforma Tributária. Pesquisa Pulso, do Sebrae, mostra que 77% dos pequenos negócios escolheram permanecer no sistema, que permite o recolhimento de tributos em uma guia única. Apenas 6% optaram pelo regime regular, também chamado de híbrido, no qual o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) são recolhidos separadamente. Reforma Tributária: secretário da Receita esclarece as principais dúvidas Outros 5% escolheram o Lucro Presumido, 2% o Lucro Real e 10% disseram não saber qual regime tributário adotariam. O levantamento foi realizado entre 16 de novembro e 2 de dezembro, em todo o país, com 1.947 pequenos negócios. Do total de entrevistados, 53% eram microempreendedores individuais (MEI), 40% microempresas e 7% empresas de pequeno porte. A principal justificativa para a escolha do Simples Nacional foi a orientação do contador ou do Sebrae, apontada por 52% dos entrevistados. Esse também foi o principal motivo entre os que optaram pelo modelo híbrido, mencionado por 49%. As empresas tiveram de escolher ainda em 2026 o modelo de tributação que seria aplicado no ano seguinte. O prazo para a opção pelo regime híbrido no primeiro semestre de 2027 terminou em 30 de outubro. Quem não fez essa escolha permaneceu automaticamente no modelo tradicional do Simples, com IBS e CBS incluídos na guia única. No modelo híbrido, a empresa continua enquadrada no Simples Nacional para os demais tributos, mas recolhe o IBS e a CBS pelo regime regular, fora da guia única. Os consultores dizem que essa alternativa pode ser interessante para negócios que vendem para outras empresas (B2B), já que permite o aproveitamento mais amplo de créditos tributários pelos clientes. As empresas terão uma nova oportunidade de rever essa decisão em março de 2027, com efeitos para o segundo semestre. Quem já havia escolhido o modelo híbrido também poderá renunciar a ele nessa janela. As mudanças relacionadas à Reforma Tributária foram adiadas para 1º de março de 2027. Em janeiro e fevereiro, as empresas continuam calculando e recolhendo os tributos pelas tabelas e regras utilizadas em 2026. O adiamento inclui o início da cobrança do IBS e da CBS e as respectivas regras de aproveitamento de créditos, além de alterações no cálculo da receita bruta e da folha de salários.",
+      "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2027/01/reforma-tributaria-77percent-das-micro-e-pequenas-empresas-mantem-opcao-pelo-simples-diz-pesquisa-do-sebrae.ghtml",
+      "published": "2027-01-01T17:21:34+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/economia",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "cbs",
+        "contribuição sobre bens e serviços",
+        "ibs",
+        "imposto sobre bens e serviços",
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "ibs",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "cbs",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "imposto sobre bens e serviços",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "contribuição sobre bens e serviços",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 52.0,
+      "rank": 17,
+      "story": "67c1a0c9d3"
     },
     {
       "title": "Em meio à cisão da Azzas 2154, Reserva prioriza caixa e reposicionamento",
@@ -1010,7 +1067,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 3,
+      "rank": 2,
       "story": "b008f889fe"
     },
     {
@@ -1051,7 +1108,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 17,
+      "rank": 15,
       "story": "b504762c86"
     },
     {
@@ -1093,7 +1150,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 18,
+      "rank": 15,
       "story": "7087efc087"
     },
     {
@@ -1134,7 +1191,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 9,
+      "rank": 6,
       "story": "d364a9f593"
     },
     {
@@ -1175,7 +1232,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 10,
+      "rank": 6,
       "story": "eb766477ae"
     },
     {
@@ -1217,7 +1274,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 10,
+      "rank": 7,
       "story": "6bc02d395d"
     },
     {
@@ -1258,7 +1315,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 10,
+      "rank": 7,
       "story": "ae36afb77a"
     },
     {
@@ -1299,7 +1356,7 @@
         }
       ],
       "score": 48.0,
-      "rank": 48,
+      "rank": 37,
       "story": "416010a9e8"
     },
     {
@@ -1381,7 +1438,7 @@
         }
       ],
       "score": 46.0,
-      "rank": 23,
+      "rank": 16,
       "story": "9dc78cfc2c"
     },
     {
@@ -1578,41 +1635,8 @@
         }
       ],
       "score": 44.0,
-      "rank": 10,
+      "rank": 6,
       "story": "ea959daa0c"
-    },
-    {
-      "title": "El señor de los pingüinos: el documental de Chubut que llegó a Amazon Prime Video",
-      "summary": "El señor de los pingüinos: el documental de Chubut que llegó a Amazon Prime Video &nbsp;&nbsp; Ambito",
-      "url": "https://www.ambito.com/espectaculos/el-senor-los-pinguinos-el-documental-chubut-que-llego-amazon-prime-video-n6358403",
-      "published": "2026-12-25T16:00:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%28%22Mercado+Libre%22+OR+%22Mercado+Pago%22+OR+Galperin+OR+Amazon+OR+%22TikTok+Shop%22+OR+Temu+OR+Shein+OR+Shopee+OR+Nubank%29+site%3Aambito.com+when%3A2d&hl=es-419&gl=AR&ceid=AR:es-419",
-      "matched_sectors": [
-        "E-commerce",
-        "Global Consumer"
-      ],
-      "matched_aliases": [
-        "amazon"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "amazon",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        },
-        {
-          "sector": "Global Consumer",
-          "alias": "amazon",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 40.0,
-      "rank": 13,
-      "story": "9a4b544187"
     },
     {
       "title": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
@@ -2332,7 +2356,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 21,
+      "rank": 20,
       "story": "aabfe3ecc1"
     },
     {
@@ -2365,7 +2389,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 14,
+      "rank": 13,
       "story": "1c23b21f6f"
     },
     {
@@ -2398,7 +2422,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 4,
+      "rank": 3,
       "story": "73e6e3b8f0"
     },
     {
@@ -2431,7 +2455,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "7d354865cc"
     },
     {
@@ -2464,7 +2488,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "78b8edfe94"
     },
     {
@@ -2497,7 +2521,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 5,
       "story": "18ff1262d2"
     },
     {
@@ -2530,7 +2554,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 23,
+      "rank": 20,
       "story": "fc85a3d389"
     },
     {
@@ -2563,7 +2587,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 8,
+      "rank": 5,
       "story": "8cd4076124"
     },
     {
@@ -2596,7 +2620,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 8,
+      "rank": 5,
       "story": "900147ec00"
     },
     {
@@ -2629,7 +2653,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 8,
+      "rank": 6,
       "story": "eb766477ae"
     },
     {
@@ -2663,7 +2687,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 21,
+      "rank": 15,
       "story": "de9b289a2c"
     },
     {
@@ -2696,7 +2720,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 9,
+      "rank": 6,
       "story": "17135c3155"
     },
     {
@@ -2730,7 +2754,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 14,
+      "rank": 10,
       "story": "61a324e2f4"
     },
     {
@@ -2763,7 +2787,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 44,
+      "rank": 33,
       "story": "26ef9eb15f"
     },
     {
@@ -2796,7 +2820,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 6,
       "story": "316f31e395"
     },
     {
@@ -2829,7 +2853,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 6,
+      "rank": 4,
       "story": "f0cbcf00cd"
     },
     {
@@ -2862,7 +2886,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 10,
+      "rank": 7,
       "story": "0c1c53fab0"
     },
     {
@@ -2895,7 +2919,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 23,
+      "rank": 16,
       "story": "4a18ebee1e"
     },
     {
@@ -2929,7 +2953,7 @@
         }
       ],
       "score": 40.0,
-      "rank": 24,
+      "rank": 17,
       "story": "04d6152ebd"
     },
     {
@@ -2962,8 +2986,75 @@
         }
       ],
       "score": 40.0,
-      "rank": 15,
+      "rank": 10,
       "story": "7eff63ff71"
+    },
+    {
+      "title": "Juros, inadimplência e Reforma Tributária: o Brasil de 2027 na visão do Financial Times",
+      "summary": "O Brasil chega a 2027 com desafios simultâneos para o setor produtivo: administrar os efeitos de um período prolongado de juros elevados sobre as finanças das empresas, a inadimplência geral e o avanço na implementação da Reforma Tributária. Os temas ganharam destaque no Financial Times nesta última semana de 2026. Em reportagens publicadas nos dias [&#8230;] O post Juros, inadimplência e Reforma Tributária: o Brasil de 2027 na visão do Financial Times apareceu primeiro em Mercado&amp;Consumo .",
+      "url": "https://mercadoeconsumo.com.br/01/01/2027/destaque-do-dia/inadimplencia-e-reforma-tributaria-os-desafios-do-brasil-em-2027-sob-o-olhar-do-financial-times",
+      "published": "2027-01-01T15:00:07+00:00",
+      "source": "https://mercadoeconsumo.com.br/feed/",
+      "matched_sectors": [
+        "Economia",
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "inadimplência",
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "inadimplência",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 15,
+      "story": "6962699618"
+    },
+    {
+      "title": "NRF 2027 abre programação com CEO mundial da Amazon Stores para debater IA no varejo",
+      "summary": "Com início no dia 10 de janeiro, a NRF Retail’s Big Show terá abertura oficial dedicada à inovação, ao comportamento do consumidor e ao impacto da Inteligência Artificial no varejo, incluindo o agente de compras Alexa. O painel vai reunir Bob Eddy, presidente e CEO do BJ&#8217;s Wholesale Club, e Doug Herrington, CEO mundial da [&#8230;] O post NRF 2027 abre programação com CEO mundial da Amazon Stores para debater IA no varejo apareceu primeiro em Mercado&amp;Consumo .",
+      "url": "https://mercadoeconsumo.com.br/01/01/2027/nrf-retails-big-show/nrf-2027-abre-programacao-com-ceo-mundial-da-amazon-stores-para-debater-ia-no-varejo",
+      "published": "2027-01-01T18:35:05+00:00",
+      "source": "https://mercadoeconsumo.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce",
+        "Global Consumer"
+      ],
+      "matched_aliases": [
+        "amazon"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "amazon",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Global Consumer",
+          "alias": "amazon",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 40.0,
+      "rank": 34,
+      "story": "28d7ce86e8"
     },
     {
       "title": "CEO da dona da Gucci chama clientes de 'vacas leiteiras a serem ordenadas'; ações caem",
@@ -3011,7 +3102,7 @@
         }
       ],
       "score": 38.0,
-      "rank": 8,
+      "rank": 6,
       "story": "f062cd9911"
     },
     {
@@ -3061,7 +3152,7 @@
         }
       ],
       "score": 38.0,
-      "rank": 9,
+      "rank": 6,
       "story": "53df2f26fb"
     },
     {
@@ -3111,7 +3202,7 @@
         }
       ],
       "score": 38.0,
-      "rank": 10,
+      "rank": 6,
       "story": "00e76ac79c"
     },
     {
@@ -3316,7 +3407,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 7,
+      "rank": 5,
       "story": "785a90c044"
     },
     {
@@ -3357,7 +3448,7 @@
         }
       ],
       "score": 36.0,
-      "rank": 8,
+      "rank": 6,
       "story": "15906d0279"
     },
     {
@@ -3398,8 +3489,91 @@
         }
       ],
       "score": 36.0,
-      "rank": 22,
+      "rank": 15,
       "story": "34fcf2bd25"
+    },
+    {
+      "title": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+      "summary": "A indústria de eletrodomésticos e eletrônicos projeta crescer de 5% a 10% no país em 2027, com investimentos na produção local e lançamento de produtos. O avanço, porém, dependerá da capacidade de sustentar a demanda em um cenário de juros elevados e endividamento das famílias, que tem levado consumidores a adiar a compra de bens de maior valor, geralmente financiados ou parcelados. A projeção é da Associação Nacional de Fabricantes de Produtos Eletroeletrônicos (Eletros), que estima ter encerrado 2026 com crescimento de 8% a 10% nas vendas da indústria ao varejo. Para 2027, a entidade trabalha com uma faixa mais ampla de expansão, diante das incertezas sobre o comportamento da economia. “O principal risco é a manutenção dos juros em patamar elevado por um período prolongado”, diz Jorge Nascimento, presidente-executivo da Eletros. Os sinais de desaceleração já aparecem nos resultados do setor. As vendas cresceram 7% de janeiro a setembro, mas o avanço perdeu força ao longo do ano, passando de 14% no segundo trimestre para 2% no terceiro. Na linha branca, que reúne geladeiras, fogões e lavadoras, a alta acumulada foi de 12% até setembro, mas o crescimento trimestral caiu de 17% para 5% no mesmo intervalo. Segundo a Eletros, emprego e renda continuam sustentando o consumo, mas o custo do crédito tem limitado as compras de maior valor. “A compra de eletrodomésticos de maior valor depende do parcelamento, e o custo do crédito leva parte dos consumidores a adiar essas aquisições”, afirma Nascimento. A Electrolux também observa uma postura mais cautelosa dos consumidores. “O consumidor brasileiro chegou ao fim de 2026 mais criterioso, pesquisando mais e exigindo uma relação clara entre preço e benefício”, diz Eduardo Mello, CEO do Electrolux Group na América Latina. Apesar da perda de ritmo das vendas, as fabricantes mantêm os planos de investimento. Segundo a Eletros, suas associadas fizeram ou anunciaram quase R$ 10 bilhões em aportes nos últimos dois anos, volume que não era registrado pelo setor havia cerca de duas décadas. “Quando o Brasil oferece condições para produzir, a indústria responde com investimentos, empregos, renda e inovação”, diz Nascimento. A Electrolux, líder em vendas de eletrodomésticos no país, segundo a consultoria GfK, concluirá em 2027 um ciclo de investimentos industriais de R$ 700 milhões. Desse total, cerca de R$ 144 milhões já foram aplicados. A companhia também desenvolverá 26 produtos conectados e de maior eficiência energética, com R$ 300 milhões em recursos do BNDES destinados à pesquisa e inovação. Na fábrica de São José dos Pinhais (PR), onde produz liquidificadores, ventiladores e aspiradores, a empresa pretende superar 5 milhões de unidades no ano. O volume representaria cerca de 25% do faturamento de eletroportáteis no Brasil. Segundo Mello, o aumento da produção virá de ganhos de produtividade, sem ampliação da unidade, que opera com aproximadamente 54% da capacidade prevista. A Electrolux espera crescer dois dígitos acima do mercado em eletroportáteis, segmento que avançou mais de 5% em 2026 nas categorias em que atua. A Midea Carrier, sociedade entre a chinesa Midea e a americana Carrier, também prepara uma ampliação do portfólio e da produção nacional. A companhia planeja lançar 49 produtos em 2027 e iniciar a fabricação no país de refrigeradores de duas portas laterais e de várias portas, atualmente importados. O grupo Midea prevê concluir até o fim de 2027 uma nova fábrica de geladeiras em Pouso Alegre (MG), onde já mantém uma unidade de produção de refrigeradores e lavadoras. Juntas, a sociedade e a operação de Pouso Alegre devem faturar cerca de R$ 10 bilhões neste ano, crescimento de 11%, segundo a empresa. A ampliação da produção local ocorre em meio ao avanço das importações. Entre 2022 e 2025, as compras externas de geladeiras cresceram 280,4%, as de fogões a gás avançaram 217,3% e as de lavadoras aumentaram 107,5%, segundo a Eletros. A entidade afirma não ser contrária à entrada de produtos estrangeiros, mas defende condições de concorrência equivalentes entre fabricantes nacionais e importadores. “Não queremos privilégios para produzir no Brasil. Queremos condições justas para competir”, afirma Nascimento. Para 2027, a associação também identifica oportunidades de expansão em categorias ainda pouco presentes nos lares brasileiros. Cerca de 80% das residências não têm ar-condicionado, segundo a Eletros. A entidade aposta ainda que a adoção de critérios mais rigorosos na etiqueta de eficiência energética de geladeiras poderá estimular a substituição de aparelhos antigos. Nesse contexto, a associação pretende defender, junto ao próximo governo, um programa de incentivo à troca de eletrodomésticos antigos por modelos que consumam menos energia e água. “A troca inteligente é boa para todo mundo. A família economiza na conta de luz e o país gasta menos energia e água. Para a indústria, significa produzir mais aqui dentro”, diz Nascimento. A perspectiva de crescimento, no entanto, não elimina as incertezas no planejamento das empresas. Além dos juros, a Eletros aponta a reforma tributária, com a entrada em vigor integral da Contribuição sobre Bens e Serviços (CBS) em 2027, e a redução da jornada de trabalho como fatores de pressão sobre os custos. Segundo a entidade, a maioria das fábricas do setor já opera na escala 5x2. “Nossa principal preocupação está na redução da carga horária semanal e em seus efeitos sobre os custos de produção”, afirma Nascimento. Na Electrolux, a orientação também é de cautela. “Trabalhamos com a premissa de que 2027 exigirá cautela e não será necessariamente um ano de maior previsibilidade”, diz Mello. Segundo ele, a companhia priorizará disciplina nos investimentos, redução de custos e geração de caixa, para ajustar a produção caso a demanda oscile. “A indústria está pronta para crescer e continua investindo no país. O que o setor precisa é de previsibilidade para planejar a produção”, afirma Nascimento. Agência O Globo",
+      "url": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+      "published": "2027-01-01T17:00:46+00:00",
+      "source": "https://pox.globo.com/rss/valor/empresas",
+      "matched_sectors": [
+        "Economia",
+        "Eletrônicos"
+      ],
+      "matched_aliases": [
+        "eletrodomésticos",
+        "endividamento",
+        "endividamento das famílias"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "endividamento das famílias",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Economia",
+          "alias": "endividamento",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "Eletrônicos",
+          "alias": "eletrodomésticos",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 36.0,
+      "rank": 15,
+      "story": "5936f67a92"
+    },
+    {
+      "title": "E-commerce deve faturar R$ 39,8 bilhões em dezembro, alta de 14,5%, projeta Neotrust",
+      "summary": "O comércio eletrônico brasileiro deve encerrar dezembro com faturamento de R$ 39,8 bilhões, crescimento de 14,5% em relação ao mesmo mês de 2025. Caso a projeção se confirme, dezembro terá o segundo maior faturamento mensal do varejo digital em 2026, atrás apenas de novembro, quando as vendas somaram R$ 54,5 bilhões, impulsionadas pela Black Friday. [&#8230;] O post E-commerce deve faturar R$ 39,8 bilhões em dezembro, alta de 14,5%, projeta Neotrust apareceu primeiro em Mercado&amp;Consumo .",
+      "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/e-commerce-deve-faturar-r-398-bilhoes-em-dezembro-alta-de-145-projeta-neotrust",
+      "published": "2027-01-01T19:00:52+00:00",
+      "source": "https://mercadoeconsumo.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "comércio eletrônico",
+        "e-commerce",
+        "varejo digital"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "varejo digital",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "e-commerce",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "comércio eletrônico",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 36.0,
+      "rank": 15,
+      "story": "82f5ea486d"
     },
     {
       "title": "Agenda de empresas: Casas Bahia tem queda de 60% nas receitas; Axia revisa investimentos para 2027",
@@ -3482,7 +3656,7 @@
         }
       ],
       "score": 30.0,
-      "rank": 7,
+      "rank": 5,
       "story": "bf7414eb91"
     },
     {
@@ -3848,7 +4022,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 12,
+      "rank": 11,
       "story": "d921190706"
     },
     {
@@ -3881,7 +4055,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 6,
+      "rank": 4,
       "story": "1930239ed6"
     },
     {
@@ -3914,7 +4088,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 3,
+      "rank": 2,
       "story": "eb766477ae"
     },
     {
@@ -3947,7 +4121,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 8,
+      "rank": 5,
       "story": "d05e1ab8c1"
     },
     {
@@ -3980,7 +4154,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 19,
+      "rank": 13,
       "story": "efe0f06265"
     },
     {
@@ -4013,7 +4187,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 8,
+      "rank": 5,
       "story": "165b0d3c23"
     },
     {
@@ -4046,7 +4220,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 8,
+      "rank": 6,
       "story": "e8d496e845"
     },
     {
@@ -4079,7 +4253,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 24,
+      "rank": 16,
       "story": "27b1e59f9f"
     },
     {
@@ -4112,7 +4286,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 11,
+      "rank": 7,
       "story": "3d58261335"
     },
     {
@@ -4145,7 +4319,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 11,
+      "rank": 8,
       "story": "f45c898ad6"
     },
     {
@@ -4178,8 +4352,41 @@
         }
       ],
       "score": 28.0,
-      "rank": 15,
+      "rank": 10,
       "story": "fd47aa2f65"
+    },
+    {
+      "title": "No mercado fitness, a planilha mais atualizada é a sensação de bem-estar",
+      "summary": "A apenas 120 metros da Silva Gym, em Moema, na zona sul de São Paulo, a The Simple Gym acaba de inaugurar sua primeira unidade fora do Rio de Janeiro. Mais do que a origem carioca e os nomes americanizados, as duas redes de academias têm em comum a aposta em um novo filão do [&#8230;] O post No mercado fitness, a planilha mais atualizada é a sensação de bem-estar apareceu primeiro em NeoFeed .",
+      "url": "https://neofeed.com.br/finde/no-mercado-fitness-a-planilha-mais-atualizada-e-a-sensacao-de-bem-estar",
+      "published": "2027-01-01T12:40:15+00:00",
+      "source": "https://neofeed.com.br/feed/",
+      "matched_sectors": [
+        "Academias"
+      ],
+      "matched_aliases": [
+        "academias",
+        "mercado fitness"
+      ],
+      "matches": [
+        {
+          "sector": "Academias",
+          "alias": "mercado fitness",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Academias",
+          "alias": "academias",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 28.0,
+      "rank": 12,
+      "story": "4d1469708a"
     },
     {
       "title": "Novas vacinas, medicamento contra o câncer de pâncreas e volta à Lua: 7 boas notícias da ciência em 2026",
@@ -4211,208 +4418,42 @@
         }
       ],
       "score": 22.0,
-      "rank": 6,
+      "rank": 4,
       "story": "5a0be04128"
     },
     {
-      "title": "Menina é furada por agulha de caneta emagrecedora descartada em condomínio",
-      "summary": "Menina é furada por agulha de caneta emagrecedora descartada em condomínio &nbsp;&nbsp; Jornal Correio",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3B2ajdRMEU2NkJ2ZWxIWEo1SUxNektjdHM4VzBXbW9JVHVWRjJ4Z3Y1NFpKdGVJZVhoc2xFZk4za29UeVhoaDhhQnZHZnRFVW9mcDc1UU5XOEFGbnZrdUhOQlJ2aUNCNWhna3RwVG5UQVZoRkYwaWg0RjhBUk11VXVwVkZlcUZRRE93emZuTEp1a0J0X1oyOVYwbThRNHFVODFlcGFraUJfXzJGckhpZ1cwRk9kWERuN1VPbQ?oc=5",
-      "published": "2026-12-25T11:36:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22caneta+emagrecedora%22+OR+semaglutida+OR+tirzepatida&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "title": "Academias reformulam modelos de negócio e apostam no conceito de clube e bem-estar",
+      "summary": "Bar de shakes com proteína, aulas que combinam diferentes modalidades de exercícios, atividades como dança e condicionamento físico, além de espaços com banheiras de gelo e até massagens. Em um mercado cada vez mais competitivo, academias brasileiras estão acelerando a reformulação de seus modelos de negócio e apostando no conceito de clube e bem-estar, que vai muito além dos equipamentos tradicionais de musculação para atrair novos consumidores. Reforço: Shoppings apostam na experiência do consumidor com mais lazer, gastronomia e serviços Investimentos: Prédios comerciais se transformam para atender turistas em busca de aluguel por temporada A maior segmentação do mercado ocorre em um momento de expansão do setor. Nos últimos dez anos, o número de academias e centros de atividades físicas quase triplicou, chegando a cerca de 62 mil estabelecimentos e 15 milhões de alunos, segundo o Panorama Setorial Fitness Brasil. A Health & Fitness Association (HFA) aponta ainda um faturamento anual superior a R$ 16,6 bilhões, o que coloca o país entre os três maiores mercados do mundo. A transformação desse conceito está no centro da estratégia da Bodytech, uma das maiores redes do país. Com 95 academias no Brasil, a companhia vem criando em suas unidades espaços inéditos, como salas de recovery, com banheiras de gelo e atividades de alongamento voltadas à recuperação física, e ambientes dedicados ao Hyrox. A modalidade combina corridas com estações de exercícios, que incluem remo, empurrar e puxar trenós, burpees com salto e lançamentos de bola medicinal. Para Dudu Netto, diretor técnico da empresa, uma das principais tendências do setor é a especialização. — Mesmo dentro de grandes academias, teremos ambientes com identidade própria, funcionando como verdadeiros estúdios especializados em determinadas modalidades. Os próximos anos serão marcados pela convergência entre fitness, saúde, tecnologia, longevidade e bem-estar. A estratégia é consolidar esses espaços como verdadeiros centros de saúde, bem-estar, convivência e experiências. Novo capítulo: Corona assume o lugar da Heineken no Rock in Rio Segundo Netto, a meta é ampliar a oferta de pilates e de serviços voltados à recuperação física, além de desenvolver programas direcionados à longevidade e a pessoas que utilizam canetas emagrecedoras. Entre as novidades está também o Cycle Moove, método que mistura spinning com dança, ginástica localizada, alongamento e Yoga para tornar as aulas mais dinâmicas. — O futuro das academias não estará necessariamente em oferecer mais equipamentos, mas em entregar melhores experiências. Rio e São Paulo concentram 63,2% do total da rede. Para 2027, está prevista a inauguração de uma unidade em João Pessoa, na Paraíba, fortalecendo nossa atuação na região Nordeste — prevê Netto. Estratégia semelhante é adotada pela SIX WOWness Club, que tem sete unidades em São Paulo, Brasília e Belo Horizonte. A proposta é oferecer também uma série de comodidades, como bar de shakes e drinks pré e pós-treino, concierge para agendar serviços de salão de beleza dentro da academia e massagens. Após 92 anos: Com voos para o Rio e operação por instrumentos, Campo de Marte retoma rotas comerciais Há ainda uma passadeira responsável por cuidar das roupas dos alunos. Entre as atividades disponíveis estão aulas de calistenia, dança, beach tennis, yoga e pilates, além de banheira de crioterapia. — A tendência é de segmentação crescente. O fitness deixou de ser uma busca puramente estética e passou a fazer parte de uma agenda de saúde, longevidade e bem-estar. Somos mais wellness que fitness. Trabalhamos com planos de 6 a 15 meses e, nas aberturas mais recentes, parte das vagas já estava preenchida antes da inauguração, com membros em lista de espera — diz Eilson Studart, CEO e fundador da SIX WOWness Club, que prevê chegar a 15 endereços até 2028 e estrear em Curitiba, Balneário Camboriú e Fortaleza. Outro modelo que ganha espaço é o da Silva Gym, que aposta no conceito de clube de musculação, com treinos agendados previamente, número limitado de alunos por professor e acompanhamento individualizado. Com 16 unidades, a rede pretende chegar a 50 academias em operação até o fim de 2028. Somente no Rio, estão previstas cinco inaugurações até janeiro. — A forma de consumo das pessoas mudou, o cliente quer mais especialização. Por isso, hoje existem diversos estúdios separados. Quem quer fazer spinning tem o estúdio de spinning, quem quer fazer yoga tem o estúdio de yoga, quem quer luta tem o lugar de luta específico. E assim vai ser com a musculação também. É preciso focar em uma coisa só — diz Rafael Silva, sócio e fundador da empresa. A The Simple Gym também aposta na diversificação de atividades e serviços. Com quatro unidades no Rio, a companhia pretende expandir sua atuação para São Paulo, Belo Horizonte e Florianópolis. Segundo Gabriel Rodrigues, sócio-fundador da empresa, o mercado deve caminhar para uma segmentação cada vez maior. Recentemente, a rede lançou uma aula que combina diferentes modalidades de luta, treinamento funcional e condicionamento físico. Além disso, criou, no horário de almoço, uma sessão de pilates de 30 minutos, com exercícios de força, intensidade e ritmo acelerado. — Por muito tempo, o grande desafio foi democratizar o acesso à atividade física. Agora, à medida que o consumidor amadurece, surgem novas demandas relacionadas à experiência, à personalização e ao estilo de vida. O número de CNPJs ativos no setor de atividades físicas triplicou na última década. Apesar desse avanço, apenas cerca de 7% da população brasileira frequenta academias. Isso demonstra que existe uma oportunidade que vai muito além da disputa por alunos entre os operadores. O grande potencial do setor está em ampliar sua base de consumidores, atraindo pessoas que ainda não incorporaram a prática regular de exercícios à sua rotina. Até o conceito de pé na areia se tornou mote de academia. É o caso da 4 Beach Gym, que tem 39 unidades no país e prevê inaugurar outras 13 em Manaus e em cidades do interior de São Paulo e Rio. A proposta, explica Rogério Sthanke, fundador e CEO da rede, é combinar atividade física e bem-estar reproduzindo o clima de praia. — O principal diferencial é a adaptação dos treinos de força para a areia. A metodologia combina exercícios de musculação com movimentos funcionais e cardiovasculares, criando uma experiência diferente da encontrada nas academias convencionais. A proposta é levar essa experiência inclusive para cidades distantes do litoral. O treino não precisa ser mais uma obrigação na rotina. Segundo Sthanke, o maior concorrente do setor é o sedentarismo, e não as próprias redes. — Ninguém usa a academia inteira. Muita gente paga por piscina, sauna e dezenas de modalidades e frequenta só a musculação. Por isso, acreditamos em um modelo enxuto. Acredito que o setor vai segmentar mais.",
+      "url": "https://oglobo.globo.com/economia/negocios/noticia/2027/01/02/academias-reformulam-modelos-de-negocio-e-apostam-no-conceito-de-clube-e-bem-estar.ghtml",
+      "published": "2027-01-02T07:00:00+00:00",
+      "source": "https://pox.globo.com/rss/oglobo/economia",
       "matched_sectors": [
+        "Academias",
         "Farmácias"
       ],
       "matched_aliases": [
-        "caneta emagrecedora"
-      ],
-      "matches": [
-        {
-          "sector": "Farmácias",
-          "alias": "caneta emagrecedora",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "7805f9d0b9"
-    },
-    {
-      "title": "Bets no Brasil em 9 gráficos: o que os brasileiros pensam sobre a proibição e o impacto das apostas",
-      "summary": "",
-      "url": "https://www.estadao.com.br/economia/bets-9-graficos-proibicao-impacto-apostas",
-      "published": "2026-12-25T15:00:00+00:00",
-      "source": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
-      "matched_sectors": [
-        "Economia"
-      ],
-      "matched_aliases": [
-        "bets"
-      ],
-      "matches": [
-        {
-          "sector": "Economia",
-          "alias": "bets",
-          "field": "title",
-          "score": 20,
-          "topic": "bets"
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "803dcd3533"
-    },
-    {
-      "title": "Canetas emagrecedoras mudam ceia de Natal e levam 41% das famílias a adaptar cardápio, aponta pesquisa",
-      "summary": "Canetas emagrecedoras mudam ceia de Natal e levam 41% das famílias a adaptar cardápio, aponta pesquisa &nbsp;&nbsp; Times Brasil | CNBC",
-      "url": "https://timesbrasil.com.br/empresas-e-negocios/ciencias-e-saude/canetas-emagrecedoras-habitos-alimentares-natal",
-      "published": "2026-12-25T15:06:00+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
+        "academias",
         "canetas emagrecedoras"
       ],
       "matches": [
         {
-          "sector": "Farmácias",
-          "alias": "canetas emagrecedoras",
+          "sector": "Academias",
+          "alias": "academias",
           "field": "title",
           "score": 20,
           "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "b4c9164444"
-    },
-    {
-      "title": "Semana do Natal Movimenta R$ 8,96 Bilhões no E-commerce Brasileiro, Alta de 23,5%",
-      "summary": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de 1º a 23 de dezembro, o setor já soma R$ 33,39 bilhões em vendas, alta de 15,9% O post Semana do Natal Movimenta R$ 8,96 Bilhões no E-commerce Brasileiro, Alta de 23,5% apareceu primeiro em Forbes Brasil .",
-      "url": "https://forbes.com.br/forbes-money/2026/12/semana-do-natal-movimenta-r-896-bilhoes-no-e-commerce-brasileiro-alta-de-235",
-      "published": "2026-12-25T16:27:10+00:00",
-      "source": "https://forbes.com.br/feed/",
-      "matched_sectors": [
-        "E-commerce"
-      ],
-      "matched_aliases": [
-        "e-commerce"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "e-commerce",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 1,
-      "story": "55c494a176"
-    },
-    {
-      "title": "Polícia apreende canetas emagrecedoras e produtos estéticos em Crateús",
-      "summary": "Polícia apreende canetas emagrecedoras e produtos estéticos em Crateús &nbsp;&nbsp; G1",
-      "url": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/policia-apreende-canetas-emagrecedoras-e-produtos-esteticos-em-crateus-15363922.ghtml",
-      "published": "2026-12-25T22:52:28+00:00",
-      "source": "https://news.google.com/rss/search?q=%22canetas+emagrecedoras%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "matched_sectors": [
-        "Farmácias"
-      ],
-      "matched_aliases": [
-        "canetas emagrecedoras"
-      ],
-      "matches": [
+        },
         {
           "sector": "Farmácias",
           "alias": "canetas emagrecedoras",
-          "field": "title",
-          "score": 20,
+          "field": "body",
+          "score": 2,
           "topic": null
         }
       ],
-      "score": 20.0,
-      "rank": 1,
-      "story": "76d577c10c"
-    },
-    {
-      "title": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
-      "summary": "O secretário-executivo do Ministério da Fazenda , Rogério Ceron, disse que a Receita Federal estava pronta para iniciar a implementação da reforma tributária em janeiro, mas o governo Lula decidiu conceder mais 60 dias de prazo para as empresas concluírem sua adaptação como um \"gesto\" aos setores econômicos e para evitar ruídos operacionais na transição. Leia mais (12/25/2026 - 23h00)",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
-      "published": "2026-12-26T02:00:00+00:00",
-      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
-      "matched_sectors": [
-        "Reforma Tributária"
-      ],
-      "matched_aliases": [
-        "reforma tributária"
-      ],
-      "matches": [
-        {
-          "sector": "Reforma Tributária",
-          "alias": "reforma tributária",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 4,
-      "story": "ad2d1a0218"
-    },
-    {
-      "title": "Amazon falls further behind Starlink in satellite internet race",
-      "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-      "published": "2026-12-26T05:00:10+00:00",
-      "source": "https://www.ft.com/rss/home",
-      "matched_sectors": [
-        "Global Consumer"
-      ],
-      "matched_aliases": [
-        "amazon"
-      ],
-      "matches": [
-        {
-          "sector": "Global Consumer",
-          "alias": "amazon",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 10,
-      "story": "a1db49a2dc"
-    },
-    {
-      "title": "A reforma tributária também é um problema regulatório",
-      "summary": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
-      "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
-      "published": "2026-12-26T05:36:58+00:00",
-      "source": "https://www.jota.info/feed",
-      "matched_sectors": [
-        "Reforma Tributária"
-      ],
-      "matched_aliases": [
-        "reforma tributária"
-      ],
-      "matches": [
-        {
-          "sector": "Reforma Tributária",
-          "alias": "reforma tributária",
-          "field": "title",
-          "score": 20,
-          "topic": null
-        }
-      ],
-      "score": 20.0,
-      "rank": 1,
-      "story": "00bff14d18"
+      "score": 22.0,
+      "rank": 15,
+      "story": "b231910ead"
     },
     {
       "title": "DF lidera buscas por restaurantes abertos no Natal, diz iFood",
@@ -6436,7 +6477,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "b3d7bf6ab3"
     },
     {
@@ -6486,7 +6527,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 3,
+      "rank": 2,
       "story": "185c2f3df4"
     },
     {
@@ -6536,7 +6577,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "852ca51026"
     },
     {
@@ -6611,7 +6652,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "60f8febcdb"
     },
     {
@@ -6636,7 +6677,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 10,
       "story": "85ff0f1aea"
     },
     {
@@ -6661,7 +6702,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 10,
       "story": "6c7a0f4d25"
     },
     {
@@ -6686,7 +6727,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "8e9190a8ee"
     },
     {
@@ -6711,7 +6752,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 5,
+      "rank": 4,
       "story": "0a57302a77"
     },
     {
@@ -6736,7 +6777,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "ffb16ecb75"
     },
     {
@@ -6761,7 +6802,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 2,
+      "rank": 1,
       "story": "a6bd91e88d"
     },
     {
@@ -6786,7 +6827,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "ba1d26c473"
     },
     {
@@ -6811,7 +6852,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 15,
+      "rank": 10,
       "story": "bc0d4a1adc"
     },
     {
@@ -6836,7 +6877,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "b8098ee515"
     },
     {
@@ -6861,7 +6902,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "e7d3f02618"
     },
     {
@@ -6886,7 +6927,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "a64e84dd80"
     },
     {
@@ -6911,7 +6952,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "1978a285b7"
     },
     {
@@ -6936,7 +6977,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "5ad0c789c9"
     },
     {
@@ -6961,7 +7002,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "86c7c17576"
     },
     {
@@ -6986,7 +7027,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 16,
+      "rank": 11,
       "story": "6dd89b0be9"
     },
     {
@@ -7011,7 +7052,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 17,
+      "rank": 11,
       "story": "31a4e0995c"
     },
     {
@@ -7036,7 +7077,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 17,
+      "rank": 11,
       "story": "0be6cc49d1"
     },
     {
@@ -7061,7 +7102,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 4,
       "story": "b33da08eed"
     },
     {
@@ -7086,7 +7127,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "e0b9b18233"
     },
     {
@@ -7111,7 +7152,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "cc3630e8ec"
     },
     {
@@ -7136,7 +7177,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "e57cc4516d"
     },
     {
@@ -7161,7 +7202,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 18,
+      "rank": 12,
       "story": "04d6152ebd"
     },
     {
@@ -7186,7 +7227,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 7,
+      "rank": 5,
       "story": "4a4293eba4"
     },
     {
@@ -7211,7 +7252,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 5,
       "story": "6294378b72"
     },
     {
@@ -7236,7 +7277,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 8,
+      "rank": 5,
       "story": "76c0a2d61d"
     },
     {
@@ -7261,7 +7302,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 41,
+      "rank": 31,
       "story": "9627f50eae"
     },
     {
@@ -7286,7 +7327,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "96086e05c1"
     },
     {
@@ -7311,7 +7352,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "ac2f437217"
     },
     {
@@ -7336,7 +7377,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "feed5c3d94"
     },
     {
@@ -7361,7 +7402,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 6,
       "story": "232340ef55"
     },
     {
@@ -7386,7 +7427,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 6,
+      "rank": 4,
       "story": "6af22a1397"
     },
     {
@@ -7411,7 +7452,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 10,
+      "rank": 7,
       "story": "5ee511be0e"
     },
     {
@@ -7436,7 +7477,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 25,
+      "rank": 17,
       "story": "f50532aa6b"
     },
     {
@@ -7461,7 +7502,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 11,
+      "rank": 8,
       "story": "6db63be80f"
     },
     {
@@ -7486,7 +7527,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 12,
+      "rank": 8,
       "story": "c1154e6310"
     },
     {
@@ -7511,7 +7552,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 30,
+      "rank": 21,
       "story": "efe6be0115"
     },
     {
@@ -7536,7 +7577,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 9,
       "story": "7662ebd470"
     },
     {
@@ -7561,7 +7602,7 @@
         }
       ],
       "score": 20.0,
-      "rank": 14,
+      "rank": 9,
       "story": "c18aa13c67"
     },
     {
@@ -7586,41 +7627,83 @@
         }
       ],
       "score": 20.0,
-      "rank": 9,
+      "rank": 6,
       "story": "b568c24e7d"
     },
     {
-      "title": "Marc Márquez e Warren Buffett: lições sobre sucessão e a hora de parar",
-      "summary": "Com programa de afiliados e parceiros como Mercado Livre e Shopee, plataforma direciona intenção de compra para varejistas e exige operação alinhada",
-      "url": "https://exame.com/bussola/marc-marquez-e-warren-buffett-licoes-sobre-sucessao-e-hora-de-parar",
-      "published": "2026-12-26T07:00:58+00:00",
-      "source": "https://exame.com/feed/",
+      "title": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+      "summary": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
+      "url": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+      "published": "2027-01-01T13:10:00+00:00",
+      "source": "https://www.jota.info/feed",
       "matched_sectors": [
-        "E-commerce"
+        "Reforma Tributária"
       ],
       "matched_aliases": [
-        "mercado livre",
-        "shopee"
+        "créditos de icms"
       ],
       "matches": [
         {
-          "sector": "E-commerce",
-          "alias": "shopee",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        },
-        {
-          "sector": "E-commerce",
-          "alias": "mercado livre",
-          "field": "lead",
-          "score": 8,
+          "sector": "Reforma Tributária",
+          "alias": "créditos de icms",
+          "field": "title",
+          "score": 20,
           "topic": null
         }
       ],
-      "score": 16.0,
-      "rank": 1,
-      "story": "6240ae9246"
+      "score": 20.0,
+      "rank": 4,
+      "story": "7983757f43"
+    },
+    {
+      "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+      "summary": "O salário mínimo a partir desta sexta-feira (1º) passa a ser R$ 1.743. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53% (em termos nominais). O decreto publicado em dezembro também estabeleceu o valor diário do mínimo em R$ 58,10. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72 por hora. O salário mínimo também tem peso direto nas contas públicas, porque serve de referência para aposentadorias e pensões do INSS, para o Benefício de Prestação Continuada (BPC), para o seguro-desemprego e para o abono salarial. Unsplash",
+      "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
+      "published": "2027-01-01T15:27:20+00:00",
+      "source": "https://pox.globo.com/rss/valor/brasil",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "salário mínimo"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "salário mínimo",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 11,
+      "story": "69726223d3"
+    },
+    {
+      "title": "Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro",
+      "summary": "Encerradas as festas de Natal e Ano Novo, a indústria de chocolates quer tentar adiantar o faturamento da Pascoa de 2027 já para o mês de janeiro. Leia mais (01/01/2027 - 16h15)",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2027/01/cacau-show-quer-antecipar-vendas-de-pascoa-para-primeira-semana-de-janeiro.shtml",
+      "published": "2027-01-01T19:15:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "Varejo Alimentar"
+      ],
+      "matched_aliases": [
+        "cacau show"
+      ],
+      "matches": [
+        {
+          "sector": "Varejo Alimentar",
+          "alias": "cacau show",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 11,
+      "story": "52a5159156"
     },
     {
       "title": "Shoppings apostam na experiência do consumidor com mais lazer, gastronomia e serviços",
@@ -7753,7 +7836,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "5dedddc0ed"
     },
     {
@@ -7786,7 +7869,7 @@
         }
       ],
       "score": 16.0,
-      "rank": 2,
+      "rank": 1,
       "story": "cd4feec290"
     },
     {
@@ -7819,8 +7902,41 @@
         }
       ],
       "score": 16.0,
-      "rank": 4,
+      "rank": 3,
       "story": "958e026d57"
+    },
+    {
+      "title": "Transporte deve crescer 1,94% em 2027, mas CNT parte de base fraca",
+      "summary": "Setor que move a logística do e-commerce cresceu só 0,3% até setembro e ficou 1,24 ponto atrás da economia, segundo a Confederação Nacional",
+      "url": "https://www.ecommercebrasil.com.br/noticias/transporte-deve-crescer-194-em-2027-mas-cnt-parte-de-base-fraca",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source": "https://www.ecommercebrasil.com.br/feed/",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "e-commerce",
+        "logística"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "e-commerce",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        },
+        {
+          "sector": "E-commerce",
+          "alias": "logística",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 16.0,
+      "rank": 4,
+      "story": "c9c0713edf"
     },
     {
       "title": "De Elo a QuintoAndar, brasileiras retomam planos para IPO nos EUA",
@@ -7902,33 +8018,8 @@
         }
       ],
       "score": 12.0,
-      "rank": 2,
-      "story": "88e500c39a"
-    },
-    {
-      "title": "Varejo: o que os dados de dezembro podem ensinar para janeiro",
-      "summary": "Aumento de pedidos em dezembro testa estoque, logística e atendimento; veja como transformar dados operacionais em melhorias antes de janeiro",
-      "url": "https://exame.com/bussola/como-transformar-dados-de-dezembro-em-eficiencia-operacional-no-varejo-em-janeiro",
-      "published": "2026-12-25T13:00:24+00:00",
-      "source": "https://exame.com/feed/",
-      "matched_sectors": [
-        "E-commerce"
-      ],
-      "matched_aliases": [
-        "logística"
-      ],
-      "matches": [
-        {
-          "sector": "E-commerce",
-          "alias": "logística",
-          "field": "lead",
-          "score": 8,
-          "topic": null
-        }
-      ],
-      "score": 8.0,
       "rank": 1,
-      "story": "2abb1ef055"
+      "story": "88e500c39a"
     },
     {
       "title": "O privilégio de não ser visto: a nova etiqueta dos hotéis de alto padrão",
@@ -8627,7 +8718,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "5ffaff1dbd"
     },
     {
@@ -8652,7 +8743,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "5a4a3109f0"
     },
     {
@@ -8677,7 +8768,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "8a6d91488d"
     },
     {
@@ -8702,7 +8793,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "24b9f38f28"
     },
     {
@@ -8727,7 +8818,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "548200b959"
     },
     {
@@ -8752,7 +8843,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "b470935223"
     },
     {
@@ -8777,7 +8868,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "e5f90a86bd"
     },
     {
@@ -8802,7 +8893,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "fbc903ae5b"
     },
     {
@@ -8902,7 +8993,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "1805cbc423"
     },
     {
@@ -8927,7 +9018,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "01bbf52132"
     },
     {
@@ -8977,7 +9068,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 2,
+      "rank": 1,
       "story": "87ddff95eb"
     },
     {
@@ -9002,7 +9093,7 @@
         }
       ],
       "score": 8.0,
-      "rank": 3,
+      "rank": 2,
       "story": "adbb865c82"
     },
     {
@@ -9052,8 +9143,133 @@
         }
       ],
       "score": 8.0,
-      "rank": 4,
+      "rank": 2,
       "story": "bc6150e31f"
+    },
+    {
+      "title": "Famílias buscam babá com disponibilidade para viajar",
+      "summary": "Com a chegada das férias de janeiro, a disponibilidade para viajar passou a aparecer em anúncios de famílias que procuram babá. Entre os pedidos publicados em dezembro há ida à praia, viagens pelo Brasil e roteiros internacionais ao longo do ano. O motivo costuma ser prático. Na praia ou no hotel, a criança continua acordando cedo, dorme depois do almoço e janta no horário de sempre. Com mais um adulto por perto, os pais conseguem descansar, trabalhar algumas horas ou sair à noite. O trajeto é um dos primeiros assuntos da conversa. De carro, a família precisa contar o lugar da babá no banco de trás, ao lado das cadeirinhas. De avião, entram a passagem, a bagagem e a divisão de quem fica com a criança no embarque e durante o voo. Na hospedagem, a família define onde a babá vai dormir e quem atende a criança de madrugada. Também ficam acertadas as horas de trabalho, as folgas e o valor dos dias fora de casa. Quando tudo isso é conversado antes da reserva, a babá sabe se pode aceitar e a família ainda tem tempo de procurar outra pessoa. Para Cynthia Freitas, fundadora da Babá Certa, aplicativo de babás em que famílias contratam profissionais com validação biométrica e de antecedentes, a divisão do dia é o combinado que mais pesa. \"A viagem dá certo quando cada um sabe o seu momento. Os pais conseguem jantar com calma, a babá descansa e a criança mantém a rotina\", afirma. Quem ainda não tem babá pode informar no anúncio o destino, as datas e a idade das crianças. A conversa com as candidatas acontece pelo aplicativo e, para contratar babá em São Paulo ou em outra cidade, o primeiro encontro pode ser marcado ainda em casa. \"A criança embarca com alguém que já conhece, e a primeira noite fora fica mais tranquila\", diz Cynthia. Outra possibilidade é procurar uma profissional na cidade de destino, para algumas manhãs de praia ou uma noite de festa. Nesse formato, a família não precisa incluir passagem nem hospedagem, e a babá já conhece a região. Os combinados sobre a babá em viagem seguem os mesmos pontos: horário, valor, descanso e quem cuida da criança em cada parte do dia.",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2027/01/01/familias-buscam-baba-com-disponibilidade-para-viajar-1.ghtml",
+      "published": "2027-01-01T12:00:32+00:00",
+      "source": "https://pox.globo.com/rss/valor",
+      "matched_sectors": [
+        "Viagens"
+      ],
+      "matched_aliases": [
+        "hotel"
+      ],
+      "matches": [
+        {
+          "sector": "Viagens",
+          "alias": "hotel",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "3a160b6eeb"
+    },
+    {
+      "title": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que aumentará as tarifas sobre carros e autopeças canadenses, uma decisão que pressionará ainda mais a indústria e reacenderá a guerra comercial com um dos aliados mais importantes dos EUA, informa o jornal britânico Financial Times (FT). Em um comunicado divulgado na noite de quinta-feira, Trump anunciou que a taxa de importação de carros de passageiros canadenses e peças essenciais, como motores, será elevada para 35%. Anteriormente, os automóveis estavam sujeitos a uma tarifa nominal de 25%, enquanto algumas peças canadenses eram isentas dessa tributação. A medida, que deverá entrar em vigor dentro de uma semana após a publicação oficial do comunicado pela Casa Branca, ocorreu poucas horas antes do prazo estabelecido pelo presidente para se chegar a um novo acordo comercial com Ottawa. O porta-voz da Casa Branca, Matthew Middleton, disse que \"o Canadá recebeu a proposta de acordo comercial mais generosa entre todos os parceiros comerciais dos EUA, apesar de depender quase que exclusivamente do acesso a uma economia americana mais de 12 vezes maior\". \"Em vez de aceitar esse acordo, o Canadá decidiu tornar sua relação com os EUA ainda mais injusta e unilateral, adotando uma retaliação sem sentido\", acrescentou. Mark Carney, primeiro-ministro do Canadá, reagiu, classificando as taxas como “totalmente injustificadas” e uma violação das obrigações de Washington no âmbito do Acordo EUA-México-Canadá (USMCA). “Se implementadas, essas novas tarifas prejudicarão toda a indústria automotiva norte-americana”, disse Carney em uma publicação no LinkedIn, acrescentando que, “em um momento de intensificação da competição global para nossas empresas e desafios contínuos de acessibilidade para nossas famílias, os EUA deveriam estar trabalhando em conjunto com seus aliados, e não tomando medidas que prejudiquem interesses comuns”. Primeiro-ministro do Canadá, Mark Carney Todd Korol/Reuters/foto de arquivo",
+      "url": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
+      "published": "2027-01-01T15:33:23+00:00",
+      "source": "https://pox.globo.com/rss/valor",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "taxa de importação"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "taxa de importação",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "ffa5ea4bdd"
+    },
+    {
+      "title": "Em 2027, depender de um único salário pode ser um risco que você não deveria correr",
+      "summary": "Se a sua principal fonte de renda desaparecesse amanhã, por quanto tempo você conseguiria manter o seu padrão de vida? Essa é uma pergunta desconfortável, mas que deveria fazer parte do planejamento financeiro de todo brasileiro para 2027. Estamos entrando em uma nova etapa da Reforma Tributária, que exigirá das empresas uma revisão de processos, [&#8230;] O post Em 2027, depender de um único salário pode ser um risco que você não deveria correr apareceu primeiro em Mercado&amp;Consumo .",
+      "url": "https://mercadoeconsumo.com.br/01/01/2027/artigos/em-2027-depender-de-um-unico-salario-pode-ser-um-risco-que-voce-nao-deveria-correr",
+      "published": "2027-01-01T17:00:54+00:00",
+      "source": "https://mercadoeconsumo.com.br/feed/",
+      "matched_sectors": [
+        "Reforma Tributária"
+      ],
+      "matched_aliases": [
+        "reforma tributária"
+      ],
+      "matches": [
+        {
+          "sector": "Reforma Tributária",
+          "alias": "reforma tributária",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "e57d311fe6"
+    },
+    {
+      "title": "Reajuste de benefício do INSS acima do mínimo será conhecido no dia 12",
+      "summary": "O reajuste das aposentadorias do INSS acima do salário mínimo em 2027 entra em vigor na competência de janeiro de 2027, com pagamentos a partir de 1º de fevereiro de 2027 , conforme o final do benefício, mas o percentual ainda não foi definido. Leia mais (01/01/2027 - 17h55)",
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/reajuste-de-beneficio-do-inss-acima-do-minimo-sera-conhecido-no-dia-12.shtml",
+      "published": "2027-01-01T20:55:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "salário mínimo"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "salário mínimo",
+          "field": "lead",
+          "score": 8,
+          "topic": null
+        }
+      ],
+      "score": 8.0,
+      "rank": 3,
+      "story": "481c1df508"
+    },
+    {
+      "title": "Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027",
+      "summary": "Economia mais fraca , juros altos, a entrada em vigor da reforma tributária , a adaptação à escala 5x2 e o avanço da inteligência artificial formam o cenário que empreendedores e profissionais irão enfrentar em 2027. Leia mais (01/01/2027 - 23h00)",
+      "url": "https://c-level.folha.uol.com.br/negocios/2027/01/colunistas-do-c-level-recomendam-cautela-e-adaptacao-na-preparacao-para-2027.shtml",
+      "published": "2027-01-02T02:00:00+00:00",
+      "source": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "escala 5x2"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "escala 5x2",
+          "field": "lead",
+          "score": 8,
+          "topic": "jornada_trabalho"
+        }
+      ],
+      "score": 8.0,
+      "rank": 4,
+      "story": "23941bb48b"
     }
   ]
 }
