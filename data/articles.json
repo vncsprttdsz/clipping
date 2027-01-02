@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T09:18:48.517319+00:00",
-  "count": 302,
-  "new_this_run": 16,
+  "generated_at": "2027-01-02T09:23:11.244305+00:00",
+  "count": 306,
+  "new_this_run": 4,
   "articles": [
     {
       "title": "Indústria farmacêutica renova combate a canetas de farmácia de manipulação em 2027",
@@ -83,6 +83,56 @@
       "score": 100.0,
       "rank": 30,
       "story": "fc85a3d389"
+    },
+    {
+      "title": "Arquivos RD Saúde (RADL3) e Vivara (VIVA3).",
+      "summary": "Arquivos RD Saúde (RADL3) e Vivara (VIVA3). &nbsp;&nbsp; Mercado&amp;Consumo",
+      "url": "https://mercadoeconsumo.com.br/tag/rd-saude-radl3-e-vivara-viva3",
+      "published": "2027-01-01T20:20:17+00:00",
+      "source": "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Joias",
+        "Farmácias"
+      ],
+      "matched_aliases": [
+        "radl3",
+        "rd saúde",
+        "viva3",
+        "vivara"
+      ],
+      "matches": [
+        {
+          "sector": "Joias",
+          "alias": "vivara",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Joias",
+          "alias": "viva3",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "rd saúde",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        },
+        {
+          "sector": "Farmácias",
+          "alias": "radl3",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 80.0,
+      "rank": 43,
+      "story": "733a33172c"
     },
     {
       "title": "Varejistas devem moderar expansão em 2027; veja análise de Assaí, Renner, RD e Vivara",
@@ -4220,7 +4270,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 6,
+      "rank": 5,
       "story": "e8d496e845"
     },
     {
@@ -4319,7 +4369,7 @@
         }
       ],
       "score": 28.0,
-      "rank": 8,
+      "rank": 7,
       "story": "f45c898ad6"
     },
     {
@@ -7656,6 +7706,31 @@
       "story": "7983757f43"
     },
     {
+      "title": "Cómo decide el algoritmo de Mercado Libre qué pymes salen primero en la app",
+      "summary": "Cómo decide el algoritmo de Mercado Libre qué pymes salen primero en la app &nbsp;&nbsp; iProUP",
+      "url": "https://www.iproup.com/economia-digital/73560-algoritmo-mercado-libre-como-aparecer-primero-busquedas-noviembre-2026",
+      "published": "2027-01-01T14:00:00+00:00",
+      "source": "https://news.google.com/rss/search?q=site%3Aiproup.com+when%3A2d&hl=es-419&gl=AR&ceid=AR:es-419",
+      "matched_sectors": [
+        "E-commerce"
+      ],
+      "matched_aliases": [
+        "mercado libre"
+      ],
+      "matches": [
+        {
+          "sector": "E-commerce",
+          "alias": "mercado libre",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 24,
+      "story": "71d99c1746"
+    },
+    {
       "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
       "summary": "O salário mínimo a partir desta sexta-feira (1º) passa a ser R$ 1.743. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53% (em termos nominais). O decreto publicado em dezembro também estabeleceu o valor diário do mínimo em R$ 58,10. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72 por hora. O salário mínimo também tem peso direto nas contas públicas, porque serve de referência para aposentadorias e pensões do INSS, para o Benefício de Prestação Continuada (BPC), para o seguro-desemprego e para o abono salarial. Unsplash",
       "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
@@ -7681,6 +7756,31 @@
       "story": "69726223d3"
     },
     {
+      "title": "Arquivos inadimplência empresarial",
+      "summary": "Arquivos inadimplência empresarial &nbsp;&nbsp; Mercado&amp;Consumo",
+      "url": "https://mercadoeconsumo.com.br/tag/inadimplencia-empresarial",
+      "published": "2027-01-01T19:06:01+00:00",
+      "source": "https://news.google.com/rss/search?q=site:mercadoeconsumo.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Economia"
+      ],
+      "matched_aliases": [
+        "inadimplência"
+      ],
+      "matches": [
+        {
+          "sector": "Economia",
+          "alias": "inadimplência",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 11,
+      "story": "6ef28bd948"
+    },
+    {
       "title": "Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro",
       "summary": "Encerradas as festas de Natal e Ano Novo, a indústria de chocolates quer tentar adiantar o faturamento da Pascoa de 2027 já para o mês de janeiro. Leia mais (01/01/2027 - 16h15)",
       "url": "https://www1.folha.uol.com.br/colunas/painelsa/2027/01/cacau-show-quer-antecipar-vendas-de-pascoa-para-primeira-semana-de-janeiro.shtml",
@@ -7704,6 +7804,31 @@
       "score": 20.0,
       "rank": 11,
       "story": "52a5159156"
+    },
+    {
+      "title": "Notícias sobre Boticário",
+      "summary": "Notícias sobre Boticário &nbsp;&nbsp; Exame",
+      "url": "https://exame.com/noticias-sobre/boticario/18",
+      "published": "2027-01-01T21:10:30+00:00",
+      "source": "https://news.google.com/rss/search?q=site:exame.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "matched_sectors": [
+        "Cosméticos"
+      ],
+      "matched_aliases": [
+        "boticário"
+      ],
+      "matches": [
+        {
+          "sector": "Cosméticos",
+          "alias": "boticário",
+          "field": "title",
+          "score": 20,
+          "topic": null
+        }
+      ],
+      "score": 20.0,
+      "rank": 27,
+      "story": "021d40c0f8"
     },
     {
       "title": "Shoppings apostam na experiência do consumidor com mais lazer, gastronomia e serviços",
